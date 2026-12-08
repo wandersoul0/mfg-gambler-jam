@@ -4,6 +4,9 @@ var accel = 15
 var decel = 45
 var jump_vel = -400.0
 
+func groundPound():
+	pass
+
 func _physics_process(delta: float) -> void:
 	if not is_on_floor():
 		velocity += get_gravity() * delta
