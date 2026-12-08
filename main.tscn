@@ -3,54 +3,6 @@
 [ext_resource type="Script" uid="uid://d3py4ktyijv2s" path="res://scripts/playerMovement.gd" id="1_0xm2m"]
 [ext_resource type="Texture2D" uid="uid://cgchg02bsnhxx" path="res://MainTileset-Sheet.png" id="1_ig7tw"]
 
-[sub_resource type="PortableCompressedTexture2D" id="PortableCompressedTexture2D_7dm0k"]
-_data = PackedByteArray("AAADAAUAAAABAAAAQAAAAEAAAAAQAQAAUklGRggBAABXRUJQVlA4TPsAAAAvP8APECegkG0EODaEexgO6AiybXNjWKZzgStkGwFOHcJrcww3/wGw7X+qKoFBbStShgYgFHApoEwBDvQP5S4YIKL/jNy2caTcZrZwyytaziAdA3UOXPUYhkKHR0Qvd4SUOsRCKN/xo+Vx81IHWizTNA3QCh3dI6TS0bXW0XBV9XKHKj87CL53x2CykEfHDsmLAR9iaGiJERGcjmt3jtN5Gf1lkI6BdMfjd1SGQodHRC93hJQ6xEIo3/Gj5XHz29CWzVNDi2WapgFaoaN7hFQ6up67+68+98KhXu5QZYJSB1uEwB2DTo7EGNBuY2homRERnI67Y5zOy+j7NAA=")
-size_override = Vector2(64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_ig7tw"]
-atlas = SubResource("PortableCompressedTexture2D_7dm0k")
-region = Rect2(32, 32, 32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_0xm2m"]
-atlas = SubResource("PortableCompressedTexture2D_7dm0k")
-region = Rect2(0, 0, 32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_h2yge"]
-atlas = SubResource("PortableCompressedTexture2D_7dm0k")
-region = Rect2(32, 0, 32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_1bvp3"]
-atlas = SubResource("PortableCompressedTexture2D_7dm0k")
-region = Rect2(0, 32, 32, 32)
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_lquwl"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_ig7tw")
-}],
-"loop": 1,
-"name": &"Jump",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_0xm2m")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_h2yge")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_1bvp3")
-}],
-"loop": 1,
-"name": &"Walk",
-"speed": 5.0
-}]
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_7mycd"]
-size = Vector2(18, 30)
-
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0xm2m"]
 texture = ExtResource("1_ig7tw")
 texture_region_size = Vector2i(32, 32)
@@ -149,7 +101,63 @@ tile_size = Vector2i(32, 32)
 physics_layer_0/collision_layer = 1
 sources/1 = SubResource("TileSetAtlasSource_0xm2m")
 
+[sub_resource type="PortableCompressedTexture2D" id="PortableCompressedTexture2D_7dm0k"]
+_data = PackedByteArray("AAADAAUAAAABAAAAQAAAAEAAAAAQAQAAUklGRggBAABXRUJQVlA4TPsAAAAvP8APECegkG0EODaEexgO6AiybXNjWKZzgStkGwFOHcJrcww3/wGw7X+qKoFBbStShgYgFHApoEwBDvQP5S4YIKL/jNy2caTcZrZwyytaziAdA3UOXPUYhkKHR0Qvd4SUOsRCKN/xo+Vx81IHWizTNA3QCh3dI6TS0bXW0XBV9XKHKj87CL53x2CykEfHDsmLAR9iaGiJERGcjmt3jtN5Gf1lkI6BdMfjd1SGQodHRC93hJQ6xEIo3/Gj5XHz29CWzVNDi2WapgFaoaN7hFQ6up67+68+98KhXu5QZYJSB1uEwB2DTo7EGNBuY2homRERnI67Y5zOy+j7NAA=")
+size_override = Vector2(64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ig7tw"]
+atlas = SubResource("PortableCompressedTexture2D_7dm0k")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0xm2m"]
+atlas = SubResource("PortableCompressedTexture2D_7dm0k")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h2yge"]
+atlas = SubResource("PortableCompressedTexture2D_7dm0k")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1bvp3"]
+atlas = SubResource("PortableCompressedTexture2D_7dm0k")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_lquwl"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ig7tw")
+}],
+"loop": 1,
+"name": &"Jump",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0xm2m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h2yge")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1bvp3")
+}],
+"loop": 1,
+"name": &"Walk",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7mycd"]
+size = Vector2(18, 30)
+
 [node name="main" type="Node2D" unique_id=1393203425]
+
+[node name="mainCam" type="Camera2D" parent="." unique_id=1769338933]
+
+[node name="terrainTilemap" type="TileMapLayer" parent="." unique_id=460386248]
+position = Vector2(0, -31)
+scale = Vector2(2, 2)
+tile_map_data = PackedByteArray("AAD8/wIAAQAAAAAAAAD9/wIAAQAAAAAAAAD+/wIAAQAAAAAAAAD//wIAAQAAAAAAAAAAAAIAAQAAAAAAAAABAAIAAQAAAAAAAAACAAIAAQAAAAAAAAADAAIAAQAAAAAAAAAEAAIAAQAAAAAAAAAFAAIAAQAAAAAAAAAGAAIAAQAAAAAAAAAHAAIAAQAAAAAAAAD8/wMAAQAAAAMAAAD9/wMAAQAAAAMAAAD+/wMAAQAAAAMAAAD//wMAAQAAAAMAAAAAAAMAAQAAAAMAAAABAAMAAQAAAAMAAAACAAMAAQAAAAMAAAADAAMAAQAAAAMAAAAEAAMAAQAAAAMAAAAFAAMAAQAAAAMAAAAGAAMAAQAAAAMAAAAHAAMAAQAAAAMAAAAIAAMAAQAAAAMAAAAHAAQAAQAAAAMAAAD6/wMAAQAAAAMAAAD6/wQAAQAAAAMAAAD6/wUAAQAAAAMAAAD6/wYAAQAAAAMAAAD7/wMAAQAAAAMAAAD7/wQAAQAAAAMAAAD7/wUAAQAAAAMAAAD7/wYAAQAAAAMAAAD8/wQAAQAAAAMAAAD8/wUAAQAAAAMAAAD8/wYAAQAAAAMAAAD9/wQAAQAAAAMAAAD9/wUAAQAAAAMAAAD9/wYAAQAAAAMAAAD+/wQAAQAAAAMAAAD+/wUAAQAAAAMAAAD+/wYAAQAAAAMAAAD//wQAAQAAAAMAAAD//wUAAQAAAAMAAAD//wYAAQAAAAMAAAAAAAQAAQAAAAMAAAAAAAUAAQAAAAMAAAAAAAYAAQAAAAMAAAABAAQAAQAAAAMAAAABAAUAAQAAAAMAAAABAAYAAQAAAAMAAAACAAQAAQAAAAMAAAACAAUAAQAAAAMAAAACAAYAAQAAAAMAAAADAAQAAQAAAAMAAAADAAUAAQAAAAMAAAADAAYAAQAAAAMAAAAEAAQAAQAAAAMAAAAEAAUAAQAAAAMAAAAEAAYAAQAAAAMAAAAFAAQAAQAAAAMAAAAFAAUAAQAAAAMAAAAFAAYAAQAAAAMAAAAGAAQAAQAAAAMAAAAGAAUAAQAAAAMAAAAGAAYAAQAAAAMAAAAHAAUAAQAAAAMAAAAHAAYAAQAAAAMAAAAIAAQAAQAAAAMAAAAIAAUAAQAAAAMAAAAIAAYAAQAAAAMAAAD6/wIAAQAAAAAAAAD7/wIAAQAAAAAAAAAIAAIAAQAAAAAAAAA=")
+tile_set = SubResource("TileSet_e2srm")
 
 [node name="player" type="CharacterBody2D" parent="." unique_id=1066719766]
 scale = Vector2(2, 2)
@@ -179,11 +187,3 @@ metadata/_aseprite_wizard_source_file_hash_ = "db18aa72768d8d07ef0a52cb549e0676"
 
 [node name="playerHitbox" type="CollisionShape2D" parent="player" unique_id=516972180]
 shape = SubResource("RectangleShape2D_7mycd")
-
-[node name="terrain" type="TileMapLayer" parent="." unique_id=460386248]
-position = Vector2(0, -31)
-scale = Vector2(2, 2)
-tile_map_data = PackedByteArray("AAD8/wIAAQAAAAAAAAD9/wIAAQAAAAAAAAD+/wIAAQAAAAAAAAD//wIAAQAAAAAAAAAAAAIAAQAAAAAAAAABAAIAAQAAAAAAAAACAAIAAQAAAAAAAAADAAIAAQAAAAAAAAAEAAIAAQAAAAAAAAAFAAIAAQAAAAAAAAAGAAIAAQAAAAAAAAAHAAIAAQAAAAAAAAD8/wMAAQAAAAMAAAD9/wMAAQAAAAMAAAD+/wMAAQAAAAMAAAD//wMAAQAAAAMAAAAAAAMAAQAAAAMAAAABAAMAAQAAAAMAAAACAAMAAQAAAAMAAAADAAMAAQAAAAMAAAAEAAMAAQAAAAMAAAAFAAMAAQAAAAMAAAAGAAMAAQAAAAMAAAAHAAMAAQAAAAMAAAAIAAMAAQAAAAMAAAAHAAQAAQAAAAMAAAD6/wMAAQAAAAMAAAD6/wQAAQAAAAMAAAD6/wUAAQAAAAMAAAD6/wYAAQAAAAMAAAD7/wMAAQAAAAMAAAD7/wQAAQAAAAMAAAD7/wUAAQAAAAMAAAD7/wYAAQAAAAMAAAD8/wQAAQAAAAMAAAD8/wUAAQAAAAMAAAD8/wYAAQAAAAMAAAD9/wQAAQAAAAMAAAD9/wUAAQAAAAMAAAD9/wYAAQAAAAMAAAD+/wQAAQAAAAMAAAD+/wUAAQAAAAMAAAD+/wYAAQAAAAMAAAD//wQAAQAAAAMAAAD//wUAAQAAAAMAAAD//wYAAQAAAAMAAAAAAAQAAQAAAAMAAAAAAAUAAQAAAAMAAAAAAAYAAQAAAAMAAAABAAQAAQAAAAMAAAABAAUAAQAAAAMAAAABAAYAAQAAAAMAAAACAAQAAQAAAAMAAAACAAUAAQAAAAMAAAACAAYAAQAAAAMAAAADAAQAAQAAAAMAAAADAAUAAQAAAAMAAAADAAYAAQAAAAMAAAAEAAQAAQAAAAMAAAAEAAUAAQAAAAMAAAAEAAYAAQAAAAMAAAAFAAQAAQAAAAMAAAAFAAUAAQAAAAMAAAAFAAYAAQAAAAMAAAAGAAQAAQAAAAMAAAAGAAUAAQAAAAMAAAAGAAYAAQAAAAMAAAAHAAUAAQAAAAMAAAAHAAYAAQAAAAMAAAAIAAQAAQAAAAMAAAAIAAUAAQAAAAMAAAAIAAYAAQAAAAMAAAD6/wIAAQAAAAAAAAD7/wIAAQAAAAAAAAAIAAIAAQAAAAAAAAA=")
-tile_set = SubResource("TileSet_e2srm")
-
-[node name="Camera2D" type="Camera2D" parent="." unique_id=1769338933]
