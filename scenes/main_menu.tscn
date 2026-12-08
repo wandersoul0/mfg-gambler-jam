@@ -1,0 +1,725 @@
+[gd_scene format=4 uid="uid://c13fas5rv00gt"]
+
+[ext_resource type="FontFile" uid="uid://qt6lhpqg00ef" path="res://graphics/fonts/title.TTF" id="1_7vrkn"]
+[ext_resource type="Script" uid="uid://ccumb5kn67wxx" path="res://scripts/main_menu.gd" id="1_fu7sn"]
+[ext_resource type="Theme" uid="uid://05cp4qufl6op" path="res://graphics/fonts/mainText.tres" id="2_fu7sn"]
+[ext_resource type="Script" uid="uid://ccojn3a1i2pqd" path="res://scripts/buttonSounds.gd" id="4_qywvv"]
+[ext_resource type="Theme" uid="uid://c7oqav0bx4aqi" path="res://graphics/fonts/title.tres" id="5_w44g7"]
+[ext_resource type="Theme" uid="uid://dw4xacoqucj3u" path="res://graphics/fonts/secondaryText.tres" id="6_5pajh"]
+[ext_resource type="Script" uid="uid://b46w3j08g2286" path="res://scripts/guiding_light_eye.gd" id="19_svtp6"]
+[ext_resource type="AudioStream" uid="uid://0n41a3ef4c7o" path="res://audio/sfx/click1.wav" id="20_8egab"]
+[ext_resource type="AudioStream" uid="uid://b2igielhfinnf" path="res://audio/sfx/click2.wav" id="21_svtp6"]
+[ext_resource type="AudioStream" uid="uid://3mxnorj71s2u" path="res://audio/sfx/deathScreen174HzAudio.wav" id="22_1dfpl"]
+[ext_resource type="AudioStream" uid="uid://b5xyqr0o4cd4a" path="res://audio/music/mainRoundAudio.wav" id="26_1acrt"]
+[ext_resource type="AudioStream" uid="uid://bg50b75115wik" path="res://audio/music/endlessMusicLoop.wav" id="27_vr8o3"]
+
+[sub_resource type="PortableCompressedTexture2D" id="PortableCompressedTexture2D_o6xl0"]
+_data = PackedByteArray("AAADAAUAAAABAAAAoAAAAIAAAABEBAAAUklGRjwEAABXRUJQVlA4TC8EAAAvn8AfEPfCoG0kR777J/H8YbZ8A8GgkSRFfQ8m0L9GLAZtIznylSfxBJ4/vZr5r0OqQKHAJcdzS4ISlDBKUiQkKUBRCqiAUoACBVQUqEDl8wpSkN9XgREhUQoYkRTkC6Fi4KfS/ytAaR72+zFwvT+4+kEC23UaYxjTMCfW9TBi2y6gqG2PIkuZdZxT6zqhYQw47m5Zdy9g4K/7v43u6kqqpqpxiOg/BEly4zZYIAU7VyPnH9zfLEGd8l1xqN4vP7+PoMFPsS6g1zt78fOf3lprdTIEU6Sr3s5/dWPu2tKr128+1ouWTXW0cASSpwv1fDL36+171fzm/uNnL+Unvde1Mlg+UcghJT9XvZ374sptouq70cLq1uGDZx+shTihLB49k+BQJA9XeC59/dtdmk6ng+Hkx8Xl9T1+GWx/C/cOvwzCoUtOLvTOfHb51l3yajAajceT+bXj53Wrh2iycsABOLwK6sTDICehqzVn567cIaqr6TrT6eD71eMXdbdHk3lud3iTF/3ZSV3o9b68Xo/XrRANFrbvN+2xDVV9xbrW6uAmLy2X8vsadEU2ehc+vXyrX1EVaqprfuP40VNr0Yy51b/TV9Rx3e3oXBAiu5Au5ubcVaKmAvFq+/iJX8Y0Lyr5wTY/YuvT9a5Q6Vypyvl3V5VQ09Hizsmjd80Dr4hIVbYMl4PKNR2v7DI/hFO7aLC8y8wluNSw6Q9rzO/gAi7dW9oSXBGwof9Vi4GX5XIgUfbtacOKcREX5nIAGWkAF+MiLs7lXBj2TT3OxbiIS3Q5IFCngItzcRkulcynoVF1gEtN81Glu/71kQ7/v4lA8nfNaBOSv2vmA+TvSr6pkr8r7SiTvyvlqJO/K91EJH/XzAfI3zXzAfJ3pZji032F6OmAB4icDniTiA6RYAyRXGvMNv7vUj6uqAm0HGZG9O9GTi71hARkjGrCLrkEl/LstC7thOFkpKnZSV2as5O7vCVOIhzufVNSu8SrZ+GSGRp46OyanaErPFqXZFDKm/LUebpaW5wr9JG09Ba6dNf/eIRa6abqk5R2IbZQiqvqV2LNb/sT23A5uIwxpMn8Nj+yNoUr8jC4PFy6GizvMnMKV+RhcAlcgcPkWmO2IZeiJkldDvqzE7hiDmPmHFy6w3UYkJGLWXDJl3EWLs2vd4QEICOxS3M5p2UIX9owu0CXA0IswHWASyXzaWhUHeBS03xU6a7/tAjV6bZnmhosn3TUFsri0bNO2sK9wy+LPj5+iCYrB1z2t0YeTea5tCYx4TJU9RXrWlndv9NX3B0ac0vnOi6k0fq+VPLPzTY/alioR+9i61BCN3cTkaqsRQpXCa2rwfIuMyOFq9ierDFbpHAV3MyMFK5ymozRnJ3CVVKDjHQ2kMhV1pPC2alchT0ZOhtI4ipyQVMAErmKfQIJXH8vxgEA")
+size_override = Vector2(160, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tipki"]
+atlas = SubResource("PortableCompressedTexture2D_o6xl0")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_85g3d"]
+atlas = SubResource("PortableCompressedTexture2D_o6xl0")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_choun"]
+atlas = SubResource("PortableCompressedTexture2D_o6xl0")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ya4ey"]
+atlas = SubResource("PortableCompressedTexture2D_o6xl0")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eb6dy"]
+atlas = SubResource("PortableCompressedTexture2D_o6xl0")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_trceg"]
+atlas = SubResource("PortableCompressedTexture2D_o6xl0")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a8y0u"]
+atlas = SubResource("PortableCompressedTexture2D_o6xl0")
+region = Rect2(64, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jkv2x"]
+atlas = SubResource("PortableCompressedTexture2D_o6xl0")
+region = Rect2(96, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jbj1t"]
+atlas = SubResource("PortableCompressedTexture2D_o6xl0")
+region = Rect2(128, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_muem4"]
+atlas = SubResource("PortableCompressedTexture2D_o6xl0")
+region = Rect2(0, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dp3eg"]
+atlas = SubResource("PortableCompressedTexture2D_o6xl0")
+region = Rect2(32, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0ld40"]
+atlas = SubResource("PortableCompressedTexture2D_o6xl0")
+region = Rect2(64, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gqmmt"]
+atlas = SubResource("PortableCompressedTexture2D_o6xl0")
+region = Rect2(96, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yc10j"]
+atlas = SubResource("PortableCompressedTexture2D_o6xl0")
+region = Rect2(128, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jscy8"]
+atlas = SubResource("PortableCompressedTexture2D_o6xl0")
+region = Rect2(0, 96, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pm3ni"]
+atlas = SubResource("PortableCompressedTexture2D_o6xl0")
+region = Rect2(32, 96, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qywvv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tipki")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_85g3d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_choun")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ya4ey")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eb6dy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_trceg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a8y0u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jkv2x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a8y0u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_trceg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eb6dy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ya4ey")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_choun")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_85g3d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tipki")
+}],
+"loop": 0,
+"name": &"Blink",
+"speed": 40.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jbj1t")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_muem4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dp3eg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0ld40")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gqmmt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yc10j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jscy8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pm3ni")
+}],
+"loop": 0,
+"name": &"Spawn",
+"speed": 10.0
+}]
+
+[sub_resource type="PortableCompressedTexture2D" id="PortableCompressedTexture2D_tipki"]
+_data = PackedByteArray("AAADAAUAAAABAAAAIAAAACAAAABEAAAAUklGRjwAAABXRUJQVlA4TC8AAAAvH8AHEA8QEfMfQlEkqdFUIQAJSME6knjmet5RENH/CeDfEEiFYrPhJ8VmqRDCvwA=")
+size_override = Vector2(32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y6deb"]
+atlas = SubResource("PortableCompressedTexture2D_tipki")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_3wgol"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y6deb")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="GDScript" id="GDScript_saq78"]
+
+[sub_resource type="GDScript" id="GDScript_8uw0o"]
+
+[sub_resource type="GDScript" id="GDScript_ql5ya"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_u68oe"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_p5avb"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_tl421"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_povaq"]
+
+[node name="mainMenu" type="Control" unique_id=1609928965]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_fu7sn")
+
+[node name="bg" type="ColorRect" parent="." unique_id=1323374972]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+color = Color(0, 0, 0, 1)
+
+[node name="titleScreen" type="Control" parent="." unique_id=635566281]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="title" type="Label" parent="titleScreen" unique_id=1435493973]
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 323.0
+offset_top = 87.0
+offset_right = 789.0
+offset_bottom = 157.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("1_7vrkn")
+theme_override_font_sizes/font_size = 85
+text = "blank"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="play" type="Button" parent="titleScreen" unique_id=1798338808]
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 500.0
+offset_top = 244.0
+offset_right = 616.0
+offset_bottom = 284.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_fu7sn")
+text = "Play"
+script = ExtResource("4_qywvv")
+
+[node name="options" type="Button" parent="titleScreen" unique_id=1057455110]
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 486.0
+offset_top = 319.0
+offset_right = 626.0
+offset_bottom = 359.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_fu7sn")
+text = "Options
+"
+script = ExtResource("4_qywvv")
+
+[node name="quit" type="Button" parent="titleScreen" unique_id=180450714]
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 486.0
+offset_top = 400.0
+offset_right = 626.0
+offset_bottom = 440.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_fu7sn")
+text = "Quit
+"
+script = ExtResource("4_qywvv")
+
+[node name="howToPlay" type="Button" parent="titleScreen" unique_id=1556285866]
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 440.0
+offset_top = 483.0
+offset_right = 684.0
+offset_bottom = 523.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("6_5pajh")
+theme_type_variation = &"FlatButton"
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 48
+text = "How To Play"
+script = ExtResource("4_qywvv")
+
+[node name="deathScreen" type="Control" parent="." unique_id=588241483]
+visible = false
+layout_mode = 1
+anchors_preset = 0
+
+[node name="guidingLight" type="AnimatedSprite2D" parent="deathScreen" unique_id=745054942]
+texture_filter = 1
+position = Vector2(578, 319)
+scale = Vector2(3, 3)
+sprite_frames = SubResource("SpriteFrames_qywvv")
+animation = &"Spawn"
+metadata/_aseprite_wizard_interface_config_ = {
+"pending_changes": {
+"source_uid": 1356490919320679782
+}
+}
+metadata/_aseprite_wizard_config_ = {
+"embed_tex": true,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"scale": "1.0",
+"should_round_fps": true,
+"slice": "",
+"source": "res://graphics/TFO.ase",
+"source_uid": 556641136538755319
+}
+metadata/_aseprite_wizard_source_file_hash_ = "b7f744c6edb57d9c45d1dde39cd10d90"
+
+[node name="guidingLightEye" type="AnimatedSprite2D" parent="deathScreen/guidingLight" unique_id=2028213059]
+texture_filter = 1
+position = Vector2(0, 2.0000002)
+sprite_frames = SubResource("SpriteFrames_3wgol")
+script = ExtResource("19_svtp6")
+metadata/_aseprite_wizard_interface_config_ = {
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"embed_tex": true,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"scale": "1.0",
+"should_round_fps": true,
+"slice": "",
+"source": "res://graphics/TFO_Eye.ase",
+"source_uid": 1278564193723117272
+}
+metadata/_aseprite_wizard_source_file_hash_ = "df052cd484bd7bacdf5f2a0ab5162319"
+
+[node name="tryAgainButton" type="Button" parent="deathScreen" unique_id=176611995]
+layout_mode = 0
+offset_left = 644.0
+offset_top = 305.0
+offset_right = 724.0
+offset_bottom = 337.0
+theme = ExtResource("2_fu7sn")
+theme_override_font_sizes/font_size = 24
+text = "Play Again"
+alignment = 0
+script = ExtResource("4_qywvv")
+
+[node name="returnToMainScreenButton" type="Button" parent="deathScreen" unique_id=1677050191]
+layout_mode = 0
+offset_left = 396.0
+offset_top = 305.0
+offset_right = 512.0
+offset_bottom = 337.0
+theme = ExtResource("2_fu7sn")
+theme_override_font_sizes/font_size = 24
+text = "Return To Title"
+alignment = 2
+script = ExtResource("4_qywvv")
+
+[node name="score" type="Label" parent="deathScreen" unique_id=1928373982]
+layout_mode = 0
+offset_left = 644.0
+offset_top = 334.0
+offset_right = 693.0
+offset_bottom = 357.0
+theme = ExtResource("2_fu7sn")
+theme_override_colors/font_color = Color(0.7313316, 0.7313315, 0.73133147, 1)
+theme_override_font_sizes/font_size = 20
+text = "Score:"
+script = SubResource("GDScript_saq78")
+
+[node name="deathLine1" type="Label" parent="deathScreen" unique_id=1113164358]
+layout_mode = 0
+offset_left = 300.0
+offset_top = 200.0
+offset_right = 855.0
+offset_bottom = 229.0
+theme = ExtResource("6_5pajh")
+theme_override_colors/font_color = Color(0.7313316, 0.7313315, 0.73133147, 1)
+theme_override_font_sizes/font_size = 27
+text = "it's not as hard as you think it is."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="deathLine2" type="Label" parent="deathScreen" unique_id=1766875514]
+layout_mode = 0
+offset_left = 300.0
+offset_top = 418.0
+offset_right = 855.0
+offset_bottom = 447.0
+theme = ExtResource("6_5pajh")
+theme_override_colors/font_color = Color(0.7313316, 0.7313315, 0.73133147, 1)
+theme_override_font_sizes/font_size = 27
+text = "endure, so you can endure even more."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="difficulty" type="Label" parent="deathScreen" unique_id=1974135411]
+layout_mode = 0
+offset_left = 399.0
+offset_top = 334.0
+offset_right = 532.0
+offset_bottom = 357.0
+theme = ExtResource("2_fu7sn")
+theme_override_colors/font_color = Color(0.7313316, 0.7313315, 0.73133147, 1)
+theme_override_font_sizes/font_size = 20
+text = "Difficulty:"
+horizontal_alignment = 1
+script = SubResource("GDScript_8uw0o")
+
+[node name="winScreen" type="Control" parent="." unique_id=1475992141]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="success" type="Label" parent="winScreen" unique_id=1409532013]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 10.8625
+anchor_top = 0.45
+anchor_right = 18.1125
+anchor_bottom = 3.075
+grow_horizontal = 2
+theme = ExtResource("5_w44g7")
+theme_override_font_sizes/font_size = 100
+text = "Success"
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="success2" type="Label" parent="winScreen" unique_id=109247333]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 11.675
+anchor_top = 5.275
+anchor_right = 17.55
+anchor_bottom = 6.5
+grow_horizontal = 2
+theme = ExtResource("6_5pajh")
+theme_override_font_sizes/font_size = 40
+text = "Time: 1 Miunte"
+horizontal_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="success3" type="Label" parent="winScreen" unique_id=1235405831]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 11.675
+anchor_top = 4.0
+anchor_right = 17.55
+anchor_bottom = 5.125
+grow_horizontal = 2
+theme = ExtResource("6_5pajh")
+theme_override_font_sizes/font_size = 40
+text = "Difficulty: 1000"
+horizontal_alignment = 1
+script = SubResource("GDScript_ql5ya")
+metadata/_edit_use_anchors_ = true
+
+[node name="pauseMenu" type="Control" parent="." unique_id=1170847839]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="pauseBG" type="ColorRect" parent="pauseMenu" unique_id=2023302525]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+color = Color(0, 0, 0, 1)
+
+[node name="gamePaused" type="Label" parent="pauseMenu" unique_id=1759321539]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 8.5875
+anchor_top = 2.35
+anchor_right = 20.3875
+anchor_bottom = 4.975
+grow_horizontal = 2
+theme = ExtResource("5_w44g7")
+theme_override_font_sizes/font_size = 100
+text = "Game Paused"
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="unpause" type="Button" parent="pauseMenu" unique_id=2054566284]
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 500.0
+offset_top = 244.0
+offset_right = 616.0
+offset_bottom = 284.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_fu7sn")
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+text = "Unpause"
+script = ExtResource("4_qywvv")
+
+[node name="options" type="Button" parent="pauseMenu" unique_id=1475255137]
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 486.0
+offset_top = 319.0
+offset_right = 626.0
+offset_bottom = 359.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_fu7sn")
+text = "Options
+"
+script = ExtResource("4_qywvv")
+
+[node name="returnToMainMenu" type="Button" parent="pauseMenu" unique_id=1103100741]
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 486.0
+offset_top = 400.0
+offset_right = 626.0
+offset_bottom = 440.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_fu7sn")
+text = "Return To Main Menu
+"
+script = ExtResource("4_qywvv")
+
+[node name="options" type="Control" parent="." unique_id=332620021]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="optionsMenuBG" type="ColorRect" parent="options" unique_id=200794395]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+color = Color(0, 0, 0, 1)
+
+[node name="optionsLabel" type="Label" parent="options" unique_id=536966499]
+layout_mode = 0
+offset_left = 489.0
+offset_top = -112.0
+offset_right = 666.0
+offset_bottom = 91.0
+theme = ExtResource("2_fu7sn")
+theme_override_font_sizes/font_size = 78
+text = "
+Options"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="brightness" type="HSlider" parent="options" unique_id=1735453776]
+layout_mode = 0
+offset_left = 437.0
+offset_top = 142.0
+offset_right = 718.0
+offset_bottom = 158.0
+theme = ExtResource("6_5pajh")
+min_value = 5.0
+value = 50.0
+rounded = true
+
+[node name="brightnessLabel" type="Label" parent="options" unique_id=212227245]
+layout_mode = 0
+offset_left = 527.0
+offset_top = 109.0
+offset_right = 628.0
+offset_bottom = 136.0
+theme = ExtResource("6_5pajh")
+text = "Brightness"
+horizontal_alignment = 1
+
+[node name="masterVolume" type="HSlider" parent="options" unique_id=1768045620]
+layout_mode = 0
+offset_left = 437.0
+offset_top = 228.0
+offset_right = 718.0
+offset_bottom = 244.0
+theme = ExtResource("6_5pajh")
+value = 50.0
+rounded = true
+
+[node name="masterVolumeLabel" type="Label" parent="options" unique_id=1780820123]
+layout_mode = 0
+offset_left = 512.0
+offset_top = 195.0
+offset_right = 644.0
+offset_bottom = 222.0
+theme = ExtResource("6_5pajh")
+text = "Matser Volume"
+horizontal_alignment = 1
+
+[node name="musicVolume" type="HSlider" parent="options" unique_id=647263949]
+layout_mode = 0
+offset_left = 437.0
+offset_top = 320.0
+offset_right = 718.0
+offset_bottom = 336.0
+theme = ExtResource("6_5pajh")
+max_value = 50.0
+value = 25.0
+rounded = true
+
+[node name="musicVolumeLabel" type="Label" parent="options" unique_id=1502228160]
+layout_mode = 0
+offset_left = 474.0
+offset_top = 287.0
+offset_right = 681.0
+offset_bottom = 314.0
+theme = ExtResource("6_5pajh")
+text = "Music Volume"
+horizontal_alignment = 1
+
+[node name="return3" type="Button" parent="options" unique_id=1865989368]
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -9.0
+offset_top = -12.0
+offset_right = 129.0
+offset_bottom = 28.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_fu7sn")
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 41
+text = "Return"
+alignment = 0
+script = ExtResource("4_qywvv")
+
+[node name="CheckBox" type="CheckBox" parent="options" unique_id=1890076427]
+layout_mode = 0
+offset_left = 397.0
+offset_top = 452.0
+offset_right = 762.0
+offset_bottom = 479.0
+theme = ExtResource("6_5pajh")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_u68oe")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_p5avb")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_tl421")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_povaq")
+text = "Disable Death Screen Animation"
+
+[node name="sound" type="Control" parent="." unique_id=1429411355]
+process_mode = 1
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="buttonClick1" type="AudioStreamPlayer" parent="sound" unique_id=1400706703]
+process_mode = 1
+stream = ExtResource("20_8egab")
+
+[node name="buttonClick2" type="AudioStreamPlayer" parent="sound" unique_id=1655427465]
+process_mode = 1
+stream = ExtResource("21_svtp6")
+
+[node name="deathScreenHum" type="AudioStreamPlayer" parent="sound" unique_id=312407251]
+process_mode = 1
+stream = ExtResource("22_1dfpl")
+volume_db = -7.325
+
+[node name="mainRoundMusic" type="AudioStreamPlayer" parent="sound" unique_id=713028263]
+process_mode = 1
+stream = ExtResource("26_1acrt")
+
+[node name="endlessMusic" type="AudioStreamPlayer" parent="sound" unique_id=1701954745]
+process_mode = 1
+stream = ExtResource("27_vr8o3")
+
+[connection signal="pressed" from="titleScreen/play" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="titleScreen/options" to="." method="_on_options_pressed"]
+[connection signal="pressed" from="titleScreen/quit" to="." method="_on_quit_pressed"]
+[connection signal="pressed" from="titleScreen/howToPlay" to="." method="_on_how_to_play_pressed"]
+[connection signal="pressed" from="deathScreen/tryAgainButton" to="." method="_on_try_again_button_pressed"]
+[connection signal="pressed" from="deathScreen/tryAgainButton" to="deathScreen" method="_on_try_again_button_pressed"]
+[connection signal="pressed" from="deathScreen/returnToMainScreenButton" to="." method="_on_return_to_main_screen_button_pressed"]
+[connection signal="pressed" from="pauseMenu/unpause" to="." method="_on_unpause_pressed"]
+[connection signal="pressed" from="pauseMenu/options" to="." method="_on_options_pressed"]
+[connection signal="pressed" from="pauseMenu/returnToMainMenu" to="." method="_on_return_to_main_screen_button_pressed"]
+[connection signal="drag_ended" from="options/brightness" to="." method="_on_brightness_drag_ended"]
+[connection signal="drag_ended" from="options/masterVolume" to="." method="_on_master_volume_drag_ended"]
+[connection signal="drag_ended" from="options/musicVolume" to="." method="_on_music_volume_drag_ended"]
+[connection signal="pressed" from="options/return3" to="." method="_on_return_3_pressed"]
+[connection signal="pressed" from="options/CheckBox" to="." method="_on_check_box_pressed"]
