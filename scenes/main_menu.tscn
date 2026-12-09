@@ -645,7 +645,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("2_rcqid")
 theme_override_font_sizes/font_size = 85
-text = "blank"
+text = "Slot Runner"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -905,7 +905,6 @@ script = SubResource("GDScript_ql5ya")
 metadata/_edit_use_anchors_ = true
 
 [node name="gamblingMenu" type="Control" parent="." unique_id=663916112]
-visible = false
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
@@ -945,7 +944,8 @@ position = Vector2(-40.19998, -15.60001)
 scale = Vector2(0.99999994, 0.99999994)
 sprite_frames = SubResource("SpriteFrames_1acrt")
 animation = &"spin"
-frame_progress = 0.4559739
+frame = 5
+frame_progress = 0.5095507
 metadata/_aseprite_wizard_interface_config_ = {
 "pending_changes": {}
 }
@@ -970,7 +970,8 @@ position = Vector2(-11.199997, -15.60001)
 scale = Vector2(0.99999994, 0.99999994)
 sprite_frames = SubResource("SpriteFrames_1acrt")
 animation = &"spin"
-frame_progress = 0.9856332
+frame = 4
+frame_progress = 0.16819215
 metadata/_aseprite_wizard_interface_config_ = {
 "pending_changes": {}
 }
@@ -995,7 +996,8 @@ position = Vector2(17.600014, -15.60001)
 scale = Vector2(0.99999994, 0.99999994)
 sprite_frames = SubResource("SpriteFrames_1acrt")
 animation = &"spin"
-frame_progress = 0.5789286
+frame = 5
+frame_progress = 0.5491759
 metadata/_aseprite_wizard_interface_config_ = {
 "pending_changes": {}
 }
@@ -1039,6 +1041,7 @@ metadata/_aseprite_wizard_config_ = {
 metadata/_aseprite_wizard_source_file_hash_ = "bd5e13dc5433769e463b8c88b2467c03"
 
 [node name="pauseMenu" type="Control" parent="." unique_id=1170847839]
+visible = false
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
@@ -1124,14 +1127,14 @@ offset_bottom = 40.0
 layout_mode = 0
 offset_right = 1152.0
 offset_bottom = 648.0
-color = Color(0, 0, 0, 1)
+color = Color(0.3529412, 0.3372549, 0.8235294, 1)
 
 [node name="optionsLabel" type="Label" parent="options" unique_id=536966499]
 layout_mode = 0
-offset_left = 489.0
-offset_top = -112.0
-offset_right = 666.0
-offset_bottom = 91.0
+offset_left = 310.0
+offset_top = -85.0
+offset_right = 827.0
+offset_bottom = 118.0
 theme = SubResource("Theme_5pajh")
 theme_override_font_sizes/font_size = 78
 text = "
@@ -1140,53 +1143,56 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="brightness" type="HSlider" parent="options" unique_id=1735453776]
+modulate = Color(0.105882354, 0.09019608, 0.5254902, 1)
 layout_mode = 0
 offset_left = 437.0
 offset_top = 142.0
 offset_right = 718.0
 offset_bottom = 158.0
-theme = SubResource("Theme_j7ex8")
+theme = ExtResource("2_rcqid")
 min_value = 5.0
 value = 50.0
 rounded = true
 
 [node name="brightnessLabel" type="Label" parent="options" unique_id=212227245]
 layout_mode = 0
-offset_left = 527.0
-offset_top = 109.0
-offset_right = 628.0
-offset_bottom = 136.0
-theme = SubResource("Theme_j7ex8")
+offset_left = 495.0
+offset_top = 118.0
+offset_right = 647.0
+offset_bottom = 145.0
+theme = ExtResource("2_rcqid")
 text = "Brightness"
 horizontal_alignment = 1
 
 [node name="masterVolume" type="HSlider" parent="options" unique_id=1768045620]
+modulate = Color(0.105882354, 0.09019608, 0.5254902, 1)
 layout_mode = 0
 offset_left = 437.0
 offset_top = 228.0
 offset_right = 718.0
 offset_bottom = 244.0
-theme = SubResource("Theme_j7ex8")
+theme = ExtResource("2_rcqid")
 value = 50.0
 rounded = true
 
 [node name="masterVolumeLabel" type="Label" parent="options" unique_id=1780820123]
 layout_mode = 0
-offset_left = 512.0
-offset_top = 195.0
-offset_right = 644.0
-offset_bottom = 222.0
-theme = SubResource("Theme_j7ex8")
+offset_left = 480.0
+offset_top = 206.0
+offset_right = 678.0
+offset_bottom = 233.0
+theme = ExtResource("2_rcqid")
 text = "Matser Volume"
 horizontal_alignment = 1
 
 [node name="musicVolume" type="HSlider" parent="options" unique_id=647263949]
+modulate = Color(0.105882354, 0.09019608, 0.5254902, 1)
 layout_mode = 0
 offset_left = 437.0
 offset_top = 320.0
 offset_right = 718.0
 offset_bottom = 336.0
-theme = SubResource("Theme_j7ex8")
+theme = ExtResource("2_rcqid")
 max_value = 50.0
 value = 25.0
 rounded = true
@@ -1194,10 +1200,10 @@ rounded = true
 [node name="musicVolumeLabel" type="Label" parent="options" unique_id=1502228160]
 layout_mode = 0
 offset_left = 474.0
-offset_top = 287.0
+offset_top = 295.0
 offset_right = 681.0
-offset_bottom = 314.0
-theme = SubResource("Theme_j7ex8")
+offset_bottom = 322.0
+theme = ExtResource("2_rcqid")
 text = "Music Volume"
 horizontal_alignment = 1
 
@@ -1207,26 +1213,25 @@ anchors_preset = 13
 anchor_left = 0.5
 anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = -9.0
-offset_top = -12.0
-offset_right = 129.0
-offset_bottom = 28.0
+offset_left = -10.0
+offset_top = -15.0
+offset_right = 272.0
+offset_bottom = 25.0
 grow_horizontal = 2
 grow_vertical = 2
 theme = SubResource("Theme_5pajh")
-theme_override_colors/font_color = Color(1, 0, 0, 1)
-theme_override_font_sizes/font_size = 41
+theme_override_font_sizes/font_size = 36
 text = "Return"
 alignment = 0
 script = ExtResource("4_qywvv")
 
 [node name="CheckBox" type="CheckBox" parent="options" unique_id=1890076427]
 layout_mode = 0
-offset_left = 397.0
+offset_left = 345.0
 offset_top = 452.0
-offset_right = 762.0
+offset_right = 815.0
 offset_bottom = 479.0
-theme = SubResource("Theme_j7ex8")
+theme = ExtResource("2_rcqid")
 theme_override_styles/pressed = SubResource("StyleBoxEmpty_u68oe")
 theme_override_styles/hover = SubResource("StyleBoxEmpty_p5avb")
 theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_tl421")

@@ -34,7 +34,6 @@ func dash():
 		is_dashing = false
 	
 func slide(speed):
-	print ("sliding")
 	sliding = true
 	velocity.x += speed * sign(dir)
 
