@@ -186,10 +186,16 @@ animations = [{
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ya4ey"]
 bg_color = Color(0.6, 0.6, 0.6, 0)
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1ajci"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qq887"]
 bg_color = Color(0.6, 0.6, 0.6, 0)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7vrkn"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rcqid"]
 bg_color = Color(0.6, 0.6, 0.6, 0)
 
 [sub_resource type="Theme" id="Theme_5pajh"]
@@ -199,10 +205,12 @@ Button/colors/font_color = Color(0.09411765, 0.09019608, 0.5254902, 1)
 Button/font_sizes/font_size = 49
 Button/fonts/font = ExtResource("5_1ajci")
 Button/styles/hover = SubResource("StyleBoxFlat_ya4ey")
+Button/styles/hover_pressed = SubResource("StyleBoxFlat_1ajci")
 Button/styles/normal = SubResource("StyleBoxFlat_qq887")
 Button/styles/pressed = SubResource("StyleBoxFlat_7vrkn")
 Label/colors/font_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
 Label/fonts/font = ExtResource("5_1ajci")
+Label/styles/normal = SubResource("StyleBoxFlat_rcqid")
 
 [sub_resource type="GDScript" id="GDScript_saq78"]
 
@@ -601,22 +609,6 @@ animations = [{
 "speed": 67.0
 }]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rcqid"]
-bg_color = Color(0.6, 0.6, 0.6, 0)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1ajci"]
-bg_color = Color(0.6, 0.6, 0.6, 0)
-
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_rcqid"]
-
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_u68oe"]
-
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_p5avb"]
-
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_tl421"]
-
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_povaq"]
-
 [node name="mainMenu" type="Control" unique_id=1609928965]
 process_mode = 3
 layout_mode = 3
@@ -662,17 +654,15 @@ anchors_preset = 13
 anchor_left = 0.5
 anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = 500.0
+offset_left = 487.0
 offset_top = 244.0
-offset_right = 616.0
+offset_right = 629.0
 offset_bottom = 284.0
 grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("2_rcqid")
-theme_type_variation = &"FlatButton"
 theme_override_font_sizes/font_size = 35
 text = "Play"
-flat = true
 script = ExtResource("4_qywvv")
 
 [node name="options" type="Button" parent="titleScreen" unique_id=1057455110]
@@ -681,9 +671,9 @@ anchors_preset = 13
 anchor_left = 0.5
 anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = 486.0
+offset_left = 445.0
 offset_top = 319.0
-offset_right = 626.0
+offset_right = 667.0
 offset_bottom = 359.0
 grow_horizontal = 2
 grow_vertical = 2
@@ -691,7 +681,6 @@ theme = ExtResource("2_rcqid")
 theme_override_font_sizes/font_size = 35
 text = "Options
 "
-flat = true
 script = ExtResource("4_qywvv")
 
 [node name="quit" type="Button" parent="titleScreen" unique_id=180450714]
@@ -710,7 +699,6 @@ theme = ExtResource("2_rcqid")
 theme_override_font_sizes/font_size = 35
 text = "Quit
 "
-flat = true
 script = ExtResource("4_qywvv")
 
 [node name="howToPlay" type="Button" parent="titleScreen" unique_id=1556285866]
@@ -719,16 +707,15 @@ anchors_preset = 13
 anchor_left = 0.5
 anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = 403.0
+offset_left = 393.0
 offset_top = 474.0
-offset_right = 721.0
+offset_right = 731.0
 offset_bottom = 514.0
 grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("2_rcqid")
 theme_override_font_sizes/font_size = 33
 text = "How To Play"
-flat = true
 script = ExtResource("4_qywvv")
 
 [node name="deathScreen" type="Control" parent="." unique_id=588241483]
@@ -1080,13 +1067,14 @@ anchors_preset = 13
 anchor_left = 0.5
 anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = 500.0
+offset_left = 397.0
 offset_top = 244.0
-offset_right = 616.0
+offset_right = 719.0
 offset_bottom = 284.0
 grow_horizontal = 2
 grow_vertical = 2
-theme = SubResource("Theme_5pajh")
+theme = ExtResource("2_rcqid")
+theme_override_font_sizes/font_size = 50
 text = "Unpause"
 script = ExtResource("4_qywvv")
 
@@ -1102,7 +1090,8 @@ offset_right = 718.5
 offset_bottom = 355.0
 grow_horizontal = 2
 grow_vertical = 2
-theme = SubResource("Theme_5pajh")
+theme = ExtResource("2_rcqid")
+theme_override_font_sizes/font_size = 50
 text = "Options
 "
 script = ExtResource("4_qywvv")
@@ -1113,13 +1102,14 @@ anchors_preset = 13
 anchor_left = 0.5
 anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = 133.0
+offset_left = 136.0
 offset_top = 391.0
-offset_right = 979.0
+offset_right = 972.0
 offset_bottom = 431.0
 grow_horizontal = 2
 grow_vertical = 2
-theme = SubResource("Theme_5pajh")
+theme = ExtResource("2_rcqid")
+theme_override_font_sizes/font_size = 50
 text = "Return To Main Menu
 "
 script = ExtResource("4_qywvv")
@@ -1220,32 +1210,24 @@ anchors_preset = 13
 anchor_left = 0.5
 anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = -10.0
-offset_top = -15.0
-offset_right = 272.0
-offset_bottom = 25.0
+offset_left = -15.0
+offset_top = 5.0
+offset_right = 187.0
+offset_bottom = 45.0
 grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("2_rcqid")
 theme_override_font_sizes/font_size = 36
-theme_override_styles/normal = SubResource("StyleBoxFlat_rcqid")
-theme_override_styles/pressed = SubResource("StyleBoxFlat_1ajci")
-theme_override_styles/hover = SubResource("StyleBoxTexture_rcqid")
 text = "Return"
-alignment = 0
 script = ExtResource("4_qywvv")
 
 [node name="CheckBox" type="CheckBox" parent="options" unique_id=1890076427]
 layout_mode = 0
-offset_left = 345.0
+offset_left = 373.0
 offset_top = 452.0
-offset_right = 815.0
+offset_right = 787.0
 offset_bottom = 479.0
 theme = ExtResource("2_rcqid")
-theme_override_styles/pressed = SubResource("StyleBoxEmpty_u68oe")
-theme_override_styles/hover = SubResource("StyleBoxEmpty_p5avb")
-theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_tl421")
-theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_povaq")
 text = "Disable Death Screen Animation"
 
 [node name="sound" type="Control" parent="." unique_id=1429411355]
