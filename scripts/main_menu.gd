@@ -29,7 +29,6 @@ func _ready() -> void:
 	startScreen.modulate.a = 1.0
 	startScreen.hide()
 
-
 "func _input(event: InputEvent) -> void:
 	if not startScreen.visible:
 		return
@@ -40,16 +39,29 @@ func _ready() -> void:
 		any_input_pressed.emit()"
 
 func _process(_delta: float) -> void:
-	if global.pause_toggle:
+	if Input.is_action_just_pressed("esc"):
+			toggle_pause()
+			
+func toggle_pause() -> void:
+	global.pause_toggle = !global.pause_toggle
+	"music_player1.stream_paused = !music_player1.stream_paused
+	music_player2.stream_paused = !music_player2.stream_paused"
+	
+	if global.pause_toggle == true:
+		Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
+		Engine.time_scale = 0.0
 		pauseMenu.show()
 		if not visible:
 			show_toggle = false
 			show()
 	else:
+		Engine.time_scale = 1.0
 		pauseMenu.hide()
 		if not show_toggle:
 			show_toggle = true
 			hide()
+		await get_tree().process_frame
+		Input.set_mouse_mode(Input.MOUSE_MODE_HIDDEN)
 
 func _update_audio_bus(bus_name: String, value: float, divisor: float) -> void:
 	var bus_idx := AudioServer.get_bus_index(bus_name)

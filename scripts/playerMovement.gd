@@ -13,6 +13,8 @@ var dash_count = 1
 var dash_speed = 650.0
 var dash_duration = 0.3
 var dash_y_boost = -400.0
+var sliding = false
+var slide_accel = 2200
 
 func groundPound():
 	is_ground_pounding = true
@@ -31,6 +33,10 @@ func dash():
 		await get_tree().create_timer(dash_duration).timeout
 		is_dashing = false
 	
+func slide(speed):
+	print ("sliding")
+	sliding = true
+	velocity.x += speed * sign(dir)
 
 func _physics_process(delta: float) -> void:
 	if global.player_active == true:
@@ -48,8 +54,15 @@ func _physics_process(delta: float) -> void:
 			if not is_ground_pounding:
 				velocity.y = jump_vel
 			is_ground_pounding = false	
+			
 		if Input.is_action_just_pressed("down") and not is_on_floor() and is_ground_pounding == false:
 			groundPound()
+			
+		if Input.is_action_pressed("down") and is_on_floor() and is_ground_pounding == false:
+			slide(slide_accel * delta)
+		else:
+			sliding = false
+
 		if is_ground_pounding == false and is_dashing == false:
 			if Input.get_axis("left", "right") != 0:
 				dir = Input.get_axis("left", "right")
