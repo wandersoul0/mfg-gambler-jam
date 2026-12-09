@@ -8,6 +8,7 @@ extends Control
 @onready var brightnessSlider = $options/brightness
 @onready var musicVolumeSlider = $options/musicVolume
 @onready var masterVolumeSlider = $options/masterVolume
+@onready var lever = $gamblingMenu/slotMachineMain/lever
 signal any_input_pressed
 var show_toggle := true
 

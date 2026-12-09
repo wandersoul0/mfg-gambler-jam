@@ -1,0 +1,13 @@
+[gd_resource type="Theme" format=3 uid="uid://dtf6ftse44j4l"]
+
+[ext_resource type="FontFile" uid="uid://bbfbh2rhapnqc" path="res://graphics/fonts/dogicapixelbold.otf" id="1_408xm"]
+
+[resource]
+default_font = ExtResource("1_408xm")
+Button/colors/font_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
+Button/colors/font_hover_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
+Button/colors/font_hover_pressed_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
+Button/colors/font_pressed_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
+Button/colors/icon_normal_color = Color(1, 1, 1, 0)
+Button/fonts/font = ExtResource("1_408xm")
+Label/colors/font_color = Color(0.105882354, 0.09019608, 0.5254902, 1)

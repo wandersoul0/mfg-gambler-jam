@@ -2,10 +2,11 @@
 
 [ext_resource type="FontFile" uid="uid://qt6lhpqg00ef" path="res://graphics/fonts/title.TTF" id="1_7vrkn"]
 [ext_resource type="Script" uid="uid://ccumb5kn67wxx" path="res://scripts/main_menu.gd" id="1_fu7sn"]
-[ext_resource type="Theme" uid="uid://05cp4qufl6op" path="res://graphics/fonts/mainText.tres" id="2_fu7sn"]
+[ext_resource type="Theme" uid="uid://dtf6ftse44j4l" path="res://graphics/fonts/mainPixelTheme.tres" id="2_rcqid"]
+[ext_resource type="FontFile" uid="uid://b5kjq3p0cn5gy" path="res://graphics/fonts/main.otf" id="4_jix8l"]
 [ext_resource type="Script" uid="uid://ccojn3a1i2pqd" path="res://scripts/buttonSounds.gd" id="4_qywvv"]
-[ext_resource type="Theme" uid="uid://c7oqav0bx4aqi" path="res://graphics/fonts/title.tres" id="5_w44g7"]
-[ext_resource type="Theme" uid="uid://dw4xacoqucj3u" path="res://graphics/fonts/secondaryText.tres" id="6_5pajh"]
+[ext_resource type="FontFile" uid="uid://bbfbh2rhapnqc" path="res://graphics/fonts/dogicapixelbold.otf" id="5_1ajci"]
+[ext_resource type="FontFile" uid="uid://h4ritlir4nv7" path="res://graphics/fonts/secondary.ttf" id="7_7b55j"]
 [ext_resource type="Script" uid="uid://b46w3j08g2286" path="res://scripts/guiding_light_eye.gd" id="19_svtp6"]
 [ext_resource type="AudioStream" uid="uid://0n41a3ef4c7o" path="res://audio/sfx/click1.wav" id="20_8egab"]
 [ext_resource type="AudioStream" uid="uid://b2igielhfinnf" path="res://audio/sfx/click2.wav" id="21_svtp6"]
@@ -182,11 +183,423 @@ animations = [{
 "speed": 10.0
 }]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ya4ey"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qq887"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7vrkn"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="Theme" id="Theme_5pajh"]
+default_font = ExtResource("4_jix8l")
+default_font_size = 62
+Button/colors/font_color = Color(0.09411765, 0.09019608, 0.5254902, 1)
+Button/font_sizes/font_size = 49
+Button/fonts/font = ExtResource("5_1ajci")
+Button/styles/hover = SubResource("StyleBoxFlat_ya4ey")
+Button/styles/normal = SubResource("StyleBoxFlat_qq887")
+Button/styles/pressed = SubResource("StyleBoxFlat_7vrkn")
+Label/colors/font_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
+Label/fonts/font = ExtResource("5_1ajci")
+
 [sub_resource type="GDScript" id="GDScript_saq78"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_iotk1"]
+bg_color = Color(0.60284287, 0.602843, 0.60284287, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_glbon"]
+bg_color = Color(0, 0, 0, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_w44g7"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="Theme" id="Theme_j7ex8"]
+default_font = ExtResource("7_7b55j")
+default_font_size = 25
+Button/font_sizes/font_size = 20
+Button/fonts/font = ExtResource("7_7b55j")
+Button/styles/focus = SubResource("StyleBoxFlat_iotk1")
+Button/styles/normal = SubResource("StyleBoxFlat_glbon")
+CheckBox/colors/checkbox_unchecked_color = Color(4.6423554, 4.6423554, 4.6423554, 1)
+CheckBox/colors/font_color = Color(0.7079658, 0.70796674, 0.7079661, 1)
+CheckBox/colors/font_hover_color = Color(0.9490196, 0.9490196, 0.9490196, 1)
+CheckBox/colors/font_hover_pressed_color = Color(1, 1, 1, 1)
+CheckBox/colors/font_pressed_color = Color(1, 1, 1, 1)
+CheckBox/colors/icon_hover_color = Color(0, 0, 0, 0)
+CheckBox/colors/icon_hover_pressed_color = Color(0, 0, 0, 0)
+CheckBox/colors/icon_pressed_color = Color(0, 0, 0, 0)
+LineEdit/styles/focus = SubResource("StyleBoxFlat_w44g7")
 
 [sub_resource type="GDScript" id="GDScript_8uw0o"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qok74"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3337h"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ukcrh"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_a8gd2"]
+bg_color = Color(0, 0, 0, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7kre3"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hstxw"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_h6mv7"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="Theme" id="Theme_8egab"]
+default_font = ExtResource("7_7b55j")
+default_font_size = 25
+Button/colors/font_color = Color(0.80219066, 0.8021912, 0.8021908, 1)
+Button/colors/font_hover_color = Color(0.95, 0.95, 0.95, 1)
+Button/colors/font_pressed_color = Color(1, 1, 1, 1)
+Button/font_sizes/font_size = 20
+Button/fonts/font = ExtResource("7_7b55j")
+Button/styles/focus = SubResource("StyleBoxFlat_qok74")
+Button/styles/hover = SubResource("StyleBoxFlat_3337h")
+Button/styles/hover_pressed = SubResource("StyleBoxFlat_ukcrh")
+Button/styles/normal = SubResource("StyleBoxFlat_a8gd2")
+Button/styles/pressed = SubResource("StyleBoxFlat_7kre3")
+LineEdit/fonts/font = ExtResource("1_7vrkn")
+LineEdit/styles/focus = SubResource("StyleBoxFlat_hstxw")
+LineEdit/styles/normal = SubResource("StyleBoxFlat_h6mv7")
+
 [sub_resource type="GDScript" id="GDScript_ql5ya"]
+
+[sub_resource type="PortableCompressedTexture2D" id="PortableCompressedTexture2D_flqon"]
+_data = PackedByteArray("AAADAAUAAAABAAAAgAAAAIAAAADWAAAAUklGRs4AAABXRUJQVlA4TMIAAAAvf8AfEBcgEEhxFuMsEEhxHsMsEEgCnGvu+Q+of+A4Ati0KY6QztMRUL6z/sF50PmTtWYdWU2Z7iL6PwGzZ/gEkqwdiAYcKEgQYT62BbKSas1oOxLMMsbOEghaChhGSUDDIQCAomhL7BrbqcxhN2MnV6dNGBU6NOBSjMhhfEJGnjG6xrYKHS16FdqEUaFDHfqhTMHRrrbEqLCRQZdm4Jl/gRMiYY4V1gwSxrETSE8nJ2H8dVNczNy94mJ0R04gPZ2/hw==")
+size_override = Vector2(128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rcqid"]
+atlas = SubResource("PortableCompressedTexture2D_flqon")
+region = Rect2(0, 0, 128, 128)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_1ajci"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rcqid")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="PortableCompressedTexture2D" id="PortableCompressedTexture2D_rcqid"]
+_data = PackedByteArray("AAADAAUAAAABAAAAZAAAAGMAAAB2AwAAUklGRm4DAABXRUJQVlA4TGIDAAAvY4AYEBcgEEhxFuMsEEhxHsMsEEgCnGtuAUGR/6MF1H+BjmPbcWTpPuCpB48yZNQGeh0kkCpbBej+ya4kkFpGm+1Nf6CsHoUWl6n3xKzcQUT/HRiSJEgxFLt7ybhnRJLsQJIDZpLERJIyG06uS67rXDcw55zfsZRSPvJql+Bnu4TvXlz67NInn86PTK21fiICkNgjRbATVZ0HAPhwIhADAC3RAcARCjm7eBFQdm0RbQAaYkQ0YgShOSGyT28AR+REG7Za13wQAUdt2zwksFO01G0vCwWeKprqjaXWZXUjLT+a1UHTut0O+7rlymut9fburJ7UjdflTX76f+N/y7ruLUtdeFu33alrw+rUkz/f6rZuDbXWxdS98r+9bas2yxts27p6+6FutTmH/Zda/z/sB+ac8zuWUspHjs85Zw5PpRR+dq1LM3s7HC/Hme/M1VLfcyZJTq5LrutcN0R3B7g7YDaYjDzggYe3/8R3Ly59dumTT+cHZlAETAxISJSgUHYxQOY7UkM4hBBMRGSCSgMA3JUcCdBDjNFAwE6C2jgA0NZ40IhgROQAxUERJ8IRAGg7P/SQaFTVBBOARPEAYB76OwBwhELmIcCLJgLK7iQETLzcAcCNTow4ESMI8wAvRstSy+e91u2jTYgUOVGzG5yIgKM69bZsn7jVumabBHYKry6HzYGnCvPzoW57WVhqXVY3Mn/ebqtXbyyrA2/xfjzs65Yrr7XW27uTdbt5deN1MXx9zfkdf/21lI8cn3POHJ5KKRz647zwYoe9HY52h5k525Ric802n4vNTJKcXJdc17luiO4OcHfAbDAZecADD2//ie9eXPrs0iefzg/MIIC+MCKGSBGIsoNomAcRgxMRcFQHCTpRgXCxSWCnOIkHdeCp4gwqIbIHYnAj86BnSOyDAy+GBgkawRFAOgtnUI7RQ8ABqaGLAXJPagiHEIKJiExQaQCAu5IjAXqIMRoI2Elw/7gDAG2NB40IRkQOUBzU/eOOAEDb+aGHRKOqJpgAJIoHAPPQ3wGAIxQyDwFeNBFQdichYOLlDgBudGLEiRhBmAd4MVqWWvj6mvM7/vprKR85PuecOTyVUjj0x3nhxQ57OxztDjNztinF5pptPhebmSQ5uS65rnPdEN0d4O6A2WAyAg==")
+size_override = Vector2(100, 99)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1ajci"]
+atlas = SubResource("PortableCompressedTexture2D_rcqid")
+region = Rect2(25, 0, 25, 33)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7b55j"]
+atlas = SubResource("PortableCompressedTexture2D_rcqid")
+region = Rect2(50, 0, 25, 33)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5pajh"]
+atlas = SubResource("PortableCompressedTexture2D_rcqid")
+region = Rect2(75, 0, 25, 33)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j7ex8"]
+atlas = SubResource("PortableCompressedTexture2D_rcqid")
+region = Rect2(0, 33, 25, 33)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a8gd2"]
+atlas = SubResource("PortableCompressedTexture2D_rcqid")
+region = Rect2(25, 33, 25, 33)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hstxw"]
+atlas = SubResource("PortableCompressedTexture2D_rcqid")
+region = Rect2(50, 33, 25, 33)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8egab"]
+atlas = SubResource("PortableCompressedTexture2D_rcqid")
+region = Rect2(75, 33, 25, 33)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gw5y6"]
+atlas = SubResource("PortableCompressedTexture2D_rcqid")
+region = Rect2(0, 66, 25, 33)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_svtp6"]
+atlas = SubResource("PortableCompressedTexture2D_rcqid")
+region = Rect2(25, 66, 25, 33)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1dfpl"]
+atlas = SubResource("PortableCompressedTexture2D_rcqid")
+region = Rect2(50, 66, 25, 33)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qywvv"]
+atlas = SubResource("PortableCompressedTexture2D_rcqid")
+region = Rect2(75, 66, 25, 33)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_1acrt"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1ajci")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7b55j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5pajh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j7ex8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a8gd2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hstxw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8egab")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gw5y6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_svtp6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1dfpl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qywvv")
+}],
+"loop": 1,
+"name": &"spin",
+"speed": 34.0
+}]
+
+[sub_resource type="PortableCompressedTexture2D" id="PortableCompressedTexture2D_1ajci"]
+_data = PackedByteArray("AAADAAUAAAABAAAARgAAALkAAADkAgAAUklGRtwCAABXRUJQVlA4TM8CAAAvRQAuEB8gECBkuPFfZUMgQAjx4r+KQIAQ6Eu2+Q/AT1sCJWnb2zYSO4Cdu++hS/Qk6QAuggtM2uMQniMkFfeTIJsvq4S1832wHgehA2pI4kfn7mVE/8kmbeye/tE4VFVYs6MuOmKlMUWdt2K66UeDndIlWVqAzdIzjuUozzpU01nZjnqiMUI607dTukRIF2hMWd++EYcq6uwHJK3t5fO+lUoq/bq4TId7UklFn1yKP0cfXOKn6IMKPhy8Zl8q3cPjI1EqPQO2EKTS03ekvIcflA1YqVQDDoxUUhjt0FoqKW5Xfy6qSip9Etc4VNGOuuiIlcYUdd7K+tFgp4+iHbUMK340jmWm83amsxPxY6Ix4sdM30ofdVrby+d9mw64vMCmk9Gvi8t0uDeWZgbq6INL/DQvmTgKPhy8Zj8vjfD4SJRKz4AtBKn09B0p7+EHZQNWKtWAAyOVFEY7tJZKitvVn4uqkkpfpGscqnEo0Y46veDqefVVulP99wsmnYxOuEqY9Ox/F95O4gmbC2+jx10MNg7UYWBzPtjwYl4aMbA9HgInbI8JDDwFthA4npeQ8HbKe/hB2YCVSjXgwEglhdEOraWS4nb156KqpNInb41DFe2oJV9pTHNU0HkrahzLbrBNL9mxyggnIwSdtzmHEk7mOqukk5XGTOYnc30rcywzaeDqApvW9vJ536b1XMKkXxeX6XBvLKk4sEn8FH1w85IKnoPX7AcfstI9PD4SpdIzYAtBKj19R8p7+EHZgJVKNeDASCWF0Q6tpZLidvXnoqqk0lvuK40p6rwVNY5lN1ix3exYiTpvm6MRVmrLsnbTC+bdGY0p69uZfs6xFE2hzhb0bSYPFXX2I5LW9vJ5385KmV8Xl+lwLytNog8uxZ+jT1NpEnw4eM1+Vprg8ZGYlWZgCyErvUOFfXA2YLNSxoHJSjNGO7TOSjO3qz8XQmlUAQA=")
+size_override = Vector2(70, 185)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3wgol"]
+atlas = SubResource("PortableCompressedTexture2D_1ajci")
+region = Rect2(0, 0, 14, 37)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1acrt"]
+atlas = SubResource("PortableCompressedTexture2D_1ajci")
+region = Rect2(14, 0, 14, 37)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vr8o3"]
+atlas = SubResource("PortableCompressedTexture2D_1ajci")
+region = Rect2(28, 0, 14, 37)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1a85y"]
+atlas = SubResource("PortableCompressedTexture2D_1ajci")
+region = Rect2(42, 0, 14, 37)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hl5e0"]
+atlas = SubResource("PortableCompressedTexture2D_1ajci")
+region = Rect2(56, 0, 14, 37)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_engjn"]
+atlas = SubResource("PortableCompressedTexture2D_1ajci")
+region = Rect2(0, 37, 14, 37)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6h3lr"]
+atlas = SubResource("PortableCompressedTexture2D_1ajci")
+region = Rect2(14, 37, 14, 37)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dj67d"]
+atlas = SubResource("PortableCompressedTexture2D_1ajci")
+region = Rect2(28, 37, 14, 37)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6vcge"]
+atlas = SubResource("PortableCompressedTexture2D_1ajci")
+region = Rect2(42, 37, 14, 37)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ip0br"]
+atlas = SubResource("PortableCompressedTexture2D_1ajci")
+region = Rect2(56, 37, 14, 37)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xyero"]
+atlas = SubResource("PortableCompressedTexture2D_1ajci")
+region = Rect2(0, 74, 14, 37)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tcusk"]
+atlas = SubResource("PortableCompressedTexture2D_1ajci")
+region = Rect2(14, 74, 14, 37)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4puye"]
+atlas = SubResource("PortableCompressedTexture2D_1ajci")
+region = Rect2(28, 74, 14, 37)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q13xq"]
+atlas = SubResource("PortableCompressedTexture2D_1ajci")
+region = Rect2(42, 74, 14, 37)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u43bj"]
+atlas = SubResource("PortableCompressedTexture2D_1ajci")
+region = Rect2(56, 74, 14, 37)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jvjdd"]
+atlas = SubResource("PortableCompressedTexture2D_1ajci")
+region = Rect2(0, 111, 14, 37)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yxnar"]
+atlas = SubResource("PortableCompressedTexture2D_1ajci")
+region = Rect2(14, 111, 14, 37)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eku7s"]
+atlas = SubResource("PortableCompressedTexture2D_1ajci")
+region = Rect2(28, 111, 14, 37)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c6nra"]
+atlas = SubResource("PortableCompressedTexture2D_1ajci")
+region = Rect2(42, 111, 14, 37)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qw82i"]
+atlas = SubResource("PortableCompressedTexture2D_1ajci")
+region = Rect2(56, 111, 14, 37)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1468l"]
+atlas = SubResource("PortableCompressedTexture2D_1ajci")
+region = Rect2(0, 148, 14, 37)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_01xyg"]
+atlas = SubResource("PortableCompressedTexture2D_1ajci")
+region = Rect2(14, 148, 14, 37)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_764ux"]
+atlas = SubResource("PortableCompressedTexture2D_1ajci")
+region = Rect2(28, 148, 14, 37)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wadof"]
+atlas = SubResource("PortableCompressedTexture2D_1ajci")
+region = Rect2(42, 148, 14, 37)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_b4jiv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3wgol")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1acrt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vr8o3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1a85y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hl5e0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_engjn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6h3lr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dj67d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6vcge")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ip0br")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xyero")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tcusk")
+}, {
+"duration": 1.6666666,
+"texture": SubResource("AtlasTexture_4puye")
+}, {
+"duration": 1.6666666,
+"texture": SubResource("AtlasTexture_4puye")
+}, {
+"duration": 1.6666666,
+"texture": SubResource("AtlasTexture_4puye")
+}, {
+"duration": 1.6666666,
+"texture": SubResource("AtlasTexture_tcusk")
+}, {
+"duration": 1.6666666,
+"texture": SubResource("AtlasTexture_q13xq")
+}, {
+"duration": 1.6666666,
+"texture": SubResource("AtlasTexture_xyero")
+}, {
+"duration": 1.6666666,
+"texture": SubResource("AtlasTexture_u43bj")
+}, {
+"duration": 1.6666666,
+"texture": SubResource("AtlasTexture_ip0br")
+}, {
+"duration": 1.6666666,
+"texture": SubResource("AtlasTexture_jvjdd")
+}, {
+"duration": 1.6666666,
+"texture": SubResource("AtlasTexture_6vcge")
+}, {
+"duration": 1.6666666,
+"texture": SubResource("AtlasTexture_yxnar")
+}, {
+"duration": 1.6666666,
+"texture": SubResource("AtlasTexture_dj67d")
+}, {
+"duration": 1.6666666,
+"texture": SubResource("AtlasTexture_eku7s")
+}, {
+"duration": 1.6666666,
+"texture": SubResource("AtlasTexture_6h3lr")
+}, {
+"duration": 1.6666666,
+"texture": SubResource("AtlasTexture_c6nra")
+}, {
+"duration": 1.6666666,
+"texture": SubResource("AtlasTexture_engjn")
+}, {
+"duration": 1.6666666,
+"texture": SubResource("AtlasTexture_qw82i")
+}, {
+"duration": 1.6666666,
+"texture": SubResource("AtlasTexture_hl5e0")
+}, {
+"duration": 1.6666666,
+"texture": SubResource("AtlasTexture_1468l")
+}, {
+"duration": 1.6666666,
+"texture": SubResource("AtlasTexture_1a85y")
+}, {
+"duration": 1.6666666,
+"texture": SubResource("AtlasTexture_01xyg")
+}, {
+"duration": 1.6666666,
+"texture": SubResource("AtlasTexture_764ux")
+}, {
+"duration": 1.6666666,
+"texture": SubResource("AtlasTexture_764ux")
+}, {
+"duration": 1.6666666,
+"texture": SubResource("AtlasTexture_1acrt")
+}, {
+"duration": 1.6666666,
+"texture": SubResource("AtlasTexture_wadof")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 67.0
+}]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_u68oe"]
 
@@ -210,9 +623,10 @@ script = ExtResource("1_fu7sn")
 layout_mode = 0
 offset_right = 1152.0
 offset_bottom = 648.0
-color = Color(0, 0, 0, 1)
+color = Color(0.3529412, 0.3372549, 0.8235294, 1)
 
 [node name="titleScreen" type="Control" parent="." unique_id=635566281]
+visible = false
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
@@ -229,7 +643,7 @@ offset_right = 789.0
 offset_bottom = 157.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_fonts/font = ExtResource("1_7vrkn")
+theme = ExtResource("2_rcqid")
 theme_override_font_sizes/font_size = 85
 text = "blank"
 horizontal_alignment = 1
@@ -247,8 +661,11 @@ offset_right = 616.0
 offset_bottom = 284.0
 grow_horizontal = 2
 grow_vertical = 2
-theme = ExtResource("2_fu7sn")
+theme = ExtResource("2_rcqid")
+theme_type_variation = &"FlatButton"
+theme_override_font_sizes/font_size = 35
 text = "Play"
+flat = true
 script = ExtResource("4_qywvv")
 
 [node name="options" type="Button" parent="titleScreen" unique_id=1057455110]
@@ -263,9 +680,11 @@ offset_right = 626.0
 offset_bottom = 359.0
 grow_horizontal = 2
 grow_vertical = 2
-theme = ExtResource("2_fu7sn")
+theme = ExtResource("2_rcqid")
+theme_override_font_sizes/font_size = 35
 text = "Options
 "
+flat = true
 script = ExtResource("4_qywvv")
 
 [node name="quit" type="Button" parent="titleScreen" unique_id=180450714]
@@ -280,9 +699,11 @@ offset_right = 626.0
 offset_bottom = 440.0
 grow_horizontal = 2
 grow_vertical = 2
-theme = ExtResource("2_fu7sn")
+theme = ExtResource("2_rcqid")
+theme_override_font_sizes/font_size = 35
 text = "Quit
 "
+flat = true
 script = ExtResource("4_qywvv")
 
 [node name="howToPlay" type="Button" parent="titleScreen" unique_id=1556285866]
@@ -297,11 +718,11 @@ offset_right = 684.0
 offset_bottom = 523.0
 grow_horizontal = 2
 grow_vertical = 2
-theme = ExtResource("6_5pajh")
+theme = ExtResource("2_rcqid")
 theme_type_variation = &"FlatButton"
-theme_override_colors/font_color = Color(1, 0, 0, 1)
 theme_override_font_sizes/font_size = 48
 text = "How To Play"
+flat = true
 script = ExtResource("4_qywvv")
 
 [node name="deathScreen" type="Control" parent="." unique_id=588241483]
@@ -364,7 +785,7 @@ offset_left = 644.0
 offset_top = 305.0
 offset_right = 724.0
 offset_bottom = 337.0
-theme = ExtResource("2_fu7sn")
+theme = SubResource("Theme_5pajh")
 theme_override_font_sizes/font_size = 24
 text = "Play Again"
 alignment = 0
@@ -376,7 +797,7 @@ offset_left = 396.0
 offset_top = 305.0
 offset_right = 512.0
 offset_bottom = 337.0
-theme = ExtResource("2_fu7sn")
+theme = SubResource("Theme_5pajh")
 theme_override_font_sizes/font_size = 24
 text = "Return To Title"
 alignment = 2
@@ -388,7 +809,7 @@ offset_left = 644.0
 offset_top = 334.0
 offset_right = 693.0
 offset_bottom = 357.0
-theme = ExtResource("2_fu7sn")
+theme = SubResource("Theme_5pajh")
 theme_override_colors/font_color = Color(0.7313316, 0.7313315, 0.73133147, 1)
 theme_override_font_sizes/font_size = 20
 text = "Score:"
@@ -400,7 +821,7 @@ offset_left = 300.0
 offset_top = 200.0
 offset_right = 855.0
 offset_bottom = 229.0
-theme = ExtResource("6_5pajh")
+theme = SubResource("Theme_j7ex8")
 theme_override_colors/font_color = Color(0.7313316, 0.7313315, 0.73133147, 1)
 theme_override_font_sizes/font_size = 27
 text = "it's not as hard as you think it is."
@@ -413,7 +834,7 @@ offset_left = 300.0
 offset_top = 418.0
 offset_right = 855.0
 offset_bottom = 447.0
-theme = ExtResource("6_5pajh")
+theme = SubResource("Theme_j7ex8")
 theme_override_colors/font_color = Color(0.7313316, 0.7313315, 0.73133147, 1)
 theme_override_font_sizes/font_size = 27
 text = "endure, so you can endure even more."
@@ -426,7 +847,7 @@ offset_left = 399.0
 offset_top = 334.0
 offset_right = 532.0
 offset_bottom = 357.0
-theme = ExtResource("2_fu7sn")
+theme = SubResource("Theme_5pajh")
 theme_override_colors/font_color = Color(0.7313316, 0.7313315, 0.73133147, 1)
 theme_override_font_sizes/font_size = 20
 text = "Difficulty:"
@@ -447,7 +868,7 @@ anchor_top = 0.45
 anchor_right = 18.1125
 anchor_bottom = 3.075
 grow_horizontal = 2
-theme = ExtResource("5_w44g7")
+theme = SubResource("Theme_8egab")
 theme_override_font_sizes/font_size = 100
 text = "Success"
 horizontal_alignment = 1
@@ -462,7 +883,7 @@ anchor_top = 5.275
 anchor_right = 17.55
 anchor_bottom = 6.5
 grow_horizontal = 2
-theme = ExtResource("6_5pajh")
+theme = SubResource("Theme_j7ex8")
 theme_override_font_sizes/font_size = 40
 text = "Time: 1 Miunte"
 horizontal_alignment = 1
@@ -476,15 +897,148 @@ anchor_top = 4.0
 anchor_right = 17.55
 anchor_bottom = 5.125
 grow_horizontal = 2
-theme = ExtResource("6_5pajh")
+theme = SubResource("Theme_j7ex8")
 theme_override_font_sizes/font_size = 40
 text = "Difficulty: 1000"
 horizontal_alignment = 1
 script = SubResource("GDScript_ql5ya")
 metadata/_edit_use_anchors_ = true
 
-[node name="pauseMenu" type="Control" parent="." unique_id=1170847839]
+[node name="gamblingMenu" type="Control" parent="." unique_id=663916112]
 visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ColorRect" type="ColorRect" parent="gamblingMenu" unique_id=34520535]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 645.0
+color = Color(0.3529412, 0.3137255, 0.8235294, 1)
+
+[node name="slotMachineMain" type="AnimatedSprite2D" parent="gamblingMenu" unique_id=1709566625]
+texture_filter = 1
+position = Vector2(483, 386.00003)
+scale = Vector2(5, 5)
+sprite_frames = SubResource("SpriteFrames_1ajci")
+metadata/_aseprite_wizard_interface_config_ = {
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"embed_tex": true,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"scale": "1.0",
+"should_round_fps": true,
+"slice": "",
+"source": "res://graphics/slotMachine2.aseprite",
+"source_uid": 1876610480907242407
+}
+metadata/_aseprite_wizard_source_file_hash_ = "32e01cbadb11c9e2ba14286baec1df33"
+
+[node name="slotPlate1" type="AnimatedSprite2D" parent="gamblingMenu/slotMachineMain" unique_id=409979254]
+texture_filter = 1
+position = Vector2(-40.19998, -15.60001)
+scale = Vector2(0.99999994, 0.99999994)
+sprite_frames = SubResource("SpriteFrames_1acrt")
+animation = &"spin"
+frame_progress = 0.4559739
+metadata/_aseprite_wizard_interface_config_ = {
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"embed_tex": true,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"scale": "1.0",
+"should_round_fps": true,
+"slice": "",
+"source": "res://graphics/slotPlate.aseprite",
+"source_uid": 1924970725281679706
+}
+metadata/_aseprite_wizard_source_file_hash_ = "ea48fd2b70f1d6cd9c402e167dc91d74"
+
+[node name="slotPlate2" type="AnimatedSprite2D" parent="gamblingMenu/slotMachineMain" unique_id=1983026565]
+texture_filter = 1
+position = Vector2(-11.199997, -15.60001)
+scale = Vector2(0.99999994, 0.99999994)
+sprite_frames = SubResource("SpriteFrames_1acrt")
+animation = &"spin"
+frame_progress = 0.9856332
+metadata/_aseprite_wizard_interface_config_ = {
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"embed_tex": true,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"scale": "1.0",
+"should_round_fps": true,
+"slice": "",
+"source": "res://graphics/slotPlate.aseprite",
+"source_uid": 1924970725281679706
+}
+metadata/_aseprite_wizard_source_file_hash_ = "ea48fd2b70f1d6cd9c402e167dc91d74"
+
+[node name="slotPlate3" type="AnimatedSprite2D" parent="gamblingMenu/slotMachineMain" unique_id=517087304]
+texture_filter = 1
+position = Vector2(17.600014, -15.60001)
+scale = Vector2(0.99999994, 0.99999994)
+sprite_frames = SubResource("SpriteFrames_1acrt")
+animation = &"spin"
+frame_progress = 0.5789286
+metadata/_aseprite_wizard_interface_config_ = {
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"embed_tex": true,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"scale": "1.0",
+"should_round_fps": true,
+"slice": "",
+"source": "res://graphics/slotPlate.aseprite",
+"source_uid": 1924970725281679706
+}
+metadata/_aseprite_wizard_source_file_hash_ = "ea48fd2b70f1d6cd9c402e167dc91d74"
+
+[node name="lever" type="AnimatedSprite2D" parent="gamblingMenu/slotMachineMain" unique_id=934733971]
+texture_filter = 1
+position = Vector2(43, -17.000006)
+sprite_frames = SubResource("SpriteFrames_b4jiv")
+frame = 36
+frame_progress = 1.0
+metadata/_aseprite_wizard_interface_config_ = {
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"embed_tex": true,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"scale": "1.0",
+"should_round_fps": true,
+"slice": "",
+"source": "res://graphics/slotHandle.aseprite",
+"source_uid": 2054281203266590306
+}
+metadata/_aseprite_wizard_source_file_hash_ = "bd5e13dc5433769e463b8c88b2467c03"
+
+[node name="pauseMenu" type="Control" parent="." unique_id=1170847839]
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
@@ -493,7 +1047,7 @@ offset_bottom = 40.0
 layout_mode = 0
 offset_right = 1152.0
 offset_bottom = 648.0
-color = Color(0, 0, 0, 1)
+color = Color(0.3529412, 0.3372549, 0.8235294, 1)
 
 [node name="gamePaused" type="Label" parent="pauseMenu" unique_id=1759321539]
 layout_mode = 1
@@ -503,7 +1057,7 @@ anchor_top = 2.35
 anchor_right = 20.3875
 anchor_bottom = 4.975
 grow_horizontal = 2
-theme = ExtResource("5_w44g7")
+theme = ExtResource("2_rcqid")
 theme_override_font_sizes/font_size = 100
 text = "Game Paused"
 horizontal_alignment = 1
@@ -522,8 +1076,7 @@ offset_right = 616.0
 offset_bottom = 284.0
 grow_horizontal = 2
 grow_vertical = 2
-theme = ExtResource("2_fu7sn")
-theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme = SubResource("Theme_5pajh")
 text = "Unpause"
 script = ExtResource("4_qywvv")
 
@@ -533,13 +1086,13 @@ anchors_preset = 13
 anchor_left = 0.5
 anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = 486.0
-offset_top = 319.0
-offset_right = 626.0
-offset_bottom = 359.0
+offset_left = 393.5
+offset_top = 315.0
+offset_right = 718.5
+offset_bottom = 355.0
 grow_horizontal = 2
 grow_vertical = 2
-theme = ExtResource("2_fu7sn")
+theme = SubResource("Theme_5pajh")
 text = "Options
 "
 script = ExtResource("4_qywvv")
@@ -550,13 +1103,13 @@ anchors_preset = 13
 anchor_left = 0.5
 anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = 486.0
-offset_top = 400.0
-offset_right = 626.0
-offset_bottom = 440.0
+offset_left = 133.0
+offset_top = 391.0
+offset_right = 979.0
+offset_bottom = 431.0
 grow_horizontal = 2
 grow_vertical = 2
-theme = ExtResource("2_fu7sn")
+theme = SubResource("Theme_5pajh")
 text = "Return To Main Menu
 "
 script = ExtResource("4_qywvv")
@@ -579,7 +1132,7 @@ offset_left = 489.0
 offset_top = -112.0
 offset_right = 666.0
 offset_bottom = 91.0
-theme = ExtResource("2_fu7sn")
+theme = SubResource("Theme_5pajh")
 theme_override_font_sizes/font_size = 78
 text = "
 Options"
@@ -592,7 +1145,7 @@ offset_left = 437.0
 offset_top = 142.0
 offset_right = 718.0
 offset_bottom = 158.0
-theme = ExtResource("6_5pajh")
+theme = SubResource("Theme_j7ex8")
 min_value = 5.0
 value = 50.0
 rounded = true
@@ -603,7 +1156,7 @@ offset_left = 527.0
 offset_top = 109.0
 offset_right = 628.0
 offset_bottom = 136.0
-theme = ExtResource("6_5pajh")
+theme = SubResource("Theme_j7ex8")
 text = "Brightness"
 horizontal_alignment = 1
 
@@ -613,7 +1166,7 @@ offset_left = 437.0
 offset_top = 228.0
 offset_right = 718.0
 offset_bottom = 244.0
-theme = ExtResource("6_5pajh")
+theme = SubResource("Theme_j7ex8")
 value = 50.0
 rounded = true
 
@@ -623,7 +1176,7 @@ offset_left = 512.0
 offset_top = 195.0
 offset_right = 644.0
 offset_bottom = 222.0
-theme = ExtResource("6_5pajh")
+theme = SubResource("Theme_j7ex8")
 text = "Matser Volume"
 horizontal_alignment = 1
 
@@ -633,7 +1186,7 @@ offset_left = 437.0
 offset_top = 320.0
 offset_right = 718.0
 offset_bottom = 336.0
-theme = ExtResource("6_5pajh")
+theme = SubResource("Theme_j7ex8")
 max_value = 50.0
 value = 25.0
 rounded = true
@@ -644,7 +1197,7 @@ offset_left = 474.0
 offset_top = 287.0
 offset_right = 681.0
 offset_bottom = 314.0
-theme = ExtResource("6_5pajh")
+theme = SubResource("Theme_j7ex8")
 text = "Music Volume"
 horizontal_alignment = 1
 
@@ -660,7 +1213,7 @@ offset_right = 129.0
 offset_bottom = 28.0
 grow_horizontal = 2
 grow_vertical = 2
-theme = ExtResource("2_fu7sn")
+theme = SubResource("Theme_5pajh")
 theme_override_colors/font_color = Color(1, 0, 0, 1)
 theme_override_font_sizes/font_size = 41
 text = "Return"
@@ -673,7 +1226,7 @@ offset_left = 397.0
 offset_top = 452.0
 offset_right = 762.0
 offset_bottom = 479.0
-theme = ExtResource("6_5pajh")
+theme = SubResource("Theme_j7ex8")
 theme_override_styles/pressed = SubResource("StyleBoxEmpty_u68oe")
 theme_override_styles/hover = SubResource("StyleBoxEmpty_p5avb")
 theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_tl421")
