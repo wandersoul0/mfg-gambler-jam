@@ -16,5 +16,8 @@ func _physics_process(delta: float) -> void:
 		velocity.x = move_toward(velocity.x, direction * base_run_speed, accel)
 	else:
 		velocity.x = move_toward(velocity.x, 0, decel)
-
+	
+	if Input.is_action_just_pressed("Shoot"):
+		pass
+	
 	move_and_slide()
