@@ -601,6 +601,14 @@ animations = [{
 "speed": 67.0
 }]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rcqid"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1ajci"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_rcqid"]
+
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_u68oe"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_p5avb"]
@@ -626,7 +634,6 @@ offset_bottom = 648.0
 color = Color(0.3529412, 0.3372549, 0.8235294, 1)
 
 [node name="titleScreen" type="Control" parent="." unique_id=635566281]
-visible = false
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
@@ -712,15 +719,14 @@ anchors_preset = 13
 anchor_left = 0.5
 anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = 440.0
-offset_top = 483.0
-offset_right = 684.0
-offset_bottom = 523.0
+offset_left = 403.0
+offset_top = 474.0
+offset_right = 721.0
+offset_bottom = 514.0
 grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("2_rcqid")
-theme_type_variation = &"FlatButton"
-theme_override_font_sizes/font_size = 48
+theme_override_font_sizes/font_size = 33
 text = "How To Play"
 flat = true
 script = ExtResource("4_qywvv")
@@ -905,6 +911,7 @@ script = SubResource("GDScript_ql5ya")
 metadata/_edit_use_anchors_ = true
 
 [node name="gamblingMenu" type="Control" parent="." unique_id=663916112]
+visible = false
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
@@ -1135,7 +1142,7 @@ offset_left = 310.0
 offset_top = -85.0
 offset_right = 827.0
 offset_bottom = 118.0
-theme = SubResource("Theme_5pajh")
+theme = ExtResource("2_rcqid")
 theme_override_font_sizes/font_size = 78
 text = "
 Options"
@@ -1219,8 +1226,11 @@ offset_right = 272.0
 offset_bottom = 25.0
 grow_horizontal = 2
 grow_vertical = 2
-theme = SubResource("Theme_5pajh")
+theme = ExtResource("2_rcqid")
 theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxFlat_rcqid")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_1ajci")
+theme_override_styles/hover = SubResource("StyleBoxTexture_rcqid")
 text = "Return"
 alignment = 0
 script = ExtResource("4_qywvv")
