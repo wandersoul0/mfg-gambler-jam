@@ -10,6 +10,7 @@ var player_active = false
 var brightness = 50
 var masterVolume = 50
 var musicVolume = 50
+var gamble_chips = 5
 
 func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
