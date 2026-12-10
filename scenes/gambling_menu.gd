@@ -3,9 +3,9 @@ extends Control
 @onready var plate1 = $slotMachineMain/slotPlate1
 @onready var plate2 = $slotMachineMain/slotPlate2
 @onready var plate3 = $slotMachineMain/slotPlate3
-@onready var iconSlot1 = $slotMachineMain/slotIcon1
-@onready var iconSlot2 = $slotMachineMain/slotIcon2
-@onready var iconSlot3 = $slotMachineMain/slotIcon3
+@onready var iconSlot1 = $slotMachineMain/slot1viewport1/SubViewport/slotIcon1
+@onready var iconSlot2 = $slotMachineMain/slot1viewport2/SubViewport/slotIcon2
+@onready var iconSlot3 = $slotMachineMain/slot1viewport3/SubViewport/slotIcon3
 var mods: Array[String] = ["blank", "Up The Ante", "Supercharged", "Sunk Costs Fallacy", "Loaded Dice","All In", "8-Ball", "Death Multiplier","Drill Boost"]
 var mod_anims: Array[String] = ["blank", "weight", "lightning", "clover","dice","heart","8-ball","skull","arrow"]
 var mod1
@@ -14,6 +14,7 @@ var mod3
 var icon1
 var icon2
 var icon3
+var tween:Tween
 
 func _ready() -> void:
 	plate1.play("blank")
@@ -40,15 +41,45 @@ func gamble():
 	
 	lever.play("pull")
 	await get_tree().create_timer(0.2).timeout
+	tween = create_tween()
+	tween.tween_property(iconSlot1, "position:y", 14.5, 0.13).as_relative()
+	await tween.finished
+	iconSlot1.play("blank")
+	iconSlot1.position.y -=14.5
+	tween = create_tween()
+	tween.tween_property(iconSlot2, "position:y", 14.5, 0.13).as_relative()
+	await tween.finished
+	iconSlot2.play("blank")
+	iconSlot2.position.y -=14.5
+	tween = create_tween()
+	tween.tween_property(iconSlot3, "position:y", 14.5, 0.13).as_relative()
+	await tween.finished
+	iconSlot3.play("blank")
+	iconSlot3.position.y -=14.5
 	plate1.play("spin")
 	plate2.play("spin")
 	plate3.play("spin")
+
 	await get_tree().create_timer(1).timeout
 	plate1.stop()
 	plate1.play("blank")
+	iconSlot1.position.y -= 14.5
+	iconSlot1.play(icon1)
+	tween = create_tween()
+	tween.tween_property(iconSlot1, "position:y", 14.5, 0.13).as_relative()
+	
 	await get_tree().create_timer(0.5).timeout
 	plate2.stop()
 	plate2.play("blank")
+	iconSlot2.position.y -= 14.5
+	iconSlot2.play(icon2)
+	tween = create_tween()
+	tween.tween_property(iconSlot2, "position:y", 14.5, 0.13).as_relative()
+	
 	await get_tree().create_timer(0.5).timeout
 	plate3.stop()
 	plate3.play("blank")
+	iconSlot3.position.y -= 14.5
+	iconSlot3.play(icon3)
+	var tween: Tween = create_tween()
+	tween.tween_property(iconSlot3, "position:y", 14.5, 0.13).as_relative()
