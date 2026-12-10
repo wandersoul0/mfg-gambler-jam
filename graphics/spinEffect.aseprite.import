@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.noop"
+type="PackedDataContainer"
+uid="uid://dyhlummd2k8wp"
+path="res://.godot/imported/spinEffect.aseprite-b04969698bceae3a24ce0a95080a90fb.res"
+
+[deps]
+
+source_file="res://graphics/spinEffect.aseprite"
+dest_files=["res://.godot/imported/spinEffect.aseprite-b04969698bceae3a24ce0a95080a90fb.res"]
+
+[params]
+
