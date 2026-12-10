@@ -112,3 +112,6 @@ func _on_play_2_pressed() -> void:
 	global.player_active = true
 	gamblingScreen.hide()
 	hide()
+
+func _on_lever_button_pressed() -> void:
+	gamblingScreen.gamble()
