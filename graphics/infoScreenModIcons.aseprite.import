@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.noop"
+type="PackedDataContainer"
+uid="uid://ddtcaaf5bdhjm"
+path="res://.godot/imported/infoScreenModIcons.aseprite-817a92ae83e3ca275e393aa05847caa2.res"
+
+[deps]
+
+source_file="res://graphics/infoScreenModIcons.aseprite"
+dest_files=["res://.godot/imported/infoScreenModIcons.aseprite-817a92ae83e3ca275e393aa05847caa2.res"]
+
+[params]
+

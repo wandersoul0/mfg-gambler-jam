@@ -1,0 +1,53 @@
+[gd_resource type="Theme" format=3 uid="uid://dtf6ftse44j4l"]
+
+[ext_resource type="FontFile" uid="uid://suwqqes6l7os" path="res://graphics/fonts/04B_30__.TTF" id="1_bktu4"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7b55j"]
+bg_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_j7ex8"]
+bg_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_a8gd2"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5pajh"]
+bg_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1p0o5"]
+bg_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g8j4j"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pvut0"]
+bg_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rcqid"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[resource]
+default_font = ExtResource("1_bktu4")
+Button/colors/font_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
+Button/colors/font_hover_color = Color(0.3529412, 0.3372549, 0.8235294, 1)
+Button/colors/font_hover_pressed_color = Color(0.3529412, 0.3372549, 0.8235294, 1)
+Button/colors/font_pressed_color = Color(0.3529412, 0.3372549, 0.8235294, 1)
+Button/colors/icon_normal_color = Color(1, 1, 1, 0)
+Button/fonts/font = ExtResource("1_bktu4")
+Button/styles/hover = SubResource("StyleBoxFlat_7b55j")
+Button/styles/hover_pressed = SubResource("StyleBoxFlat_j7ex8")
+Button/styles/normal = SubResource("StyleBoxFlat_a8gd2")
+Button/styles/pressed = SubResource("StyleBoxFlat_5pajh")
+FlatButton/base_type = &"Button"
+FlatButton/colors/font_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
+FlatButton/colors/font_focus_color = Color(0.3529412, 0.3372549, 0.8235294, 1)
+FlatButton/colors/font_pressed_color = Color(0.3529412, 0.3372549, 0.8235294, 1)
+FlatButton/colors/icon_hover_color = Color(0.3529412, 0.3372549, 0.8235294, 1)
+FlatButton/colors/icon_hover_pressed_color = Color(0.3529412, 0.3372549, 0.8235294, 1)
+FlatButton/fonts/font = ExtResource("1_bktu4")
+FlatButton/styles/hover = SubResource("StyleBoxFlat_1p0o5")
+FlatButton/styles/normal = SubResource("StyleBoxFlat_g8j4j")
+FlatButton/styles/pressed = SubResource("StyleBoxFlat_pvut0")
+Label/colors/font_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
+Label/fonts/font = ExtResource("1_bktu4")
+Label/styles/normal = SubResource("StyleBoxFlat_rcqid")

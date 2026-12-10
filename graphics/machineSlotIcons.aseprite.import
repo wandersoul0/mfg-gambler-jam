@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.noop"
+type="PackedDataContainer"
+uid="uid://8sc3ex2shcyu"
+path="res://.godot/imported/machineSlotIcons.aseprite-50b126324633cde417a907428ca26516.res"
+
+[deps]
+
+source_file="res://graphics/machineSlotIcons.aseprite"
+dest_files=["res://.godot/imported/machineSlotIcons.aseprite-50b126324633cde417a907428ca26516.res"]
+
+[params]
+

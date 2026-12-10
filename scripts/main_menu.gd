@@ -8,6 +8,7 @@ extends Control
 @onready var brightnessSlider = $options/brightness
 @onready var musicVolumeSlider = $options/musicVolume
 @onready var masterVolumeSlider = $options/masterVolume
+@onready var gamblingScreen = $gamblingMenu
 signal any_input_pressed
 var show_toggle := true
 
@@ -16,6 +17,7 @@ func _ready() -> void:
 	titleScreen.show()
 	pauseMenu.hide()
 	optionsMenu.hide()
+	gamblingScreen.hide()
 	Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
 	global.masterVolume = masterVolumeSlider.value
 	_update_audio_bus("Master", masterVolumeSlider.value, 50.0)
@@ -29,24 +31,16 @@ func _ready() -> void:
 	startScreen.modulate.a = 1.0
 	startScreen.hide()
 
-"func _input(event: InputEvent) -> void:
-	if not startScreen.visible:
-		return
-	if event is InputEventMouseMotion or event is InputEventJoypadMotion:
-		return
-	if event.is_pressed() and not event.is_echo():
-		get_viewport().set_input_as_handled()
-		any_input_pressed.emit()"
-
 func _process(_delta: float) -> void:
 	if Input.is_action_just_pressed("esc"):
-			toggle_pause()
+		toggle_pause()
+	if Input.is_action_just_pressed("gamble"):
+		gamblingScreen.gamble()
 			
 func toggle_pause() -> void:
 	global.pause_toggle = !global.pause_toggle
 	"music_player1.stream_paused = !music_player1.stream_paused
 	music_player2.stream_paused = !music_player2.stream_paused"
-	
 	if global.pause_toggle == true:
 		Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
 		Engine.time_scale = 0.0
@@ -61,7 +55,6 @@ func toggle_pause() -> void:
 			show_toggle = true
 			hide()
 		await get_tree().process_frame
-		Input.set_mouse_mode(Input.MOUSE_MODE_HIDDEN)
 
 func _update_audio_bus(bus_name: String, value: float, divisor: float) -> void:
 	var bus_idx := AudioServer.get_bus_index(bus_name)
@@ -69,7 +62,6 @@ func _update_audio_bus(bus_name: String, value: float, divisor: float) -> void:
 		var linear_volume := value / divisor
 		AudioServer.set_bus_volume_db(bus_idx, linear_to_db(linear_volume))
 
-# --- Main Menu Buttons ---
 func _on_options_pressed() -> void:
 	optionsMenu.show()
 
@@ -83,18 +75,16 @@ func _on_return_to_main_screen_button_pressed() -> void:
 	global.pause_toggle = false
 	Engine.time_scale = 1.0
 	global.game_active = false
-	Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
 	pauseMenu.hide()
 	optionsMenu.hide()
 	titleScreen.show()
 	show_toggle = true
+	gamblingScreen.hide()
 	show()
 
-# --- Pause Menu Buttons ---
 func _on_unpause_pressed() -> void:
 	pass
 
-# --- Options / Settings ---
 func _on_return_3_pressed() -> void:
 	optionsMenu.hide()
 
@@ -112,9 +102,16 @@ func _on_music_volume_drag_ended(_value_changed: bool) -> void:
 	_update_audio_bus("Music", global.musicVolume, 90.0)
 
 func _on_check_box_pressed() -> void:
-	global.skipDeathAnim = !global.skipDeathAnim
+	pass
 
 func _on_play_pressed():
-	global.player_active = true
+	gamblingScreen.show()
 	titleScreen.hide()
+	
+func _on_play_2_pressed() -> void:
+	global.player_active = true
+	gamblingScreen.hide()
 	hide()
+
+func _on_lever_button_pressed() -> void:
+	gamblingScreen.gamble()
