@@ -44,21 +44,21 @@ func gamble():
 	tween = create_tween()
 	tween.tween_property(iconSlot1, "position:y", 14.5, 0.13).as_relative()
 	await tween.finished
+	plate1.play("spin")
 	iconSlot1.play("blank")
 	iconSlot1.position.y -=14.5
 	tween = create_tween()
 	tween.tween_property(iconSlot2, "position:y", 14.5, 0.13).as_relative()
 	await tween.finished
+	plate2.play("spin")
 	iconSlot2.play("blank")
 	iconSlot2.position.y -=14.5
 	tween = create_tween()
 	tween.tween_property(iconSlot3, "position:y", 14.5, 0.13).as_relative()
 	await tween.finished
+	plate3.play("spin")
 	iconSlot3.play("blank")
 	iconSlot3.position.y -=14.5
-	plate1.play("spin")
-	plate2.play("spin")
-	plate3.play("spin")
 
 	await get_tree().create_timer(1).timeout
 	plate1.stop()
