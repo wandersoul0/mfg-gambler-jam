@@ -54,35 +54,32 @@ func gamble():
 		tween.tween_property(iconSlot1, "position:y", 14.5, 0.13).as_relative()
 		await tween.finished
 		iconSlot1.play("blank")
-		iconSlot1.position.y -=14.5
+		iconSlot1.position.y -=43.5
 		tween = create_tween()
 		tween.tween_property(iconSlot2, "position:y", 14.5, 0.13).as_relative()
 		await tween.finished
 		iconSlot2.play("blank")
-		iconSlot2.position.y -=14.5
+		iconSlot2.position.y -=43.5
 		tween = create_tween()
 		tween.tween_property(iconSlot3, "position:y", 14.5, 0.13).as_relative()
 		await tween.finished
 		iconSlot3.play("blank")
-		iconSlot3.position.y -=14.5
+		iconSlot3.position.y -=43.5
 
 		await get_tree().create_timer(1).timeout
-		iconSlot1.position.y -= 14.5
 		iconSlot1.play(icon1)
 		tween = create_tween()
-		tween.tween_property(iconSlot1, "position:y", 14.5, 0.13).as_relative()
+		tween.tween_property(iconSlot1, "position:y", 29, 0.13).as_relative()
 		
 		await get_tree().create_timer(0.5).timeout
-		iconSlot2.position.y -= 14.5
 		iconSlot2.play(icon2)
 		tween = create_tween()
-		tween.tween_property(iconSlot2, "position:y", 14.5, 0.13).as_relative()
+		tween.tween_property(iconSlot2, "position:y", 29, 0.13).as_relative()
 		
 		await get_tree().create_timer(0.5).timeout
-		iconSlot3.position.y -= 14.5
 		iconSlot3.play(icon3)
 		var tween: Tween = create_tween()
-		tween.tween_property(iconSlot3, "position:y", 14.5, 0.13).as_relative()
+		tween.tween_property(iconSlot3, "position:y", 29, 0.13).as_relative()
 		await tween.finished
 		spinEffect1.stop()
 		spinEffect1.play("blank")

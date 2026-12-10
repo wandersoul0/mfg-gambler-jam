@@ -606,57 +606,89 @@ animations = [{
 }]
 
 [sub_resource type="PortableCompressedTexture2D" id="PortableCompressedTexture2D_a8gd2"]
-_data = PackedByteArray("AAADAAUAAAABAAAATAAAAFcAAAAcAQAAUklGRhQBAABXRUJQVlA4TAgBAAAvS4AVEBcgEEhxFuMsEEhxHsMsEEgCnGvu+Q+ofwC3kSS7Dm3lNwtofX24USiJJSD6d8B2mu/uqC/tiP5PwLZt2wcX78U5U80OQAmhnDUICUyaRJ+VTc4Clwq51+hVhe9eZN8negGPKNJjEp8QvkP2fdYhpLWzIFJg7owcwBpY2eR4eO3gykl/GKomF2/CvbZoo2gGoVzyVOESSMkpgUmNw/bCouFq9RV9ZFJB5+EcHbYX5KDjUo1CgyIkMKmgwykBSjhsH42tfYEXuMRyAKFcu6tP2/wu+HMBtWZqQP8h55qrrr3oAGIpMgV5Qa+CRq0gJXyuhV4FcSG7gJ0VWj+AY43OcG16OwA=")
+_data = PackedByteArray("AAADAAUAAAABAAAATAAAAFcAAAAUAQAAUklGRgwBAABXRUJQVlA4TP8AAAAvS4AVEBcgEEhxFuMsEEhxHsMsEEgCnGvu+Q+ofwBHkSRJ0sr7v0jY1Ofo/E82TOtVkP7NqarZs1kxov8TwNk9ZqrZDighlLMGIYFJk+izsslR4FIh9xpdVfjmRfZtogt4RJEek3hA+AbZt1mHkNaOgkiBuTN2AGtgZZP96drBlZP+NFRN/nst2iiaQSiXPFW4BFJySGBSY7etsGi4Wn1GH5lU0Hk6RrttBTnouFSj0KAICUwq6HBIgBJ220Zja5/gBS6xHEAo187q+9v8LPhHAbVmakD/Jseaq167aAdiKTIF+YKugkatICU81kJXQbyQXcDGCq3vwL5GZ7g2PR0A")
 size_override = Vector2(76, 87)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_5g2t1"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_hstxw"]
 atlas = SubResource("PortableCompressedTexture2D_a8gd2")
 region = Rect2(57, 0, 19, 29)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_m8gp1"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_8egab"]
 atlas = SubResource("PortableCompressedTexture2D_a8gd2")
 region = Rect2(19, 58, 19, 29)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_laml6"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_gw5y6"]
 atlas = SubResource("PortableCompressedTexture2D_a8gd2")
 region = Rect2(0, 0, 19, 29)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_txsih"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_b4jiv"]
 atlas = SubResource("PortableCompressedTexture2D_a8gd2")
 region = Rect2(19, 29, 19, 29)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_063o2"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_5g2t1"]
 atlas = SubResource("PortableCompressedTexture2D_a8gd2")
 region = Rect2(0, 58, 19, 29)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_n0y1u"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_m8gp1"]
 atlas = SubResource("PortableCompressedTexture2D_a8gd2")
 region = Rect2(57, 29, 19, 29)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_oh7mv"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_laml6"]
 atlas = SubResource("PortableCompressedTexture2D_a8gd2")
 region = Rect2(38, 29, 19, 29)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_bv0go"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_txsih"]
 atlas = SubResource("PortableCompressedTexture2D_a8gd2")
 region = Rect2(19, 0, 19, 29)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_3hp6e"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_063o2"]
 atlas = SubResource("PortableCompressedTexture2D_a8gd2")
 region = Rect2(38, 0, 19, 29)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_w878i"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_n0y1u"]
 atlas = SubResource("PortableCompressedTexture2D_a8gd2")
 region = Rect2(0, 29, 19, 29)
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_ddpda"]
+[sub_resource type="SpriteFrames" id="SpriteFrames_oh7mv"]
 animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hstxw")
+}],
+"loop": 1,
+"name": &"8-ball",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8egab")
+}],
+"loop": 1,
+"name": &"arrow",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gw5y6")
+}],
+"loop": 1,
+"name": &"blank",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b4jiv")
+}],
+"loop": 1,
+"name": &"bullet",
+"speed": 10.0
+}, {
 "frames": [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_5g2t1")
 }],
 "loop": 1,
-"name": &"8-ball",
+"name": &"clover",
 "speed": 10.0
 }, {
 "frames": [{
@@ -664,7 +696,7 @@ animations = [{
 "texture": SubResource("AtlasTexture_m8gp1")
 }],
 "loop": 1,
-"name": &"arrow",
+"name": &"dice",
 "speed": 10.0
 }, {
 "frames": [{
@@ -672,7 +704,7 @@ animations = [{
 "texture": SubResource("AtlasTexture_laml6")
 }],
 "loop": 1,
-"name": &"blank",
+"name": &"heart",
 "speed": 10.0
 }, {
 "frames": [{
@@ -680,7 +712,7 @@ animations = [{
 "texture": SubResource("AtlasTexture_txsih")
 }],
 "loop": 1,
-"name": &"bullet",
+"name": &"lightning",
 "speed": 10.0
 }, {
 "frames": [{
@@ -688,7 +720,7 @@ animations = [{
 "texture": SubResource("AtlasTexture_063o2")
 }],
 "loop": 1,
-"name": &"clover",
+"name": &"skull",
 "speed": 10.0
 }, {
 "frames": [{
@@ -696,15 +728,62 @@ animations = [{
 "texture": SubResource("AtlasTexture_n0y1u")
 }],
 "loop": 1,
-"name": &"dice",
+"name": &"weight",
 "speed": 10.0
-}, {
+}]
+
+[sub_resource type="PortableCompressedTexture2D" id="PortableCompressedTexture2D_hstxw"]
+_data = PackedByteArray("AAADAAUAAAABAAAATAAAAFcAAAAUAQAAUklGRgwBAABXRUJQVlA4TP8AAAAvS4AVEBcgEEhxFuMsEEhxHsMsEEgCnGvu+Q+ofwBHkSRJ0sr7v0jY1Ofo/E82TOtVkP7NqarZs1kxov8TwNk9ZqrZDighlLMGIYFJk+izsslR4FIh9xpdVfjmRfZtogt4RJEek3hA+AbZt1mHkNaOgkiBuTN2AGtgZZP96drBlZP+NFRN/nst2iiaQSiXPFW4BFJySGBSY7etsGi4Wn1GH5lU0Hk6RrttBTnouFSj0KAICUwq6HBIgBJ220Zja5/gBS6xHEAo187q+9v8LPhHAbVmakD/Jseaq167aAdiKTIF+YKugkatICU81kJXQbyQXcDGCq3vwL5GZ7g2PR0A")
+size_override = Vector2(76, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oh7mv"]
+atlas = SubResource("PortableCompressedTexture2D_hstxw")
+region = Rect2(57, 0, 19, 29)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bv0go"]
+atlas = SubResource("PortableCompressedTexture2D_hstxw")
+region = Rect2(19, 58, 19, 29)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3hp6e"]
+atlas = SubResource("PortableCompressedTexture2D_hstxw")
+region = Rect2(0, 0, 19, 29)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uvfbv"]
+atlas = SubResource("PortableCompressedTexture2D_hstxw")
+region = Rect2(19, 29, 19, 29)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4vmgj"]
+atlas = SubResource("PortableCompressedTexture2D_hstxw")
+region = Rect2(0, 58, 19, 29)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o6j0h"]
+atlas = SubResource("PortableCompressedTexture2D_hstxw")
+region = Rect2(57, 29, 19, 29)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_woojs"]
+atlas = SubResource("PortableCompressedTexture2D_hstxw")
+region = Rect2(38, 29, 19, 29)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5mo7p"]
+atlas = SubResource("PortableCompressedTexture2D_hstxw")
+region = Rect2(19, 0, 19, 29)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w0rbc"]
+atlas = SubResource("PortableCompressedTexture2D_hstxw")
+region = Rect2(38, 0, 19, 29)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u42ic"]
+atlas = SubResource("PortableCompressedTexture2D_hstxw")
+region = Rect2(0, 29, 19, 29)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_d6kpd"]
+animations = [{
 "frames": [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_oh7mv")
 }],
 "loop": 1,
-"name": &"heart",
+"name": &"8-ball",
 "speed": 10.0
 }, {
 "frames": [{
@@ -712,7 +791,7 @@ animations = [{
 "texture": SubResource("AtlasTexture_bv0go")
 }],
 "loop": 1,
-"name": &"lightning",
+"name": &"arrow",
 "speed": 10.0
 }, {
 "frames": [{
@@ -720,70 +799,15 @@ animations = [{
 "texture": SubResource("AtlasTexture_3hp6e")
 }],
 "loop": 1,
-"name": &"skull",
+"name": &"blank",
 "speed": 10.0
 }, {
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_w878i")
-}],
-"loop": 1,
-"name": &"weight",
-"speed": 10.0
-}]
-
-[sub_resource type="PortableCompressedTexture2D" id="PortableCompressedTexture2D_hstxw"]
-_data = PackedByteArray("AAADAAUAAAABAAAATAAAAFcAAAAcAQAAUklGRhQBAABXRUJQVlA4TAgBAAAvS4AVEBcgEEhxFuMsEEhxHsMsEEgCnGvu+Q+ofwC3kSS7Dm3lNwtofX24USiJJSD6d8B2mu/uqC/tiP5PwLZt2wcX78U5U80OQAmhnDUICUyaRJ+VTc4Clwq51+hVhe9eZN8negGPKNJjEp8QvkP2fdYhpLWzIFJg7owcwBpY2eR4eO3gykl/GKomF2/CvbZoo2gGoVzyVOESSMkpgUmNw/bCouFq9RV9ZFJB5+EcHbYX5KDjUo1CgyIkMKmgwykBSjhsH42tfYEXuMRyAKFcu6tP2/wu+HMBtWZqQP8h55qrrr3oAGIpMgV5Qa+CRq0gJXyuhV4FcSG7gJ0VWj+AY43OcG16OwA=")
-size_override = Vector2(76, 87)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_uvfbv"]
-atlas = SubResource("PortableCompressedTexture2D_hstxw")
-region = Rect2(57, 0, 19, 29)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_4vmgj"]
-atlas = SubResource("PortableCompressedTexture2D_hstxw")
-region = Rect2(19, 58, 19, 29)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_o6j0h"]
-atlas = SubResource("PortableCompressedTexture2D_hstxw")
-region = Rect2(0, 0, 19, 29)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_woojs"]
-atlas = SubResource("PortableCompressedTexture2D_hstxw")
-region = Rect2(19, 29, 19, 29)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_5mo7p"]
-atlas = SubResource("PortableCompressedTexture2D_hstxw")
-region = Rect2(0, 58, 19, 29)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_w0rbc"]
-atlas = SubResource("PortableCompressedTexture2D_hstxw")
-region = Rect2(57, 29, 19, 29)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_u42ic"]
-atlas = SubResource("PortableCompressedTexture2D_hstxw")
-region = Rect2(38, 29, 19, 29)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_d6kpd"]
-atlas = SubResource("PortableCompressedTexture2D_hstxw")
-region = Rect2(19, 0, 19, 29)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_1mkqg"]
-atlas = SubResource("PortableCompressedTexture2D_hstxw")
-region = Rect2(38, 0, 19, 29)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_ddpda"]
-atlas = SubResource("PortableCompressedTexture2D_hstxw")
-region = Rect2(0, 29, 19, 29)
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_hrw3o"]
-animations = [{
 "frames": [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_uvfbv")
 }],
 "loop": 1,
-"name": &"8-ball",
+"name": &"bullet",
 "speed": 10.0
 }, {
 "frames": [{
@@ -791,7 +815,7 @@ animations = [{
 "texture": SubResource("AtlasTexture_4vmgj")
 }],
 "loop": 1,
-"name": &"arrow",
+"name": &"clover",
 "speed": 10.0
 }, {
 "frames": [{
@@ -799,7 +823,7 @@ animations = [{
 "texture": SubResource("AtlasTexture_o6j0h")
 }],
 "loop": 1,
-"name": &"blank",
+"name": &"dice",
 "speed": 10.0
 }, {
 "frames": [{
@@ -807,7 +831,7 @@ animations = [{
 "texture": SubResource("AtlasTexture_woojs")
 }],
 "loop": 1,
-"name": &"bullet",
+"name": &"heart",
 "speed": 10.0
 }, {
 "frames": [{
@@ -815,7 +839,7 @@ animations = [{
 "texture": SubResource("AtlasTexture_5mo7p")
 }],
 "loop": 1,
-"name": &"clover",
+"name": &"lightning",
 "speed": 10.0
 }, {
 "frames": [{
@@ -823,7 +847,7 @@ animations = [{
 "texture": SubResource("AtlasTexture_w0rbc")
 }],
 "loop": 1,
-"name": &"dice",
+"name": &"skull",
 "speed": 10.0
 }, {
 "frames": [{
@@ -831,83 +855,59 @@ animations = [{
 "texture": SubResource("AtlasTexture_u42ic")
 }],
 "loop": 1,
-"name": &"heart",
-"speed": 10.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_d6kpd")
-}],
-"loop": 1,
-"name": &"lightning",
-"speed": 10.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_1mkqg")
-}],
-"loop": 1,
-"name": &"skull",
-"speed": 10.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_ddpda")
-}],
-"loop": 1,
 "name": &"weight",
 "speed": 10.0
 }]
 
 [sub_resource type="PortableCompressedTexture2D" id="PortableCompressedTexture2D_8egab"]
-_data = PackedByteArray("AAADAAUAAAABAAAATAAAAFcAAAAcAQAAUklGRhQBAABXRUJQVlA4TAgBAAAvS4AVEBcgEEhxFuMsEEhxHsMsEEgCnGvu+Q+ofwC3kSS7Dm3lNwtofX24USiJJSD6d8B2mu/uqC/tiP5PwLZt2wcX78U5U80OQAmhnDUICUyaRJ+VTc4Clwq51+hVhe9eZN8negGPKNJjEp8QvkP2fdYhpLWzIFJg7owcwBpY2eR4eO3gykl/GKomF2/CvbZoo2gGoVzyVOESSMkpgUmNw/bCouFq9RV9ZFJB5+EcHbYX5KDjUo1CgyIkMKmgwykBSjhsH42tfYEXuMRyAKFcu6tP2/wu+HMBtWZqQP8h55qrrr3oAGIpMgV5Qa+CRq0gJXyuhV4FcSG7gJ0VWj+AY43OcG16OwA=")
+_data = PackedByteArray("AAADAAUAAAABAAAATAAAAFcAAAAUAQAAUklGRgwBAABXRUJQVlA4TP8AAAAvS4AVEBcgEEhxFuMsEEhxHsMsEEgCnGvu+Q+ofwBHkSRJ0sr7v0jY1Ofo/E82TOtVkP7NqarZs1kxov8TwNk9ZqrZDighlLMGIYFJk+izsslR4FIh9xpdVfjmRfZtogt4RJEek3hA+AbZt1mHkNaOgkiBuTN2AGtgZZP96drBlZP+NFRN/nst2iiaQSiXPFW4BFJySGBSY7etsGi4Wn1GH5lU0Hk6RrttBTnouFSj0KAICUwq6HBIgBJ220Zja5/gBS6xHEAo187q+9v8LPhHAbVmakD/Jseaq167aAdiKTIF+YKugkatICU81kJXQbyQXcDGCq3vwL5GZ7g2PR0A")
 size_override = Vector2(76, 87)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_v8m0w"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_d6kpd"]
 atlas = SubResource("PortableCompressedTexture2D_8egab")
 region = Rect2(57, 0, 19, 29)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_ilfvj"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_1mkqg"]
 atlas = SubResource("PortableCompressedTexture2D_8egab")
 region = Rect2(19, 58, 19, 29)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_e8u31"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_v8m0w"]
 atlas = SubResource("PortableCompressedTexture2D_8egab")
 region = Rect2(0, 0, 19, 29)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_nkw73"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_ilfvj"]
 atlas = SubResource("PortableCompressedTexture2D_8egab")
 region = Rect2(19, 29, 19, 29)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_p070q"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_e8u31"]
 atlas = SubResource("PortableCompressedTexture2D_8egab")
 region = Rect2(0, 58, 19, 29)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_e3uov"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_nkw73"]
 atlas = SubResource("PortableCompressedTexture2D_8egab")
 region = Rect2(57, 29, 19, 29)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_o50lk"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_p070q"]
 atlas = SubResource("PortableCompressedTexture2D_8egab")
 region = Rect2(38, 29, 19, 29)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_kwehi"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_e3uov"]
 atlas = SubResource("PortableCompressedTexture2D_8egab")
 region = Rect2(19, 0, 19, 29)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_vlkg2"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_o50lk"]
 atlas = SubResource("PortableCompressedTexture2D_8egab")
 region = Rect2(38, 0, 19, 29)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_hrw3o"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_kwehi"]
 atlas = SubResource("PortableCompressedTexture2D_8egab")
 region = Rect2(0, 29, 19, 29)
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_rkah4"]
+[sub_resource type="SpriteFrames" id="SpriteFrames_vlkg2"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_v8m0w")
+"texture": SubResource("AtlasTexture_d6kpd")
 }],
 "loop": 1,
 "name": &"8-ball",
@@ -915,7 +915,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_ilfvj")
+"texture": SubResource("AtlasTexture_1mkqg")
 }],
 "loop": 1,
 "name": &"arrow",
@@ -923,7 +923,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_e8u31")
+"texture": SubResource("AtlasTexture_v8m0w")
 }],
 "loop": 1,
 "name": &"blank",
@@ -931,7 +931,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_nkw73")
+"texture": SubResource("AtlasTexture_ilfvj")
 }],
 "loop": 1,
 "name": &"bullet",
@@ -939,7 +939,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_p070q")
+"texture": SubResource("AtlasTexture_e8u31")
 }],
 "loop": 1,
 "name": &"clover",
@@ -947,7 +947,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_e3uov")
+"texture": SubResource("AtlasTexture_nkw73")
 }],
 "loop": 1,
 "name": &"dice",
@@ -955,7 +955,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_o50lk")
+"texture": SubResource("AtlasTexture_p070q")
 }],
 "loop": 1,
 "name": &"heart",
@@ -963,7 +963,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_kwehi")
+"texture": SubResource("AtlasTexture_e3uov")
 }],
 "loop": 1,
 "name": &"lightning",
@@ -971,7 +971,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_vlkg2")
+"texture": SubResource("AtlasTexture_o50lk")
 }],
 "loop": 1,
 "name": &"skull",
@@ -979,7 +979,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_hrw3o")
+"texture": SubResource("AtlasTexture_kwehi")
 }],
 "loop": 1,
 "name": &"weight",
@@ -1717,7 +1717,7 @@ render_target_update_mode = 4
 [node name="slotIcon1" type="AnimatedSprite2D" parent="gamblingMenu/slotMachineMain/slot1icon/SubViewport" unique_id=263017508]
 texture_filter = 1
 position = Vector2(9.5, 14.5)
-sprite_frames = SubResource("SpriteFrames_ddpda")
+sprite_frames = SubResource("SpriteFrames_oh7mv")
 animation = &"lightning"
 metadata/_aseprite_wizard_interface_config_ = {
 "pending_changes": {}
@@ -1732,10 +1732,10 @@ metadata/_aseprite_wizard_config_ = {
 "scale": "1.0",
 "should_round_fps": true,
 "slice": "",
-"source": "res://graphics/slotIcons.aseprite",
-"source_uid": 9086792488737320426
+"source": "res://graphics/machineSlotIcons.aseprite",
+"source_uid": 2353562322718005572
 }
-metadata/_aseprite_wizard_source_file_hash_ = "0ea8360ae74ad48657cdd2df1573c68a"
+metadata/_aseprite_wizard_source_file_hash_ = "b9f907e60ac5841c5cb3382072364ab2"
 
 [node name="slot2icon" type="SubViewportContainer" parent="gamblingMenu/slotMachineMain" unique_id=20584185]
 offset_left = -9.700012
@@ -1753,7 +1753,7 @@ render_target_update_mode = 4
 [node name="slotIcon2" type="AnimatedSprite2D" parent="gamblingMenu/slotMachineMain/slot2icon/SubViewport" unique_id=72645411]
 texture_filter = 1
 position = Vector2(9.5, 14.5)
-sprite_frames = SubResource("SpriteFrames_hrw3o")
+sprite_frames = SubResource("SpriteFrames_d6kpd")
 animation = &"lightning"
 metadata/_aseprite_wizard_interface_config_ = {
 "pending_changes": {}
@@ -1768,10 +1768,10 @@ metadata/_aseprite_wizard_config_ = {
 "scale": "1.0",
 "should_round_fps": true,
 "slice": "",
-"source": "res://graphics/slotIcons.aseprite",
-"source_uid": 9086792488737320426
+"source": "res://graphics/machineSlotIcons.aseprite",
+"source_uid": 2353562322718005572
 }
-metadata/_aseprite_wizard_source_file_hash_ = "0ea8360ae74ad48657cdd2df1573c68a"
+metadata/_aseprite_wizard_source_file_hash_ = "b9f907e60ac5841c5cb3382072364ab2"
 
 [node name="slot3icon" type="SubViewportContainer" parent="gamblingMenu/slotMachineMain" unique_id=1386371386]
 offset_left = 19.099998
@@ -1789,7 +1789,7 @@ render_target_update_mode = 4
 [node name="slotIcon3" type="AnimatedSprite2D" parent="gamblingMenu/slotMachineMain/slot3icon/SubViewport" unique_id=1401930745]
 texture_filter = 1
 position = Vector2(9.5, 14.5)
-sprite_frames = SubResource("SpriteFrames_rkah4")
+sprite_frames = SubResource("SpriteFrames_vlkg2")
 animation = &"lightning"
 metadata/_aseprite_wizard_interface_config_ = {
 "pending_changes": {}
@@ -1804,10 +1804,10 @@ metadata/_aseprite_wizard_config_ = {
 "scale": "1.0",
 "should_round_fps": true,
 "slice": "",
-"source": "res://graphics/slotIcons.aseprite",
-"source_uid": 9086792488737320426
+"source": "res://graphics/machineSlotIcons.aseprite",
+"source_uid": 2353562322718005572
 }
-metadata/_aseprite_wizard_source_file_hash_ = "0ea8360ae74ad48657cdd2df1573c68a"
+metadata/_aseprite_wizard_source_file_hash_ = "b9f907e60ac5841c5cb3382072364ab2"
 
 [node name="slotPlate1" type="AnimatedSprite2D" parent="gamblingMenu/slotMachineMain" unique_id=409979254]
 texture_filter = 1
