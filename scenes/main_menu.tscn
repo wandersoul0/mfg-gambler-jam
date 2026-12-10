@@ -284,18 +284,18 @@ LineEdit/styles/normal = SubResource("StyleBoxFlat_h6mv7")
 [sub_resource type="GDScript" id="GDScript_ql5ya"]
 
 [sub_resource type="PortableCompressedTexture2D" id="PortableCompressedTexture2D_7b55j"]
-_data = PackedByteArray("AAADAAUAAAABAAAAgAAAAIAAAACuAAAAUklGRqYAAABXRUJQVlA4TJoAAAAvf8AfEBcgEEhxFuMsEEhxHsMsEEgCnGvu+Q+of+A4kiRHuTvAhMMeTJCr5o+0R/NXM35uR6N1RET/J6B4hoeOCXUdtUbc0ojiylzHmTJ9C9gfjDifA101R1Srga1nuB1ijqrt3JDlgTFnBCzmnL1ckHCWSCIlQEhyQUZGlJwAI0tu6NiXszCy/LpZnm1795ZnszsydOzL+XsI")
+_data = PackedByteArray("AAADAAUAAAABAAAAgAAAAIAAAAD0AAAAUklGRuwAAABXRUJQVlA4TOAAAAAvf8AfEBcgEEhxFuMsEEhxHsMsEEgCnGvu+Q+ofwDJtt22DdzmFVqPluAC2EnmletJn6thm6Khj/Q2iOj/BNAXWZHsEojOHKVWBjyoY3OfkKYjR9cZ8OXCIZYUaGnmqBV5f+W4SxA1xz2KHeeYZ0d1gemKV3TAVI5L0KWjAlWvycCOywR2VAZ2KJpfT2Xg4p+bVIXVr2cexrhRZgOrCs4IyqzQXqkRMyLahPCrEGVFs+qr2CgTXDkT2StDZkREEkH9TQBnKGCU28CYTgqKnIIhtyBo4GYQ03DxEfjEiP4VBQ==")
 size_override = Vector2(128, 128)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_b4jiv"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_5pajh"]
 atlas = SubResource("PortableCompressedTexture2D_7b55j")
 region = Rect2(0, 0, 128, 128)
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_68b7m"]
+[sub_resource type="SpriteFrames" id="SpriteFrames_j7ex8"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_b4jiv")
+"texture": SubResource("AtlasTexture_5pajh")
 }],
 "loop": 1,
 "name": &"default",
@@ -1272,6 +1272,10 @@ animations = [{
 "speed": 40.0
 }]
 
+[sub_resource type="PortableCompressedTexture2D" id="PortableCompressedTexture2D_3wgol"]
+_data = PackedByteArray("AAADAAUAAAABAAAAYAAAAGAAAABuAAAAUklGRmYAAABXRUJQVlA4TFoAAAAvX8AXEBcgEEhxFuMsEEhxHsMsEEgCnGvu+Q+of8A2kqRGg3jpkw8hvMwPm0jHPiui/wKCIg/MgO8XNYBfBXQnweUsEWpM1en5/5FrTNXp+f8RpzsJcAA+owE=")
+size_override = Vector2(96, 96)
+
 [node name="mainMenu" type="Control" unique_id=1609928965]
 process_mode = 3
 layout_mode = 3
@@ -1604,9 +1608,9 @@ script = ExtResource("4_qywvv")
 
 [node name="slotMachineMain" type="AnimatedSprite2D" parent="gamblingMenu" unique_id=1709566625]
 texture_filter = 1
-position = Vector2(404.99994, 476.00003)
+position = Vector2(349.99994, 476)
 scale = Vector2(5, 5)
-sprite_frames = SubResource("SpriteFrames_68b7m")
+sprite_frames = SubResource("SpriteFrames_j7ex8")
 metadata/_aseprite_wizard_interface_config_ = {
 "pending_changes": {}
 }
@@ -1621,13 +1625,13 @@ metadata/_aseprite_wizard_config_ = {
 "should_round_fps": true,
 "slice": "",
 "source": "res://graphics/slotMachine2.aseprite",
-"source_uid": 2278674414149559361
+"source_uid": 1029680104240944374
 }
-metadata/_aseprite_wizard_source_file_hash_ = "e6e6b431801a8463450031048bceee4d"
+metadata/_aseprite_wizard_source_file_hash_ = "fc1a09a8726d2671bf69f40276444d62"
 
 [node name="spinEffect1" type="AnimatedSprite2D" parent="gamblingMenu/slotMachineMain" unique_id=355070484]
 texture_filter = 1
-position = Vector2(-40.19998, -15.599998)
+position = Vector2(-29.199982, -15.599998)
 scale = Vector2(0.99999976, 0.99999976)
 sprite_frames = SubResource("SpriteFrames_a163f")
 animation = &"blank"
@@ -1651,7 +1655,7 @@ metadata/_aseprite_wizard_source_file_hash_ = "6ca14bb9732d5bfb664f413fecc5e213"
 
 [node name="spinEffect2" type="AnimatedSprite2D" parent="gamblingMenu/slotMachineMain" unique_id=1112743326]
 texture_filter = 1
-position = Vector2(-11.200005, -15.599998)
+position = Vector2(-0.20000458, -15.599998)
 scale = Vector2(0.99999976, 0.99999976)
 sprite_frames = SubResource("SpriteFrames_w3frc")
 animation = &"blank"
@@ -1675,7 +1679,7 @@ metadata/_aseprite_wizard_source_file_hash_ = "6ca14bb9732d5bfb664f413fecc5e213"
 
 [node name="spinEffect3" type="AnimatedSprite2D" parent="gamblingMenu/slotMachineMain" unique_id=661251518]
 texture_filter = 1
-position = Vector2(17.600006, -15.599998)
+position = Vector2(28.600006, -15.599998)
 scale = Vector2(0.99999976, 0.99999976)
 sprite_frames = SubResource("SpriteFrames_5w44i")
 animation = &"blank"
@@ -1698,15 +1702,17 @@ metadata/_aseprite_wizard_config_ = {
 metadata/_aseprite_wizard_source_file_hash_ = "6ca14bb9732d5bfb664f413fecc5e213"
 
 [node name="slot1icon" type="SubViewportContainer" parent="gamblingMenu/slotMachineMain" unique_id=438044523]
-offset_left = -49.699997
+offset_left = -38.699997
 offset_top = -29.999992
-offset_right = -30.699997
+offset_right = -19.699997
 offset_bottom = -0.9999924
 stretch = true
 
 [node name="SubViewport" type="SubViewport" parent="gamblingMenu/slotMachineMain/slot1icon" unique_id=802018575]
 transparent_bg = true
+handle_input_locally = false
 size = Vector2i(19, 29)
+render_target_update_mode = 4
 
 [node name="slotIcon1" type="AnimatedSprite2D" parent="gamblingMenu/slotMachineMain/slot1icon/SubViewport" unique_id=263017508]
 texture_filter = 1
@@ -1732,9 +1738,9 @@ metadata/_aseprite_wizard_config_ = {
 metadata/_aseprite_wizard_source_file_hash_ = "0ea8360ae74ad48657cdd2df1573c68a"
 
 [node name="slot2icon" type="SubViewportContainer" parent="gamblingMenu/slotMachineMain" unique_id=20584185]
-offset_left = -20.700008
+offset_left = -9.700012
 offset_top = -29.999992
-offset_right = -1.7000084
+offset_right = 9.299988
 offset_bottom = -0.9999924
 stretch = true
 
@@ -1768,9 +1774,9 @@ metadata/_aseprite_wizard_config_ = {
 metadata/_aseprite_wizard_source_file_hash_ = "0ea8360ae74ad48657cdd2df1573c68a"
 
 [node name="slot3icon" type="SubViewportContainer" parent="gamblingMenu/slotMachineMain" unique_id=1386371386]
-offset_left = 8.099998
+offset_left = 19.099998
 offset_top = -30.200005
-offset_right = 27.099998
+offset_right = 38.1
 offset_bottom = -1.2000046
 stretch = true
 
@@ -1805,7 +1811,7 @@ metadata/_aseprite_wizard_source_file_hash_ = "0ea8360ae74ad48657cdd2df1573c68a"
 
 [node name="slotPlate1" type="AnimatedSprite2D" parent="gamblingMenu/slotMachineMain" unique_id=409979254]
 texture_filter = 1
-position = Vector2(-40.19998, -15.599998)
+position = Vector2(-29.199982, -15.599998)
 scale = Vector2(0.99999976, 0.99999976)
 sprite_frames = SubResource("SpriteFrames_tgcit")
 animation = &"blank"
@@ -1829,7 +1835,7 @@ metadata/_aseprite_wizard_source_file_hash_ = "5d67ec4674ec7e87b2149187a3a3cd29"
 
 [node name="slotPlate2" type="AnimatedSprite2D" parent="gamblingMenu/slotMachineMain" unique_id=1983026565]
 texture_filter = 1
-position = Vector2(-11.200005, -15.599998)
+position = Vector2(-0.20000458, -15.599998)
 scale = Vector2(0.99999976, 0.99999976)
 sprite_frames = SubResource("SpriteFrames_ybca7")
 animation = &"blank"
@@ -1853,7 +1859,7 @@ metadata/_aseprite_wizard_source_file_hash_ = "5d67ec4674ec7e87b2149187a3a3cd29"
 
 [node name="slotPlate3" type="AnimatedSprite2D" parent="gamblingMenu/slotMachineMain" unique_id=517087304]
 texture_filter = 1
-position = Vector2(17.600006, -15.599998)
+position = Vector2(28.600006, -15.599998)
 scale = Vector2(0.99999976, 0.99999976)
 sprite_frames = SubResource("SpriteFrames_1dfpl")
 animation = &"blank"
@@ -1877,7 +1883,8 @@ metadata/_aseprite_wizard_source_file_hash_ = "5d67ec4674ec7e87b2149187a3a3cd29"
 
 [node name="lever" type="AnimatedSprite2D" parent="gamblingMenu/slotMachineMain" unique_id=934733971]
 texture_filter = 1
-position = Vector2(43, -17.000006)
+position = Vector2(53.999992, -17)
+scale = Vector2(0.99999994, 0.99999994)
 sprite_frames = SubResource("SpriteFrames_vanrq")
 animation = &"pull"
 metadata/_aseprite_wizard_interface_config_ = {
@@ -1903,7 +1910,6 @@ metadata/_aseprite_wizard_config_ = {
 metadata/_aseprite_wizard_source_file_hash_ = "0203c57ecf7aee644ce5b4dd5e1c0df2"
 
 [node name="modifiers" type="Label" parent="gamblingMenu" unique_id=439992097]
-visible = false
 layout_mode = 0
 offset_left = 183.0
 offset_top = 221.00003
@@ -1915,6 +1921,34 @@ theme_override_font_sizes/font_size = 45
 text = "Modifiers"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="modInfoBG" type="Sprite2D" parent="gamblingMenu" unique_id=1185702515]
+texture_filter = 1
+position = Vector2(929.9999, 314.99994)
+scale = Vector2(5, 5)
+texture = SubResource("PortableCompressedTexture2D_3wgol")
+metadata/_aseprite_wizard_interface_config_ = {
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "1.0",
+"slice": "",
+"source": "res://graphics/modifierInfoBG.aseprite",
+"source_uid": 4035317945085690495
+}
+metadata/_aseprite_wizard_source_file_hash_ = "a8ccd956d1c2b4a28005fcbce9b8c558"
 
 [node name="pauseMenu" type="Control" parent="." unique_id=1170847839]
 visible = false
