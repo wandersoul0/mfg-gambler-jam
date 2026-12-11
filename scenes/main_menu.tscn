@@ -1,287 +1,29 @@
 [gd_scene format=4 uid="uid://c13fas5rv00gt"]
 
-[ext_resource type="FontFile" uid="uid://qt6lhpqg00ef" path="res://graphics/fonts/title.TTF" id="1_7vrkn"]
 [ext_resource type="Script" uid="uid://ccumb5kn67wxx" path="res://scripts/main_menu.gd" id="1_fu7sn"]
 [ext_resource type="Theme" uid="uid://dtf6ftse44j4l" path="res://graphics/fonts/mainPixelTheme.tres" id="2_rcqid"]
-[ext_resource type="FontFile" uid="uid://b5kjq3p0cn5gy" path="res://graphics/fonts/main.otf" id="4_jix8l"]
 [ext_resource type="Script" uid="uid://ccojn3a1i2pqd" path="res://scripts/buttonSounds.gd" id="4_qywvv"]
-[ext_resource type="FontFile" uid="uid://bbfbh2rhapnqc" path="res://graphics/fonts/dogicapixelbold.otf" id="5_1ajci"]
-[ext_resource type="FontFile" uid="uid://h4ritlir4nv7" path="res://graphics/fonts/secondary.ttf" id="7_7b55j"]
 [ext_resource type="Script" uid="uid://dcphkgv12h4v1" path="res://scenes/gambling_menu.gd" id="9_1ajci"]
-[ext_resource type="Script" uid="uid://b46w3j08g2286" path="res://scripts/guiding_light_eye.gd" id="19_svtp6"]
 [ext_resource type="AudioStream" uid="uid://0n41a3ef4c7o" path="res://audio/sfx/click1.wav" id="20_8egab"]
 [ext_resource type="AudioStream" uid="uid://b2igielhfinnf" path="res://audio/sfx/click2.wav" id="21_svtp6"]
 [ext_resource type="AudioStream" uid="uid://3mxnorj71s2u" path="res://audio/sfx/deathScreen174HzAudio.wav" id="22_1dfpl"]
 [ext_resource type="AudioStream" uid="uid://b5xyqr0o4cd4a" path="res://audio/music/mainRoundAudio.wav" id="26_1acrt"]
 [ext_resource type="AudioStream" uid="uid://bg50b75115wik" path="res://audio/music/endlessMusicLoop.wav" id="27_vr8o3"]
 
-[sub_resource type="PortableCompressedTexture2D" id="PortableCompressedTexture2D_o6xl0"]
-_data = PackedByteArray("AAADAAUAAAABAAAAoAAAAIAAAABEBAAAUklGRjwEAABXRUJQVlA4TC8EAAAvn8AfEPfCoG0kR777J/H8YbZ8A8GgkSRFfQ8m0L9GLAZtIznylSfxBJ4/vZr5r0OqQKHAJcdzS4ISlDBKUiQkKUBRCqiAUoACBVQUqEDl8wpSkN9XgREhUQoYkRTkC6Fi4KfS/ytAaR72+zFwvT+4+kEC23UaYxjTMCfW9TBi2y6gqG2PIkuZdZxT6zqhYQw47m5Zdy9g4K/7v43u6kqqpqpxiOg/BEly4zZYIAU7VyPnH9zfLEGd8l1xqN4vP7+PoMFPsS6g1zt78fOf3lprdTIEU6Sr3s5/dWPu2tKr128+1ouWTXW0cASSpwv1fDL36+171fzm/uNnL+Unvde1Mlg+UcghJT9XvZ374sptouq70cLq1uGDZx+shTihLB49k+BQJA9XeC59/dtdmk6ng+Hkx8Xl9T1+GWx/C/cOvwzCoUtOLvTOfHb51l3yajAajceT+bXj53Wrh2iycsABOLwK6sTDICehqzVn567cIaqr6TrT6eD71eMXdbdHk3lud3iTF/3ZSV3o9b68Xo/XrRANFrbvN+2xDVV9xbrW6uAmLy2X8vsadEU2ehc+vXyrX1EVaqprfuP40VNr0Yy51b/TV9Rx3e3oXBAiu5Au5ubcVaKmAvFq+/iJX8Y0Lyr5wTY/YuvT9a5Q6Vypyvl3V5VQ09Hizsmjd80Dr4hIVbYMl4PKNR2v7DI/hFO7aLC8y8wluNSw6Q9rzO/gAi7dW9oSXBGwof9Vi4GX5XIgUfbtacOKcREX5nIAGWkAF+MiLs7lXBj2TT3OxbiIS3Q5IFCngItzcRkulcynoVF1gEtN81Glu/71kQ7/v4lA8nfNaBOSv2vmA+TvSr6pkr8r7SiTvyvlqJO/K91EJH/XzAfI3zXzAfJ3pZji032F6OmAB4icDniTiA6RYAyRXGvMNv7vUj6uqAm0HGZG9O9GTi71hARkjGrCLrkEl/LstC7thOFkpKnZSV2as5O7vCVOIhzufVNSu8SrZ+GSGRp46OyanaErPFqXZFDKm/LUebpaW5wr9JG09Ba6dNf/eIRa6abqk5R2IbZQiqvqV2LNb/sT23A5uIwxpMn8Nj+yNoUr8jC4PFy6GizvMnMKV+RhcAlcgcPkWmO2IZeiJkldDvqzE7hiDmPmHFy6w3UYkJGLWXDJl3EWLs2vd4QEICOxS3M5p2UIX9owu0CXA0IswHWASyXzaWhUHeBS03xU6a7/tAjV6bZnmhosn3TUFsri0bNO2sK9wy+LPj5+iCYrB1z2t0YeTea5tCYx4TJU9RXrWlndv9NX3B0ac0vnOi6k0fq+VPLPzTY/alioR+9i61BCN3cTkaqsRQpXCa2rwfIuMyOFq9ierDFbpHAV3MyMFK5ymozRnJ3CVVKDjHQ2kMhV1pPC2alchT0ZOhtI4ipyQVMAErmKfQIJXH8vxgEA")
-size_override = Vector2(160, 128)
+[sub_resource type="PortableCompressedTexture2D" id="PortableCompressedTexture2D_lgwnu"]
+_data = PackedByteArray("AAADAAUAAAABAAAAVAAAAGAAAABEAAAAUklGRjwAAABXRUJQVlA4TDAAAAAvU8AXEA8wF7MxhvMf8FAb2zb0N4T673QnchuQRPR/Atp96wJ+QLmwfmkHlAW8AQU=")
+size_override = Vector2(84, 96)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_tipki"]
-atlas = SubResource("PortableCompressedTexture2D_o6xl0")
-region = Rect2(32, 0, 32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_85g3d"]
-atlas = SubResource("PortableCompressedTexture2D_o6xl0")
-region = Rect2(64, 0, 32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_choun"]
-atlas = SubResource("PortableCompressedTexture2D_o6xl0")
-region = Rect2(96, 0, 32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_ya4ey"]
-atlas = SubResource("PortableCompressedTexture2D_o6xl0")
-region = Rect2(128, 0, 32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_eb6dy"]
-atlas = SubResource("PortableCompressedTexture2D_o6xl0")
-region = Rect2(0, 32, 32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_trceg"]
-atlas = SubResource("PortableCompressedTexture2D_o6xl0")
-region = Rect2(32, 32, 32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_a8y0u"]
-atlas = SubResource("PortableCompressedTexture2D_o6xl0")
-region = Rect2(64, 32, 32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_jkv2x"]
-atlas = SubResource("PortableCompressedTexture2D_o6xl0")
-region = Rect2(96, 32, 32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_jbj1t"]
-atlas = SubResource("PortableCompressedTexture2D_o6xl0")
-region = Rect2(128, 32, 32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_muem4"]
-atlas = SubResource("PortableCompressedTexture2D_o6xl0")
-region = Rect2(0, 64, 32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_dp3eg"]
-atlas = SubResource("PortableCompressedTexture2D_o6xl0")
-region = Rect2(32, 64, 32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_0ld40"]
-atlas = SubResource("PortableCompressedTexture2D_o6xl0")
-region = Rect2(64, 64, 32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_gqmmt"]
-atlas = SubResource("PortableCompressedTexture2D_o6xl0")
-region = Rect2(96, 64, 32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_yc10j"]
-atlas = SubResource("PortableCompressedTexture2D_o6xl0")
-region = Rect2(128, 64, 32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_jscy8"]
-atlas = SubResource("PortableCompressedTexture2D_o6xl0")
-region = Rect2(0, 96, 32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_pm3ni"]
-atlas = SubResource("PortableCompressedTexture2D_o6xl0")
-region = Rect2(32, 96, 32, 32)
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_qywvv"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_tipki")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_85g3d")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_choun")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_ya4ey")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_eb6dy")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_trceg")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_a8y0u")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_jkv2x")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_a8y0u")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_trceg")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_eb6dy")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_ya4ey")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_choun")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_85g3d")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_tipki")
-}],
-"loop": 0,
-"name": &"Blink",
-"speed": 40.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_jbj1t")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_muem4")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_dp3eg")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_0ld40")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_gqmmt")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_yc10j")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_jscy8")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_pm3ni")
-}],
-"loop": 0,
-"name": &"Spawn",
-"speed": 10.0
-}]
-
-[sub_resource type="PortableCompressedTexture2D" id="PortableCompressedTexture2D_tipki"]
-_data = PackedByteArray("AAADAAUAAAABAAAAIAAAACAAAABEAAAAUklGRjwAAABXRUJQVlA4TC8AAAAvH8AHEA8QEfMfQlEkqdFUIQAJSME6knjmet5RENH/CeDfEEiFYrPhJ8VmqRDCvwA=")
-size_override = Vector2(32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_y6deb"]
-atlas = SubResource("PortableCompressedTexture2D_tipki")
-region = Rect2(0, 0, 32, 32)
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_3wgol"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_y6deb")
-}],
-"loop": 1,
-"name": &"default",
-"speed": 10.0
-}]
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ya4ey"]
-bg_color = Color(0.6, 0.6, 0.6, 0)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1ajci"]
-bg_color = Color(0.6, 0.6, 0.6, 0)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qq887"]
-bg_color = Color(0.6, 0.6, 0.6, 0)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7vrkn"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_flqon"]
 bg_color = Color(0.6, 0.6, 0.6, 0)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rcqid"]
-bg_color = Color(0.6, 0.6, 0.6, 0)
+bg_color = Color(0.3529412, 0.3372549, 0.8235294, 1)
 
-[sub_resource type="Theme" id="Theme_5pajh"]
-default_font = ExtResource("4_jix8l")
-default_font_size = 62
-Button/colors/font_color = Color(0.09411765, 0.09019608, 0.5254902, 1)
-Button/font_sizes/font_size = 49
-Button/fonts/font = ExtResource("5_1ajci")
-Button/styles/hover = SubResource("StyleBoxFlat_ya4ey")
-Button/styles/hover_pressed = SubResource("StyleBoxFlat_1ajci")
-Button/styles/normal = SubResource("StyleBoxFlat_qq887")
-Button/styles/pressed = SubResource("StyleBoxFlat_7vrkn")
-Label/colors/font_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
-Label/fonts/font = ExtResource("5_1ajci")
-Label/styles/normal = SubResource("StyleBoxFlat_rcqid")
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1ajci"]
+bg_color = Color(0.3529412, 0.3372549, 0.8235294, 1)
 
 [sub_resource type="GDScript" id="GDScript_saq78"]
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_iotk1"]
-bg_color = Color(0.60284287, 0.602843, 0.60284287, 0)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_glbon"]
-bg_color = Color(0, 0, 0, 0)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_w44g7"]
-bg_color = Color(0.6, 0.6, 0.6, 0)
-
-[sub_resource type="Theme" id="Theme_j7ex8"]
-default_font = ExtResource("7_7b55j")
-default_font_size = 25
-Button/font_sizes/font_size = 20
-Button/fonts/font = ExtResource("7_7b55j")
-Button/styles/focus = SubResource("StyleBoxFlat_iotk1")
-Button/styles/normal = SubResource("StyleBoxFlat_glbon")
-CheckBox/colors/checkbox_unchecked_color = Color(4.6423554, 4.6423554, 4.6423554, 1)
-CheckBox/colors/font_color = Color(0.7079658, 0.70796674, 0.7079661, 1)
-CheckBox/colors/font_hover_color = Color(0.9490196, 0.9490196, 0.9490196, 1)
-CheckBox/colors/font_hover_pressed_color = Color(1, 1, 1, 1)
-CheckBox/colors/font_pressed_color = Color(1, 1, 1, 1)
-CheckBox/colors/icon_hover_color = Color(0, 0, 0, 0)
-CheckBox/colors/icon_hover_pressed_color = Color(0, 0, 0, 0)
-CheckBox/colors/icon_pressed_color = Color(0, 0, 0, 0)
-LineEdit/styles/focus = SubResource("StyleBoxFlat_w44g7")
-
-[sub_resource type="GDScript" id="GDScript_8uw0o"]
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qok74"]
-bg_color = Color(0.6, 0.6, 0.6, 0)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3337h"]
-bg_color = Color(0.6, 0.6, 0.6, 0)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ukcrh"]
-bg_color = Color(0.6, 0.6, 0.6, 0)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_a8gd2"]
-bg_color = Color(0, 0, 0, 0)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7kre3"]
-bg_color = Color(0.6, 0.6, 0.6, 0)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hstxw"]
-bg_color = Color(0.6, 0.6, 0.6, 0)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_h6mv7"]
-bg_color = Color(0.6, 0.6, 0.6, 0)
-
-[sub_resource type="Theme" id="Theme_8egab"]
-default_font = ExtResource("7_7b55j")
-default_font_size = 25
-Button/colors/font_color = Color(0.80219066, 0.8021912, 0.8021908, 1)
-Button/colors/font_hover_color = Color(0.95, 0.95, 0.95, 1)
-Button/colors/font_pressed_color = Color(1, 1, 1, 1)
-Button/font_sizes/font_size = 20
-Button/fonts/font = ExtResource("7_7b55j")
-Button/styles/focus = SubResource("StyleBoxFlat_qok74")
-Button/styles/hover = SubResource("StyleBoxFlat_3337h")
-Button/styles/hover_pressed = SubResource("StyleBoxFlat_ukcrh")
-Button/styles/normal = SubResource("StyleBoxFlat_a8gd2")
-Button/styles/pressed = SubResource("StyleBoxFlat_7kre3")
-LineEdit/fonts/font = ExtResource("1_7vrkn")
-LineEdit/styles/focus = SubResource("StyleBoxFlat_hstxw")
-LineEdit/styles/normal = SubResource("StyleBoxFlat_h6mv7")
-
-[sub_resource type="GDScript" id="GDScript_ql5ya"]
 
 [sub_resource type="PortableCompressedTexture2D" id="PortableCompressedTexture2D_7b55j"]
 _data = PackedByteArray("AAADAAUAAAABAAAAgAAAAIAAAAD0AAAAUklGRuwAAABXRUJQVlA4TOAAAAAvf8AfEBcgEEhxFuMsEEhxHsMsEEgCnGvu+Q+ofwDJtt22DdzmFVqPluAC2EnmletJn6thm6Khj/Q2iOj/BNAXWZHsEojOHKVWBjyoY3OfkKYjR9cZ8OXCIZYUaGnmqBV5f+W4SxA1xz2KHeeYZ0d1gemKV3TAVI5L0KWjAlWvycCOywR2VAZ2KJpfT2Xg4p+bVIXVr2cexrhRZgOrCs4IyqzQXqkRMyLahPCrEGVFs+qr2CgTXDkT2StDZkREEkH9TQBnKGCU28CYTgqKnIIhtyBo4GYQ03DxEfjEiP4VBQ==")
@@ -1768,184 +1510,247 @@ theme_override_font_sizes/font_size = 33
 text = "How To Play"
 script = ExtResource("4_qywvv")
 
-[node name="deathScreen" type="Control" parent="." unique_id=588241483]
+[node name="endScreen" type="Control" parent="." unique_id=588241483]
 visible = false
 layout_mode = 1
 anchors_preset = 0
 
-[node name="guidingLight" type="AnimatedSprite2D" parent="deathScreen" unique_id=745054942]
+[node name="Sprite2D" type="Sprite2D" parent="endScreen" unique_id=486548526]
 texture_filter = 1
-position = Vector2(578, 319)
-scale = Vector2(3, 3)
-sprite_frames = SubResource("SpriteFrames_qywvv")
-animation = &"Spawn"
-metadata/_aseprite_wizard_interface_config_ = {
-"pending_changes": {
-"source_uid": 1356490919320679782
-}
-}
-metadata/_aseprite_wizard_config_ = {
-"embed_tex": true,
-"layers": [],
-"o_ex_p": "",
-"o_folder": "",
-"o_name": "",
-"only_visible": false,
-"scale": "1.0",
-"should_round_fps": true,
-"slice": "",
-"source": "res://graphics/TFO.ase",
-"source_uid": 556641136538755319
-}
-metadata/_aseprite_wizard_source_file_hash_ = "b7f744c6edb57d9c45d1dde39cd10d90"
-
-[node name="guidingLightEye" type="AnimatedSprite2D" parent="deathScreen/guidingLight" unique_id=2028213059]
-texture_filter = 1
-position = Vector2(0, 2.0000002)
-sprite_frames = SubResource("SpriteFrames_3wgol")
-script = ExtResource("19_svtp6")
+position = Vector2(565.99994, 326.99997)
+scale = Vector2(5, 5)
+texture = SubResource("PortableCompressedTexture2D_lgwnu")
 metadata/_aseprite_wizard_interface_config_ = {
 "pending_changes": {}
 }
 metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
 "embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
 "layers": [],
 "o_ex_p": "",
 "o_folder": "",
 "o_name": "",
 "only_visible": false,
+"player": "",
 "scale": "1.0",
-"should_round_fps": true,
 "slice": "",
-"source": "res://graphics/TFO_Eye.ase",
-"source_uid": 1278564193723117272
+"source": "res://graphics/deathScreenBG.aseprite",
+"source_uid": 4849493912872181103
 }
-metadata/_aseprite_wizard_source_file_hash_ = "df052cd484bd7bacdf5f2a0ab5162319"
+metadata/_aseprite_wizard_source_file_hash_ = "2d7862578a13fceb8d16f5eee971b495"
 
-[node name="tryAgainButton" type="Button" parent="deathScreen" unique_id=176611995]
+[node name="tryAgainButton" type="Button" parent="endScreen" unique_id=176611995]
 layout_mode = 0
-offset_left = 644.0
-offset_top = 305.0
-offset_right = 724.0
-offset_bottom = 337.0
-theme = SubResource("Theme_5pajh")
+offset_left = 465.0
+offset_top = 477.0
+offset_right = 678.0
+offset_bottom = 509.0
+theme = ExtResource("2_rcqid")
+theme_override_colors/font_color = Color(0.3529412, 0.3372549, 0.8235294, 1)
+theme_override_colors/font_pressed_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
+theme_override_colors/font_hover_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
 theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_flqon")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_rcqid")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1ajci")
 text = "Play Again"
-alignment = 0
 script = ExtResource("4_qywvv")
 
-[node name="returnToMainScreenButton" type="Button" parent="deathScreen" unique_id=1677050191]
+[node name="returnToMainScreenButton" type="Button" parent="endScreen" unique_id=1677050191]
 layout_mode = 0
-offset_left = 396.0
-offset_top = 305.0
-offset_right = 512.0
-offset_bottom = 337.0
-theme = SubResource("Theme_5pajh")
+offset_left = 414.0
+offset_top = 517.0
+offset_right = 729.0
+offset_bottom = 549.0
+theme = ExtResource("2_rcqid")
+theme_override_colors/font_color = Color(0.3529412, 0.3372549, 0.8235294, 1)
+theme_override_colors/font_pressed_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
+theme_override_colors/font_hover_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
 theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_flqon")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_rcqid")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1ajci")
 text = "Return To Title"
-alignment = 2
 script = ExtResource("4_qywvv")
 
-[node name="score" type="Label" parent="deathScreen" unique_id=1928373982]
+[node name="score" type="Label" parent="endScreen" unique_id=1928373982]
 layout_mode = 0
-offset_left = 644.0
-offset_top = 334.0
-offset_right = 693.0
-offset_bottom = 357.0
-theme = SubResource("Theme_5pajh")
-theme_override_colors/font_color = Color(0.7313316, 0.7313315, 0.73133147, 1)
+offset_left = 469.0
+offset_top = 163.0
+offset_right = 675.0
+offset_bottom = 186.0
+theme = ExtResource("2_rcqid")
+theme_override_colors/font_color = Color(0.3529412, 0.3372549, 0.8235294, 1)
 theme_override_font_sizes/font_size = 20
-text = "Score:"
+text = "Score: 67"
+horizontal_alignment = 1
 script = SubResource("GDScript_saq78")
 
-[node name="deathLine1" type="Label" parent="deathScreen" unique_id=1113164358]
+[node name="score2" type="Label" parent="endScreen" unique_id=2008363829]
 layout_mode = 0
-offset_left = 300.0
-offset_top = 200.0
-offset_right = 855.0
-offset_bottom = 229.0
-theme = SubResource("Theme_j7ex8")
-theme_override_colors/font_color = Color(0.7313316, 0.7313315, 0.73133147, 1)
-theme_override_font_sizes/font_size = 27
-text = "it's not as hard as you think it is."
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="deathLine2" type="Label" parent="deathScreen" unique_id=1766875514]
-layout_mode = 0
-offset_left = 300.0
-offset_top = 418.0
-offset_right = 855.0
-offset_bottom = 447.0
-theme = SubResource("Theme_j7ex8")
-theme_override_colors/font_color = Color(0.7313316, 0.7313315, 0.73133147, 1)
-theme_override_font_sizes/font_size = 27
-text = "endure, so you can endure even more."
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="difficulty" type="Label" parent="deathScreen" unique_id=1974135411]
-layout_mode = 0
-offset_left = 399.0
-offset_top = 334.0
-offset_right = 532.0
-offset_bottom = 357.0
-theme = SubResource("Theme_5pajh")
-theme_override_colors/font_color = Color(0.7313316, 0.7313315, 0.73133147, 1)
+offset_left = 415.0
+offset_top = 191.0
+offset_right = 729.0
+offset_bottom = 214.0
+theme = ExtResource("2_rcqid")
+theme_override_colors/font_color = Color(0.3529412, 0.3372549, 0.8235294, 1)
 theme_override_font_sizes/font_size = 20
-text = "Difficulty:"
+text = "Time Survived: 67"
 horizontal_alignment = 1
-script = SubResource("GDScript_8uw0o")
+script = SubResource("GDScript_saq78")
 
-[node name="winScreen" type="Control" parent="." unique_id=1475992141]
+[node name="score3" type="Label" parent="endScreen" unique_id=654243433]
+layout_mode = 0
+offset_left = 415.0
+offset_top = 220.0
+offset_right = 729.0
+offset_bottom = 243.0
+theme = ExtResource("2_rcqid")
+theme_override_colors/font_color = Color(0.3529412, 0.3372549, 0.8235294, 1)
+theme_override_font_sizes/font_size = 20
+text = "Tokens Earned: 67"
+horizontal_alignment = 1
+script = SubResource("GDScript_saq78")
+
+[node name="Round OVer" type="Label" parent="endScreen" unique_id=1761572335]
+layout_mode = 0
+offset_left = 390.0
+offset_top = 107.0
+offset_right = 752.0
+offset_bottom = 136.0
+theme = ExtResource("2_rcqid")
+theme_override_colors/font_color = Color(0.3529412, 0.3372549, 0.8235294, 1)
+theme_override_font_sizes/font_size = 42
+text = "Round Over"
+horizontal_alignment = 1
+script = SubResource("GDScript_saq78")
+
+[node name="startScreen" type="Control" parent="." unique_id=1754099003]
 visible = false
+layout_mode = 1
 anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
 
-[node name="success" type="Label" parent="winScreen" unique_id=1409532013]
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 10.8625
-anchor_top = 0.45
-anchor_right = 18.1125
-anchor_bottom = 3.075
-grow_horizontal = 2
-theme = SubResource("Theme_8egab")
-theme_override_font_sizes/font_size = 100
-text = "Success"
-horizontal_alignment = 1
-vertical_alignment = 1
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D" type="Sprite2D" parent="startScreen" unique_id=943138514]
+texture_filter = 1
+position = Vector2(565.99994, 326.99997)
+scale = Vector2(5, 5)
+texture = SubResource("PortableCompressedTexture2D_lgwnu")
+metadata/_aseprite_wizard_interface_config_ = {
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "1.0",
+"slice": "",
+"source": "res://graphics/deathScreenBG.aseprite",
+"source_uid": 4849493912872181103
+}
+metadata/_aseprite_wizard_source_file_hash_ = "2d7862578a13fceb8d16f5eee971b495"
 
-[node name="success2" type="Label" parent="winScreen" unique_id=109247333]
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 11.675
-anchor_top = 5.275
-anchor_right = 17.55
-anchor_bottom = 6.5
-grow_horizontal = 2
-theme = SubResource("Theme_j7ex8")
-theme_override_font_sizes/font_size = 40
-text = "Time: 1 Miunte"
-horizontal_alignment = 1
-metadata/_edit_use_anchors_ = true
+[node name="tryAgainButton" type="Button" parent="startScreen" unique_id=241668946]
+layout_mode = 0
+offset_left = 465.0
+offset_top = 477.0
+offset_right = 678.0
+offset_bottom = 509.0
+theme = ExtResource("2_rcqid")
+theme_override_colors/font_color = Color(0.3529412, 0.3372549, 0.8235294, 1)
+theme_override_colors/font_pressed_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
+theme_override_colors/font_hover_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_flqon")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_rcqid")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1ajci")
+text = "Play Again"
+script = ExtResource("4_qywvv")
 
-[node name="success3" type="Label" parent="winScreen" unique_id=1235405831]
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 11.675
-anchor_top = 4.0
-anchor_right = 17.55
-anchor_bottom = 5.125
-grow_horizontal = 2
-theme = SubResource("Theme_j7ex8")
-theme_override_font_sizes/font_size = 40
-text = "Difficulty: 1000"
+[node name="returnToMainScreenButton" type="Button" parent="startScreen" unique_id=937046203]
+layout_mode = 0
+offset_left = 414.0
+offset_top = 517.0
+offset_right = 729.0
+offset_bottom = 549.0
+theme = ExtResource("2_rcqid")
+theme_override_colors/font_color = Color(0.3529412, 0.3372549, 0.8235294, 1)
+theme_override_colors/font_pressed_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
+theme_override_colors/font_hover_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_flqon")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_rcqid")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1ajci")
+text = "Return To Title"
+script = ExtResource("4_qywvv")
+
+[node name="score" type="Label" parent="startScreen" unique_id=130881825]
+layout_mode = 0
+offset_left = 469.0
+offset_top = 163.0
+offset_right = 675.0
+offset_bottom = 186.0
+theme = ExtResource("2_rcqid")
+theme_override_colors/font_color = Color(0.3529412, 0.3372549, 0.8235294, 1)
+theme_override_font_sizes/font_size = 20
+text = "Score: 67"
 horizontal_alignment = 1
-script = SubResource("GDScript_ql5ya")
-metadata/_edit_use_anchors_ = true
+script = SubResource("GDScript_saq78")
+
+[node name="score2" type="Label" parent="startScreen" unique_id=371808446]
+layout_mode = 0
+offset_left = 415.0
+offset_top = 191.0
+offset_right = 729.0
+offset_bottom = 214.0
+theme = ExtResource("2_rcqid")
+theme_override_colors/font_color = Color(0.3529412, 0.3372549, 0.8235294, 1)
+theme_override_font_sizes/font_size = 20
+text = "Time Survived: 67"
+horizontal_alignment = 1
+script = SubResource("GDScript_saq78")
+
+[node name="score3" type="Label" parent="startScreen" unique_id=1173850602]
+layout_mode = 0
+offset_left = 415.0
+offset_top = 220.0
+offset_right = 729.0
+offset_bottom = 243.0
+theme = ExtResource("2_rcqid")
+theme_override_colors/font_color = Color(0.3529412, 0.3372549, 0.8235294, 1)
+theme_override_font_sizes/font_size = 20
+text = "Tokens Earned: 67"
+horizontal_alignment = 1
+script = SubResource("GDScript_saq78")
+
+[node name="Round OVer" type="Label" parent="startScreen" unique_id=164616860]
+layout_mode = 0
+offset_left = 390.0
+offset_top = 107.0
+offset_right = 752.0
+offset_bottom = 136.0
+theme = ExtResource("2_rcqid")
+theme_override_colors/font_color = Color(0.3529412, 0.3372549, 0.8235294, 1)
+theme_override_font_sizes/font_size = 42
+text = "Round Over"
+horizontal_alignment = 1
+script = SubResource("GDScript_saq78")
 
 [node name="gamblingMenu" type="Control" parent="." unique_id=663916112]
 anchors_preset = 0
@@ -2463,9 +2268,9 @@ autowrap_mode = 3
 [node name="modDescription3" type="Label" parent="gamblingMenu" unique_id=1948475334]
 layout_mode = 0
 offset_left = 704.0
-offset_top = 462.0
+offset_top = 459.0
 offset_right = 1121.0
-offset_bottom = 579.0
+offset_bottom = 576.0
 theme = ExtResource("2_rcqid")
 theme_override_colors/font_color = Color(0.3529412, 0.3372549, 0.8235294, 1)
 theme_override_font_sizes/font_size = 15
@@ -2707,9 +2512,12 @@ stream = ExtResource("27_vr8o3")
 [connection signal="pressed" from="titleScreen/options" to="." method="_on_options_pressed"]
 [connection signal="pressed" from="titleScreen/quit" to="." method="_on_quit_pressed"]
 [connection signal="pressed" from="titleScreen/howToPlay" to="." method="_on_how_to_play_pressed"]
-[connection signal="pressed" from="deathScreen/tryAgainButton" to="." method="_on_try_again_button_pressed"]
-[connection signal="pressed" from="deathScreen/tryAgainButton" to="deathScreen" method="_on_try_again_button_pressed"]
-[connection signal="pressed" from="deathScreen/returnToMainScreenButton" to="." method="_on_return_to_main_screen_button_pressed"]
+[connection signal="pressed" from="endScreen/tryAgainButton" to="." method="_on_try_again_button_pressed"]
+[connection signal="pressed" from="endScreen/tryAgainButton" to="endScreen" method="_on_try_again_button_pressed"]
+[connection signal="pressed" from="endScreen/returnToMainScreenButton" to="." method="_on_return_to_main_screen_button_pressed"]
+[connection signal="pressed" from="startScreen/tryAgainButton" to="." method="_on_try_again_button_pressed"]
+[connection signal="pressed" from="startScreen/tryAgainButton" to="startScreen" method="_on_try_again_button_pressed"]
+[connection signal="pressed" from="startScreen/returnToMainScreenButton" to="." method="_on_return_to_main_screen_button_pressed"]
 [connection signal="pressed" from="gamblingMenu/return4" to="." method="_on_return_to_main_screen_button_pressed"]
 [connection signal="pressed" from="gamblingMenu/play2" to="." method="_on_play_2_pressed"]
 [connection signal="pressed" from="gamblingMenu/leverButton" to="." method="_on_lever_button_pressed"]

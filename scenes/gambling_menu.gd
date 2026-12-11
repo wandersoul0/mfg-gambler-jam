@@ -23,11 +23,11 @@ var mod_anims: Array[String] = ["blank", "weight", "lightning", "clover","dice",
 var mod_descriptions: Array[String] = ["",
 "You have an increased top speed, but slowing down or changing direction is more difficult.",
 "Gunshots are less powerful, but you get 3 of them",
-"Every round you play after getting this modifier without rerolling increases the amount of betting chips you earn each round and decreases movement speed.",
+"Every round you play after getting this modifier without rerolling increases the amount of betting chips you earn each round, but decreases movement speed.",
 "Jumping gives a random vertical boost and ground-pounding slams down at a random speed.",
 "Dash speed and distance are increased, but you lose all air control until you touch the ground.",
 "Dash distance is increased while its' vertical boost is severly decreased.",
-"Every round you play after getting this modifier without rerolling increases your base run speed, effective until you reroll modifiers.",
+"Every round you play after getting this modifier without rerolling increases your movement speed.",
 "Ground Pounding from high up gives you a horizontal speed boost when you hit the ground."]
 var mod1
 var mod2

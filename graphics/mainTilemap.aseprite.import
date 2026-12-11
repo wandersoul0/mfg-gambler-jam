@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.noop"
+type="PackedDataContainer"
+uid="uid://delw2a2rnry6g"
+path="res://.godot/imported/mainTilemap.aseprite-c2ad671564c0693c73c6ed746c8dd39c.res"
+
+[deps]
+
+source_file="res://graphics/mainTilemap.aseprite"
+dest_files=["res://.godot/imported/mainTilemap.aseprite-c2ad671564c0693c73c6ed746c8dd39c.res"]
+
+[params]
+

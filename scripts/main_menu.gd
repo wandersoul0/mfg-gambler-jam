@@ -5,10 +5,11 @@ extends Control
 @onready var pauseMenu = $pauseMenu
 @onready var optionsMenu = $options
 @onready var startScreen = $startScreen
+@onready var endScreen = $endScreen
+@onready var gamblingScreen = $gamblingMenu
 @onready var brightnessSlider = $options/brightness
 @onready var musicVolumeSlider = $options/musicVolume
 @onready var masterVolumeSlider = $options/masterVolume
-@onready var gamblingScreen = $gamblingMenu
 signal any_input_pressed
 var show_toggle := true
 
@@ -34,8 +35,6 @@ func _ready() -> void:
 func _process(_delta: float) -> void:
 	if Input.is_action_just_pressed("esc"):
 		toggle_pause()
-	if Input.is_action_just_pressed("gamble"):
-		gamblingScreen.gamble()
 			
 func toggle_pause() -> void:
 	global.pause_toggle = !global.pause_toggle
@@ -77,8 +76,8 @@ func _on_return_to_main_screen_button_pressed() -> void:
 	global.game_active = false
 	pauseMenu.hide()
 	optionsMenu.hide()
+	endScreen.hide()
 	titleScreen.show()
-	show_toggle = true
 	gamblingScreen.hide()
 	show()
 
@@ -110,8 +109,15 @@ func _on_play_pressed():
 	
 func _on_play_2_pressed() -> void:
 	global.player_active = true
+	global.game_active = true
 	gamblingScreen.hide()
 	hide()
 
 func _on_lever_button_pressed() -> void:
 	gamblingScreen.gamble()
+	
+func die():
+	show()
+	endScreen.show()
+	global.player_active = false
+	global.game_active = false
