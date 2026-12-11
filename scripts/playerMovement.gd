@@ -4,8 +4,8 @@ var was_on_hazard = false
 var dir = 0.0
 var facing_dir = 1.0
 var base_run_speed = 400.0
-var accel = 30
-var decel = 90
+var accel = 3000
+var decel = 9000
 var jump_vel = -400.0
 var ground_pound_vel = 750
 var is_ground_pounding = false
@@ -17,6 +17,7 @@ var dash_duration = 0.3
 var dash_y_boost = -400.0
 var sliding = false
 var slide_accel = 2200
+@export var gunPower: float;
 
 func groundPound():
 	is_ground_pounding = true
@@ -42,22 +43,14 @@ func slide(speed):
 func _physics_process(delta: float) -> void:
 	if global.player_active == true:
 		if not is_on_floor() and is_ground_pounding == false:
-			velocity += get_gravity() * delta
-			
-		if is_on_floor() and is_ground_pounding == true:
-			is_ground_pounding = false
-			await get_tree().create_timer(0.1).timeout
-
-		if Input.is_action_just_pressed("dash"):
-			dash()
-
-		if Input.is_action_just_pressed("up") and (is_on_floor() or is_ground_pounding):
+			velocity += get_gravity() * delta #Gravity stuffs
+		
+		if Input.is_action_just_pressed("Jump") and (is_on_floor() or is_ground_pounding):
 			if not is_ground_pounding:
 				velocity.y = jump_vel
 			is_ground_pounding = false	
 			
-		if Input.is_action_just_pressed("down") and not is_on_floor() and is_ground_pounding == false:
-			groundPound()
+		
 			
 		if Input.is_action_pressed("down") and is_on_floor() and is_ground_pounding == false:
 			slide(slide_accel * delta)
@@ -68,11 +61,19 @@ func _physics_process(delta: float) -> void:
 			if Input.get_axis("left", "right") != 0:
 				dir = Input.get_axis("left", "right")
 			if Input.get_axis("left", "right"):
-				velocity.x = move_toward(velocity.x, dir * base_run_speed, accel)
+				velocity.x = move_toward(velocity.x, dir * base_run_speed, accel * delta)
 			elif is_on_floor():
-				velocity.x = move_toward(velocity.x, 0, decel)	
+				velocity.x = move_toward(velocity.x, 0, decel * delta)
 		
 		if Input.is_action_just_pressed("Shoot"):
+			var direction = Vector2();
+			direction.x = Input.get_axis("left", "right");
+			direction.y = Input.get_axis("up", "down");
+			direction = direction.normalized();
+			direction.y = direction.y * .7;
+			velocity += direction * gunPower;
+			
+			print(direction);
 			pass
 
 		move_and_slide()
