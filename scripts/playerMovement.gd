@@ -4,7 +4,7 @@ var was_on_hazard = false
 var dir = 0.0
 var facing_dir = 1.0
 var base_run_speed = 400.0
-var accel = 3000
+var accel = 6000
 var decel = 9000
 var jump_vel = -400.0
 var ground_pound_vel = 750
@@ -62,7 +62,7 @@ func _physics_process(delta: float) -> void:
 				dir = Input.get_axis("left", "right")
 			if Input.get_axis("left", "right"):
 				velocity.x = move_toward(velocity.x, dir * base_run_speed, accel * delta)
-			elif is_on_floor():
+			else:
 				velocity.x = move_toward(velocity.x, 0, decel * delta)
 		
 		if Input.is_action_just_pressed("Shoot"):
@@ -73,7 +73,7 @@ func _physics_process(delta: float) -> void:
 			direction.y = direction.y * .7;
 			velocity += direction * gunPower;
 			
-			print(direction);
+			#print(direction);
 			pass
 
 		move_and_slide()

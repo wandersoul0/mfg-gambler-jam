@@ -2,8 +2,11 @@
 
 [ext_resource type="Script" uid="uid://ccumb5kn67wxx" path="res://scripts/main_menu.gd" id="1_fu7sn"]
 [ext_resource type="Theme" uid="uid://dtf6ftse44j4l" path="res://graphics/fonts/mainPixelTheme.tres" id="2_rcqid"]
+[ext_resource type="Script" uid="uid://jyscm8et1vse" path="res://scenes/time_survived.gd" id="4_lgwnu"]
 [ext_resource type="Script" uid="uid://ccojn3a1i2pqd" path="res://scripts/buttonSounds.gd" id="4_qywvv"]
-[ext_resource type="Script" uid="uid://dcphkgv12h4v1" path="res://scenes/gambling_menu.gd" id="9_1ajci"]
+[ext_resource type="Script" uid="uid://bpd628pd303ma" path="res://scenes/tokens_earned.gd" id="5_flqon"]
+[ext_resource type="Script" uid="uid://dicqaumlubsy3" path="res://scenes/token_count.gd" id="7_flqon"]
+[ext_resource type="Script" uid="uid://dcphkgv12h4v1" path="res://scripts/gambling_menu.gd" id="9_1ajci"]
 [ext_resource type="AudioStream" uid="uid://0n41a3ef4c7o" path="res://audio/sfx/click1.wav" id="20_8egab"]
 [ext_resource type="AudioStream" uid="uid://b2igielhfinnf" path="res://audio/sfx/click2.wav" id="21_svtp6"]
 [ext_resource type="AudioStream" uid="uid://3mxnorj71s2u" path="res://audio/sfx/deathScreen174HzAudio.wav" id="22_1dfpl"]
@@ -1545,16 +1548,16 @@ metadata/_aseprite_wizard_source_file_hash_ = "2d7862578a13fceb8d16f5eee971b495"
 
 [node name="tryAgainButton" type="Button" parent="endScreen" unique_id=176611995]
 layout_mode = 0
-offset_left = 465.0
-offset_top = 477.0
-offset_right = 678.0
-offset_bottom = 509.0
+offset_left = 461.0
+offset_top = 449.0
+offset_right = 674.0
+offset_bottom = 481.0
 theme = ExtResource("2_rcqid")
 theme_override_colors/font_color = Color(0.3529412, 0.3372549, 0.8235294, 1)
 theme_override_colors/font_pressed_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
 theme_override_colors/font_hover_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
 theme_override_colors/font_hover_pressed_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
-theme_override_font_sizes/font_size = 24
+theme_override_font_sizes/font_size = 21
 theme_override_styles/normal = SubResource("StyleBoxFlat_flqon")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_rcqid")
 theme_override_styles/hover = SubResource("StyleBoxFlat_1ajci")
@@ -1563,20 +1566,38 @@ script = ExtResource("4_qywvv")
 
 [node name="returnToMainScreenButton" type="Button" parent="endScreen" unique_id=1677050191]
 layout_mode = 0
-offset_left = 414.0
-offset_top = 517.0
-offset_right = 729.0
-offset_bottom = 549.0
+offset_left = 408.0
+offset_top = 518.0
+offset_right = 723.0
+offset_bottom = 550.0
 theme = ExtResource("2_rcqid")
 theme_override_colors/font_color = Color(0.3529412, 0.3372549, 0.8235294, 1)
 theme_override_colors/font_pressed_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
 theme_override_colors/font_hover_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
 theme_override_colors/font_hover_pressed_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
-theme_override_font_sizes/font_size = 24
+theme_override_font_sizes/font_size = 21
 theme_override_styles/normal = SubResource("StyleBoxFlat_flqon")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_rcqid")
 theme_override_styles/hover = SubResource("StyleBoxFlat_1ajci")
 text = "Return To Title"
+script = ExtResource("4_qywvv")
+
+[node name="returnToSlotMachineButton" type="Button" parent="endScreen" unique_id=1820787586]
+layout_mode = 0
+offset_left = 350.0
+offset_top = 482.0
+offset_right = 787.0
+offset_bottom = 514.0
+theme = ExtResource("2_rcqid")
+theme_override_colors/font_color = Color(0.3529412, 0.3372549, 0.8235294, 1)
+theme_override_colors/font_pressed_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
+theme_override_colors/font_hover_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
+theme_override_font_sizes/font_size = 21
+theme_override_styles/normal = SubResource("StyleBoxFlat_flqon")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_rcqid")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1ajci")
+text = "Return To Slot Machine"
 script = ExtResource("4_qywvv")
 
 [node name="score" type="Label" parent="endScreen" unique_id=1928373982]
@@ -1590,9 +1611,8 @@ theme_override_colors/font_color = Color(0.3529412, 0.3372549, 0.8235294, 1)
 theme_override_font_sizes/font_size = 20
 text = "Score: 67"
 horizontal_alignment = 1
-script = SubResource("GDScript_saq78")
 
-[node name="score2" type="Label" parent="endScreen" unique_id=2008363829]
+[node name="time survived" type="Label" parent="endScreen" unique_id=2008363829]
 layout_mode = 0
 offset_left = 415.0
 offset_top = 191.0
@@ -1603,9 +1623,9 @@ theme_override_colors/font_color = Color(0.3529412, 0.3372549, 0.8235294, 1)
 theme_override_font_sizes/font_size = 20
 text = "Time Survived: 67"
 horizontal_alignment = 1
-script = SubResource("GDScript_saq78")
+script = ExtResource("4_lgwnu")
 
-[node name="score3" type="Label" parent="endScreen" unique_id=654243433]
+[node name="tokens earned" type="Label" parent="endScreen" unique_id=654243433]
 layout_mode = 0
 offset_left = 415.0
 offset_top = 220.0
@@ -1616,7 +1636,7 @@ theme_override_colors/font_color = Color(0.3529412, 0.3372549, 0.8235294, 1)
 theme_override_font_sizes/font_size = 20
 text = "Tokens Earned: 67"
 horizontal_alignment = 1
-script = SubResource("GDScript_saq78")
+script = ExtResource("5_flqon")
 
 [node name="Round OVer" type="Label" parent="endScreen" unique_id=1761572335]
 layout_mode = 0
@@ -1629,7 +1649,6 @@ theme_override_colors/font_color = Color(0.3529412, 0.3372549, 0.8235294, 1)
 theme_override_font_sizes/font_size = 42
 text = "Round Over"
 horizontal_alignment = 1
-script = SubResource("GDScript_saq78")
 
 [node name="startScreen" type="Control" parent="." unique_id=1754099003]
 visible = false
@@ -1753,6 +1772,7 @@ horizontal_alignment = 1
 script = SubResource("GDScript_saq78")
 
 [node name="gamblingMenu" type="Control" parent="." unique_id=663916112]
+visible = false
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
@@ -1794,7 +1814,7 @@ script = ExtResource("4_qywvv")
 
 [node name="slotMachineMain" type="AnimatedSprite2D" parent="gamblingMenu" unique_id=1709566625]
 texture_filter = 1
-position = Vector2(349.99994, 476)
+position = Vector2(349.99994, 433)
 scale = Vector2(5, 5)
 sprite_frames = SubResource("SpriteFrames_j7ex8")
 metadata/_aseprite_wizard_interface_config_ = {
@@ -1898,7 +1918,7 @@ stretch = true
 transparent_bg = true
 handle_input_locally = false
 size = Vector2i(19, 29)
-render_target_update_mode = 4
+render_target_update_mode = 0
 
 [node name="slotIcon1" type="AnimatedSprite2D" parent="gamblingMenu/slotMachineMain/slot1icon/SubViewport" unique_id=263017508]
 texture_filter = 1
@@ -1934,7 +1954,7 @@ stretch = true
 transparent_bg = true
 handle_input_locally = false
 size = Vector2i(19, 29)
-render_target_update_mode = 4
+render_target_update_mode = 0
 
 [node name="slotIcon2" type="AnimatedSprite2D" parent="gamblingMenu/slotMachineMain/slot2icon/SubViewport" unique_id=72645411]
 texture_filter = 1
@@ -1970,7 +1990,7 @@ stretch = true
 transparent_bg = true
 handle_input_locally = false
 size = Vector2i(19, 29)
-render_target_update_mode = 4
+render_target_update_mode = 0
 
 [node name="slotIcon3" type="AnimatedSprite2D" parent="gamblingMenu/slotMachineMain/slot3icon/SubViewport" unique_id=1401930745]
 texture_filter = 1
@@ -2098,15 +2118,22 @@ metadata/_aseprite_wizard_source_file_hash_ = "0203c57ecf7aee644ce5b4dd5e1c0df2"
 [node name="modifiers" type="Label" parent="gamblingMenu" unique_id=439992097]
 layout_mode = 0
 offset_left = 183.0
-offset_top = 221.00003
+offset_top = 178.00003
 offset_right = 512.0
-offset_bottom = 267.00003
+offset_bottom = 224.00003
 theme = ExtResource("2_rcqid")
 theme_override_colors/font_color = Color(0.3529412, 0.3372549, 0.8235294, 1)
 theme_override_font_sizes/font_size = 45
 text = "Modifiers"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="leverButton" type="TextureButton" parent="gamblingMenu" unique_id=312063837]
+layout_mode = 0
+offset_left = 568.0
+offset_top = 241.0
+offset_right = 671.0
+offset_bottom = 461.0
 
 [node name="modInfoBG" type="Sprite2D" parent="gamblingMenu" unique_id=1185702515]
 texture_filter = 1
@@ -2277,12 +2304,17 @@ theme_override_font_sizes/font_size = 15
 text = "Every round you play after getting this modifier without rerolling increases the amount of betting chips you earn each round and decreases movement speed."
 autowrap_mode = 3
 
-[node name="leverButton" type="TextureButton" parent="gamblingMenu" unique_id=312063837]
+[node name="tokenCount" type="Label" parent="gamblingMenu" unique_id=98224707]
 layout_mode = 0
-offset_left = 568.0
-offset_top = 284.0
-offset_right = 671.0
-offset_bottom = 504.0
+offset_left = 8.0
+offset_top = 616.0
+offset_right = 189.0
+offset_bottom = 644.0
+theme = ExtResource("2_rcqid")
+theme_override_font_sizes/font_size = 27
+text = "Chips: 13"
+horizontal_alignment = 1
+script = ExtResource("7_flqon")
 
 [node name="pauseMenu" type="Control" parent="." unique_id=1170847839]
 visible = false
@@ -2508,13 +2540,13 @@ stream = ExtResource("26_1acrt")
 process_mode = 1
 stream = ExtResource("27_vr8o3")
 
-[connection signal="pressed" from="titleScreen/play" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="titleScreen/play" to="." method="_on_home_screen_play_pressed"]
 [connection signal="pressed" from="titleScreen/options" to="." method="_on_options_pressed"]
 [connection signal="pressed" from="titleScreen/quit" to="." method="_on_quit_pressed"]
 [connection signal="pressed" from="titleScreen/howToPlay" to="." method="_on_how_to_play_pressed"]
-[connection signal="pressed" from="endScreen/tryAgainButton" to="." method="_on_try_again_button_pressed"]
-[connection signal="pressed" from="endScreen/tryAgainButton" to="endScreen" method="_on_try_again_button_pressed"]
+[connection signal="pressed" from="endScreen/tryAgainButton" to="." method="_on_play_2_pressed"]
 [connection signal="pressed" from="endScreen/returnToMainScreenButton" to="." method="_on_return_to_main_screen_button_pressed"]
+[connection signal="pressed" from="endScreen/returnToSlotMachineButton" to="." method="_on_return_to_slot_machine_button_pressed"]
 [connection signal="pressed" from="startScreen/tryAgainButton" to="." method="_on_try_again_button_pressed"]
 [connection signal="pressed" from="startScreen/tryAgainButton" to="startScreen" method="_on_try_again_button_pressed"]
 [connection signal="pressed" from="startScreen/returnToMainScreenButton" to="." method="_on_return_to_main_screen_button_pressed"]

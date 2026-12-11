@@ -1,6 +1,8 @@
 extends Control
 @onready var world_env = get_node_or_null("/root/main/WorldEnv")
 @onready var pressed_sound = get_node("/root/main/UI/mainMenu/sound/buttonClick1")
+@onready var player = get_node_or_null("/root/main/player")
+@onready var room_gen = $"../.."
 @onready var titleScreen = $titleScreen
 @onready var pauseMenu = $pauseMenu
 @onready var optionsMenu = $options
@@ -19,6 +21,7 @@ func _ready() -> void:
 	pauseMenu.hide()
 	optionsMenu.hide()
 	gamblingScreen.hide()
+	endScreen.hide()
 	Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
 	global.masterVolume = masterVolumeSlider.value
 	_update_audio_bus("Master", masterVolumeSlider.value, 50.0)
@@ -37,23 +40,24 @@ func _process(_delta: float) -> void:
 		toggle_pause()
 			
 func toggle_pause() -> void:
-	global.pause_toggle = !global.pause_toggle
-	"music_player1.stream_paused = !music_player1.stream_paused
-	music_player2.stream_paused = !music_player2.stream_paused"
-	if global.pause_toggle == true:
-		Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
-		Engine.time_scale = 0.0
-		pauseMenu.show()
-		if not visible:
-			show_toggle = false
-			show()
-	else:
-		Engine.time_scale = 1.0
-		pauseMenu.hide()
-		if not show_toggle:
-			show_toggle = true
-			hide()
-		await get_tree().process_frame
+	if global.game_active:
+		global.pause_toggle = !global.pause_toggle
+		"music_player1.stream_paused = !music_player1.stream_paused
+		music_player2.stream_paused = !music_player2.stream_paused"
+		if global.pause_toggle == true:
+			Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
+			Engine.time_scale = 0.0
+			pauseMenu.show()
+			if not visible:
+				show_toggle = false
+				show()
+		else:
+			Engine.time_scale = 1.0
+			pauseMenu.hide()
+			if not show_toggle:
+				show_toggle = true
+				hide()
+			await get_tree().process_frame
 
 func _update_audio_bus(bus_name: String, value: float, divisor: float) -> void:
 	var bus_idx := AudioServer.get_bus_index(bus_name)
@@ -103,11 +107,13 @@ func _on_music_volume_drag_ended(_value_changed: bool) -> void:
 func _on_check_box_pressed() -> void:
 	pass
 
-func _on_play_pressed():
+func _on_home_screen_play_pressed():
 	gamblingScreen.show()
 	titleScreen.hide()
 	
 func _on_play_2_pressed() -> void:
+	room_gen.generate_level()
+	player.position = Vector2(576,324)
 	global.player_active = true
 	global.game_active = true
 	gamblingScreen.hide()
@@ -119,5 +125,23 @@ func _on_lever_button_pressed() -> void:
 func die():
 	show()
 	endScreen.show()
+	global.score = int(player.position.x - 576)
+	var earned_tokens = clampi(int((global.score - 3500)/500), 0, 100000000)
+	$"endScreen/tokens earned".text = "Tokens Earned: " + str(earned_tokens)
+	$endScreen/score.text = "Score: " + str(int(global.score/100))
+	global.tokens += earned_tokens
+	print(global.tokens)
 	global.player_active = false
 	global.game_active = false
+
+
+func _on_return_to_slot_machine_button_pressed() -> void:
+	global.pause_toggle = false
+	Engine.time_scale = 1.0
+	global.game_active = false
+	pauseMenu.hide()
+	optionsMenu.hide()
+	endScreen.hide()
+	titleScreen.hide()
+	gamblingScreen.show()
+	show()

@@ -10,7 +10,8 @@ var player_active = false
 var brightness = 50
 var masterVolume = 50
 var musicVolume = 50
-var tokens = 5
+var score = 0
+var tokens = 0
 
 func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS

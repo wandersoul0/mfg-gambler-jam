@@ -65,8 +65,9 @@ func _process(delta: float) -> void:
 	pass
 	
 func gamble():
-	if spin_active == false and is_visible_in_tree():
+	if spin_active == false and is_visible_in_tree() and global.tokens > 1:
 		spin_active = true
+		global.tokens -= 1
 		#choose mods and set their respective anims beforehand whenever you spin
 		index1 = randi_range(1, mods.size()-1)
 		mod1 = mods[index1]
