@@ -26,13 +26,18 @@ buses/default_bus_layout="uid://iyyweobde5wu"
 
 global="*uid://gknhb1ooveb3"
 
+[clean_copy_examples]
+
+examples_paths=Array[String](["res://addons/maaacks_input_remapping/examples/"])
+copy_path="res://addons/"
+
 [display]
 
 window/stretch/mode="canvas_items"
 
 [editor_plugins]
 
-enabled=PackedStringArray("res://addons/AsepriteWizard/plugin.cfg", "res://addons/godot_super-wakatime/plugin.cfg")
+enabled=PackedStringArray("res://addons/AsepriteWizard/plugin.cfg", "res://addons/godot_super-wakatime/plugin.cfg", "res://addons/maaacks_input_remapping/plugin.cfg")
 
 [input]
 
@@ -97,13 +102,28 @@ Jump={
 ]
 }
 
+[internationalization]
+
+locale/translations=PackedStringArray("res://addons/maaacks_input_remapping/base/translations/menus_translations.en.translation", "res://addons/maaacks_input_remapping/base/translations/menus_translations.fr.translation", "res://addons/maaacks_input_remapping/base/translations/menus_translations.zh_CN.translation", "res://addons/maaacks_input_remapping/base/translations/menus_translations.zh_TW.translation")
+
 [layer_names]
 
 2d_physics/layer_1="main"
 
+[maaacks_input_remapping]
+
+disable_install_wizard=true
+copy_path="res://addons/"
+
 [physics]
 
 3d/physics_engine="Jolt Physics"
+
+[plugin_updater]
+
+plugins={
+"res://addons/maaacks_input_remapping/": "https://github.com/Maaack/Godot-Input-Remapping"
+}
 
 [rendering]
 

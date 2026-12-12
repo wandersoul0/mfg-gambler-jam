@@ -26,9 +26,6 @@ func _ready() -> void:
 	gamblingScreen.hide()
 	endScreen.hide()
 	Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
-	global.masterVolume = masterVolumeSlider.value
-	_update_audio_bus("Master", masterVolumeSlider.value, 50.0)
-	_update_audio_bus("Music", global.musicVolume, 90.0)
 	menuMusic.play()
 	await get_tree().create_timer(0.5).timeout
 	await any_input_pressed
@@ -40,6 +37,8 @@ func _ready() -> void:
 	startScreen.hide()
 
 func _process(_delta: float) -> void:
+	_update_audio_bus("Master", masterVolumeSlider.value, 50.0)
+	_update_audio_bus("Music", musicVolumeSlider.value, 90.0)
 	if Input.is_action_just_pressed("esc"):
 		toggle_pause()
 	roundTimeLabel.text = str(int(roundTimer.time_left))
@@ -98,14 +97,6 @@ func _on_unpause_pressed() -> void:
 
 func _on_return_3_pressed() -> void:
 	optionsMenu.hide()
-
-func _on_master_volume_drag_ended(_value_changed: bool) -> void:
-	global.masterVolume = masterVolumeSlider.value
-	_update_audio_bus("Master", global.masterVolume, 50.0)
-
-func _on_music_volume_drag_ended(_value_changed: bool) -> void:
-	global.musicVolume = musicVolumeSlider.value
-	_update_audio_bus("Music", global.musicVolume, 90.0)
 
 func _on_check_box_pressed() -> void:
 	pass

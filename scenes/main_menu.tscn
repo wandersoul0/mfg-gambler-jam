@@ -5,6 +5,7 @@
 [ext_resource type="Script" uid="uid://ccojn3a1i2pqd" path="res://scripts/buttonSounds.gd" id="4_qywvv"]
 [ext_resource type="Script" uid="uid://bpd628pd303ma" path="res://scripts/tokens_earned.gd" id="5_flqon"]
 [ext_resource type="Script" uid="uid://dicqaumlubsy3" path="res://scripts/token_count.gd" id="7_flqon"]
+[ext_resource type="PackedScene" uid="uid://bi8j2upeayrtg" path="res://scenes/input_options_menu.tscn" id="7_rcqid"]
 [ext_resource type="Script" uid="uid://dcphkgv12h4v1" path="res://scripts/gambling_menu.gd" id="9_1ajci"]
 [ext_resource type="AudioStream" uid="uid://cthva63b4ajal" path="res://audio/sfx/spinSound.wav" id="9_lgwnu"]
 [ext_resource type="AudioStream" uid="uid://dgfbka5mfc3f6" path="res://audio/music/alwaysBetOnPurple.mp3" id="10_5dd4i"]
@@ -2394,7 +2395,6 @@ text = "Return To Main Menu
 script = ExtResource("4_qywvv")
 
 [node name="options" type="Control" parent="." unique_id=1779333259]
-visible = false
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
@@ -2417,28 +2417,6 @@ text = "
 Options"
 horizontal_alignment = 1
 vertical_alignment = 1
-
-[node name="brightness" type="HSlider" parent="options" unique_id=1672365021]
-modulate = Color(0.105882354, 0.09019608, 0.5254902, 1)
-layout_mode = 0
-offset_left = 437.0
-offset_top = 142.0
-offset_right = 718.0
-offset_bottom = 158.0
-theme = ExtResource("2_rcqid")
-min_value = 5.0
-value = 50.0
-rounded = true
-
-[node name="brightnessLabel" type="Label" parent="options" unique_id=142544882]
-layout_mode = 0
-offset_left = 495.0
-offset_top = 118.0
-offset_right = 647.0
-offset_bottom = 145.0
-theme = ExtResource("2_rcqid")
-text = "Brightness"
-horizontal_alignment = 1
 
 [node name="masterVolume" type="HSlider" parent="options" unique_id=299406724]
 modulate = Color(0.105882354, 0.09019608, 0.5254902, 1)
@@ -2500,14 +2478,63 @@ theme_override_font_sizes/font_size = 36
 text = "Return"
 script = ExtResource("4_qywvv")
 
-[node name="CheckBox" type="CheckBox" parent="options" unique_id=705750018]
+[node name="ReferenceRect" type="ReferenceRect" parent="options" unique_id=195128909]
 layout_mode = 0
-offset_left = 373.0
-offset_top = 452.0
-offset_right = 787.0
-offset_bottom = 479.0
+offset_left = 214.0
+offset_top = 384.0
+offset_right = 506.0
+offset_bottom = 594.0
+border_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
+border_width = 2.0
+editor_only = false
+
+[node name="ReferenceRect4" type="ReferenceRect" parent="options" unique_id=1684735427]
+layout_mode = 0
+offset_left = 796.0
+offset_top = 384.0
+offset_right = 1097.0
+offset_bottom = 594.0
+border_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
+border_width = 2.0
+editor_only = false
+
+[node name="ReferenceRect3" type="ReferenceRect" parent="options" unique_id=1335521771]
+layout_mode = 0
+offset_left = 506.0
+offset_top = 384.0
+offset_right = 796.0
+offset_bottom = 594.0
+border_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
+border_width = 2.0
+editor_only = false
+
+[node name="ReferenceRect2" type="ReferenceRect" parent="options" unique_id=1236590984]
+layout_mode = 0
+offset_left = 57.0
+offset_top = 384.0
+offset_right = 214.0
+offset_bottom = 594.0
+border_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
+border_width = 2.0
+editor_only = false
+
+[node name="ReferenceRect5" type="ReferenceRect" parent="options" unique_id=3747131]
+layout_mode = 0
+offset_left = 57.0
+offset_top = 384.0
+offset_right = 1097.0
+offset_bottom = 409.0
+border_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
+border_width = 2.0
+editor_only = false
+
+[node name="inputRemap" parent="options" unique_id=1009658943 instance=ExtResource("7_rcqid")]
+layout_mode = 1
+offset_left = 32.0
+offset_top = 358.0
+offset_right = 1085.0
+offset_bottom = 580.0
 theme = ExtResource("2_rcqid")
-text = "Disable Death Screen Animation"
 
 [node name="sound" type="Control" parent="." unique_id=862852506]
 process_mode = 1
@@ -2557,9 +2584,7 @@ one_shot = true
 [connection signal="pressed" from="pauseMenu/unpause" to="." method="_on_unpause_pressed"]
 [connection signal="pressed" from="pauseMenu/options" to="." method="_on_options_pressed"]
 [connection signal="pressed" from="pauseMenu/returnToMainMenu" to="." method="_on_return_to_main_screen_button_pressed"]
-[connection signal="drag_ended" from="options/brightness" to="." method="_on_brightness_drag_ended"]
 [connection signal="drag_ended" from="options/masterVolume" to="." method="_on_master_volume_drag_ended"]
 [connection signal="drag_ended" from="options/musicVolume" to="." method="_on_music_volume_drag_ended"]
 [connection signal="pressed" from="options/return3" to="." method="_on_return_3_pressed"]
-[connection signal="pressed" from="options/CheckBox" to="." method="_on_check_box_pressed"]
 [connection signal="timeout" from="roundTimer" to="." method="_on_round_timer_timeout"]
