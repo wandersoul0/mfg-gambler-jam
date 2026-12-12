@@ -1,12 +1,14 @@
 extends CharacterBody2D
 @onready var main_menu = $"../UI/mainMenu"
+var playerGravity = 980
 var was_on_hazard = false
 var dir = 0.0
 var facing_dir = 1.0
 var base_run_speed = 400.0
 var accel = 6000
 var decel = 9000
-var jump_vel = -400.0
+var jump_height = 82
+var jump_vel = -sqrt(2*jump_height*playerGravity)
 var ground_pound_vel = 750
 var is_ground_pounding = false
 var is_dashing = false
