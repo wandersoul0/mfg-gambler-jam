@@ -9,9 +9,10 @@ extends Control
 @onready var startScreen = $startScreen
 @onready var endScreen = $endScreen
 @onready var gamblingScreen = $gamblingMenu
-@onready var brightnessSlider = $options/brightness
 @onready var musicVolumeSlider = $options/musicVolume
 @onready var masterVolumeSlider = $options/masterVolume
+@onready var menuMusic = $sound/menuMusic
+@onready var gamblingMusic = $sound/gamblingMusic
 signal any_input_pressed
 var show_toggle := true
 
@@ -26,6 +27,7 @@ func _ready() -> void:
 	global.masterVolume = masterVolumeSlider.value
 	_update_audio_bus("Master", masterVolumeSlider.value, 50.0)
 	_update_audio_bus("Music", global.musicVolume, 90.0)
+	menuMusic.play()
 	await get_tree().create_timer(0.5).timeout
 	await any_input_pressed
 	pressed_sound.play()
@@ -75,6 +77,8 @@ func _on_return_pressed() -> void:
 	titleScreen.show()
 
 func _on_return_to_main_screen_button_pressed() -> void:
+	menuMusic.play()
+	gamblingMusic.stop()
 	global.pause_toggle = false
 	Engine.time_scale = 1.0
 	global.game_active = false
@@ -91,11 +95,6 @@ func _on_unpause_pressed() -> void:
 func _on_return_3_pressed() -> void:
 	optionsMenu.hide()
 
-func _on_brightness_drag_ended(_value_changed: bool) -> void:
-	global.brightness = brightnessSlider.value
-	if world_env and world_env.environment:
-		world_env.environment.adjustment_brightness = global.brightness / 50.0
-
 func _on_master_volume_drag_ended(_value_changed: bool) -> void:
 	global.masterVolume = masterVolumeSlider.value
 	_update_audio_bus("Master", global.masterVolume, 50.0)
@@ -108,10 +107,14 @@ func _on_check_box_pressed() -> void:
 	pass
 
 func _on_home_screen_play_pressed():
+	menuMusic.stop()
+	gamblingMusic.play()
 	gamblingScreen.show()
 	titleScreen.hide()
 	
 func _on_play_2_pressed() -> void:
+	menuMusic.stop()
+	gamblingMusic.stop()
 	room_gen.generate_level()
 	player.position = Vector2(576,324)
 	global.player_active = true
@@ -143,5 +146,6 @@ func _on_return_to_slot_machine_button_pressed() -> void:
 	optionsMenu.hide()
 	endScreen.hide()
 	titleScreen.hide()
+	gamblingMusic.play()
 	gamblingScreen.show()
 	show()

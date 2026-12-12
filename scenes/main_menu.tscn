@@ -7,11 +7,10 @@
 [ext_resource type="Script" uid="uid://bpd628pd303ma" path="res://scenes/tokens_earned.gd" id="5_flqon"]
 [ext_resource type="Script" uid="uid://dicqaumlubsy3" path="res://scenes/token_count.gd" id="7_flqon"]
 [ext_resource type="Script" uid="uid://dcphkgv12h4v1" path="res://scripts/gambling_menu.gd" id="9_1ajci"]
+[ext_resource type="AudioStream" uid="uid://dgfbka5mfc3f6" path="res://audio/sfx/alwaysBetOnPurple.mp3" id="10_5dd4i"]
+[ext_resource type="AudioStream" uid="uid://dk8krf8tass3m" path="res://audio/sfx/jazzWip.mp3" id="11_lgwnu"]
 [ext_resource type="AudioStream" uid="uid://0n41a3ef4c7o" path="res://audio/sfx/click1.wav" id="20_8egab"]
 [ext_resource type="AudioStream" uid="uid://b2igielhfinnf" path="res://audio/sfx/click2.wav" id="21_svtp6"]
-[ext_resource type="AudioStream" uid="uid://3mxnorj71s2u" path="res://audio/sfx/deathScreen174HzAudio.wav" id="22_1dfpl"]
-[ext_resource type="AudioStream" uid="uid://b5xyqr0o4cd4a" path="res://audio/music/mainRoundAudio.wav" id="26_1acrt"]
-[ext_resource type="AudioStream" uid="uid://bg50b75115wik" path="res://audio/music/endlessMusicLoop.wav" id="27_vr8o3"]
 
 [sub_resource type="PortableCompressedTexture2D" id="PortableCompressedTexture2D_lgwnu"]
 _data = PackedByteArray("AAADAAUAAAABAAAAVAAAAGAAAABEAAAAUklGRjwAAABXRUJQVlA4TDAAAAAvU8AXEA8wF7MxhvMf8FAb2zb0N4T673QnchuQRPR/Atp96wJ+QLmwfmkHlAW8AQU=")
@@ -1420,7 +1419,6 @@ mouse_filter = 2
 color = Color(0.3529412, 0.3372549, 0.8235294, 1)
 
 [node name="titleScreen" type="Control" parent="." unique_id=635566281]
-visible = false
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
@@ -2527,18 +2525,11 @@ stream = ExtResource("20_8egab")
 process_mode = 1
 stream = ExtResource("21_svtp6")
 
-[node name="deathScreenHum" type="AudioStreamPlayer" parent="sound" unique_id=312407251]
-process_mode = 1
-stream = ExtResource("22_1dfpl")
-volume_db = -7.325
+[node name="menuMusic" type="AudioStreamPlayer" parent="sound" unique_id=2118735499]
+stream = ExtResource("10_5dd4i")
 
-[node name="mainRoundMusic" type="AudioStreamPlayer" parent="sound" unique_id=713028263]
-process_mode = 1
-stream = ExtResource("26_1acrt")
-
-[node name="endlessMusic" type="AudioStreamPlayer" parent="sound" unique_id=1701954745]
-process_mode = 1
-stream = ExtResource("27_vr8o3")
+[node name="gamblingMusic" type="AudioStreamPlayer" parent="sound" unique_id=1293747811]
+stream = ExtResource("11_lgwnu")
 
 [connection signal="pressed" from="titleScreen/play" to="." method="_on_home_screen_play_pressed"]
 [connection signal="pressed" from="titleScreen/options" to="." method="_on_options_pressed"]
