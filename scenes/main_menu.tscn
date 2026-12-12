@@ -1,12 +1,12 @@
-[gd_scene format=4 uid="uid://c13fas5rv00gt"]
+[gd_scene load_steps=172 format=4 uid="uid://c13fas5rv00gt"]
 
 [ext_resource type="Script" uid="uid://ccumb5kn67wxx" path="res://scripts/main_menu.gd" id="1_fu7sn"]
 [ext_resource type="Theme" uid="uid://dtf6ftse44j4l" path="res://graphics/fonts/mainPixelTheme.tres" id="2_rcqid"]
-[ext_resource type="Script" uid="uid://jyscm8et1vse" path="res://scenes/time_survived.gd" id="4_lgwnu"]
+[ext_resource type="Script" path="res://scenes/time_survived.gd" id="4_lgwnu"]
 [ext_resource type="Script" uid="uid://ccojn3a1i2pqd" path="res://scripts/buttonSounds.gd" id="4_qywvv"]
-[ext_resource type="Script" uid="uid://bpd628pd303ma" path="res://scenes/tokens_earned.gd" id="5_flqon"]
-[ext_resource type="Script" uid="uid://dicqaumlubsy3" path="res://scenes/token_count.gd" id="7_flqon"]
-[ext_resource type="Script" uid="uid://dcphkgv12h4v1" path="res://scripts/gambling_menu.gd" id="9_1ajci"]
+[ext_resource type="Script" path="res://scenes/tokens_earned.gd" id="5_flqon"]
+[ext_resource type="Script" path="res://scenes/token_count.gd" id="7_flqon"]
+[ext_resource type="Script" path="res://scenes/gambling_menu.gd" id="9_1ajci"]
 [ext_resource type="AudioStream" uid="uid://0n41a3ef4c7o" path="res://audio/sfx/click1.wav" id="20_8egab"]
 [ext_resource type="AudioStream" uid="uid://b2igielhfinnf" path="res://audio/sfx/click2.wav" id="21_svtp6"]
 [ext_resource type="AudioStream" uid="uid://3mxnorj71s2u" path="res://audio/sfx/deathScreen174HzAudio.wav" id="22_1dfpl"]
@@ -42,7 +42,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_5pajh")
 }],
-"loop": 1,
+"loop": true,
 "name": &"default",
 "speed": 10.0
 }]
@@ -105,7 +105,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_2q617")
 }],
-"loop": 1,
+"loop": true,
 "name": &"blank",
 "speed": 34.0
 }, {
@@ -143,7 +143,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_nuyip")
 }],
-"loop": 1,
+"loop": true,
 "name": &"spin",
 "speed": 34.0
 }]
@@ -206,7 +206,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_s4ogs")
 }],
-"loop": 1,
+"loop": true,
 "name": &"blank",
 "speed": 34.0
 }, {
@@ -244,7 +244,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_a163f")
 }],
-"loop": 1,
+"loop": true,
 "name": &"spin",
 "speed": 34.0
 }]
@@ -307,7 +307,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_1dfpl")
 }],
-"loop": 1,
+"loop": true,
 "name": &"blank",
 "speed": 34.0
 }, {
@@ -345,7 +345,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_w3frc")
 }],
-"loop": 1,
+"loop": true,
 "name": &"spin",
 "speed": 34.0
 }]
@@ -400,7 +400,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_hstxw")
 }],
-"loop": 1,
+"loop": true,
 "name": &"8-ball",
 "speed": 10.0
 }, {
@@ -408,7 +408,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_8egab")
 }],
-"loop": 1,
+"loop": true,
 "name": &"arrow",
 "speed": 10.0
 }, {
@@ -416,7 +416,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_gw5y6")
 }],
-"loop": 1,
+"loop": true,
 "name": &"blank",
 "speed": 10.0
 }, {
@@ -424,7 +424,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_b4jiv")
 }],
-"loop": 1,
+"loop": true,
 "name": &"bullet",
 "speed": 10.0
 }, {
@@ -432,7 +432,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_5g2t1")
 }],
-"loop": 1,
+"loop": true,
 "name": &"clover",
 "speed": 10.0
 }, {
@@ -440,7 +440,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_m8gp1")
 }],
-"loop": 1,
+"loop": true,
 "name": &"dice",
 "speed": 10.0
 }, {
@@ -448,7 +448,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_laml6")
 }],
-"loop": 1,
+"loop": true,
 "name": &"heart",
 "speed": 10.0
 }, {
@@ -456,7 +456,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_txsih")
 }],
-"loop": 1,
+"loop": true,
 "name": &"lightning",
 "speed": 10.0
 }, {
@@ -464,7 +464,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_063o2")
 }],
-"loop": 1,
+"loop": true,
 "name": &"skull",
 "speed": 10.0
 }, {
@@ -472,7 +472,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_n0y1u")
 }],
-"loop": 1,
+"loop": true,
 "name": &"weight",
 "speed": 10.0
 }]
@@ -527,7 +527,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_oh7mv")
 }],
-"loop": 1,
+"loop": true,
 "name": &"8-ball",
 "speed": 10.0
 }, {
@@ -535,7 +535,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_bv0go")
 }],
-"loop": 1,
+"loop": true,
 "name": &"arrow",
 "speed": 10.0
 }, {
@@ -543,7 +543,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_3hp6e")
 }],
-"loop": 1,
+"loop": true,
 "name": &"blank",
 "speed": 10.0
 }, {
@@ -551,7 +551,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_uvfbv")
 }],
-"loop": 1,
+"loop": true,
 "name": &"bullet",
 "speed": 10.0
 }, {
@@ -559,7 +559,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_4vmgj")
 }],
-"loop": 1,
+"loop": true,
 "name": &"clover",
 "speed": 10.0
 }, {
@@ -567,7 +567,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_o6j0h")
 }],
-"loop": 1,
+"loop": true,
 "name": &"dice",
 "speed": 10.0
 }, {
@@ -575,7 +575,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_woojs")
 }],
-"loop": 1,
+"loop": true,
 "name": &"heart",
 "speed": 10.0
 }, {
@@ -583,7 +583,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_5mo7p")
 }],
-"loop": 1,
+"loop": true,
 "name": &"lightning",
 "speed": 10.0
 }, {
@@ -591,7 +591,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_w0rbc")
 }],
-"loop": 1,
+"loop": true,
 "name": &"skull",
 "speed": 10.0
 }, {
@@ -599,7 +599,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_u42ic")
 }],
-"loop": 1,
+"loop": true,
 "name": &"weight",
 "speed": 10.0
 }]
@@ -654,7 +654,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_d6kpd")
 }],
-"loop": 1,
+"loop": true,
 "name": &"8-ball",
 "speed": 10.0
 }, {
@@ -662,7 +662,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_1mkqg")
 }],
-"loop": 1,
+"loop": true,
 "name": &"arrow",
 "speed": 10.0
 }, {
@@ -670,7 +670,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_v8m0w")
 }],
-"loop": 1,
+"loop": true,
 "name": &"blank",
 "speed": 10.0
 }, {
@@ -678,7 +678,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_ilfvj")
 }],
-"loop": 1,
+"loop": true,
 "name": &"bullet",
 "speed": 10.0
 }, {
@@ -686,7 +686,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_e8u31")
 }],
-"loop": 1,
+"loop": true,
 "name": &"clover",
 "speed": 10.0
 }, {
@@ -694,7 +694,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_nkw73")
 }],
-"loop": 1,
+"loop": true,
 "name": &"dice",
 "speed": 10.0
 }, {
@@ -702,7 +702,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_p070q")
 }],
-"loop": 1,
+"loop": true,
 "name": &"heart",
 "speed": 10.0
 }, {
@@ -710,7 +710,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_e3uov")
 }],
-"loop": 1,
+"loop": true,
 "name": &"lightning",
 "speed": 10.0
 }, {
@@ -718,7 +718,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_o50lk")
 }],
-"loop": 1,
+"loop": true,
 "name": &"skull",
 "speed": 10.0
 }, {
@@ -726,7 +726,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_kwehi")
 }],
-"loop": 1,
+"loop": true,
 "name": &"weight",
 "speed": 10.0
 }]
@@ -745,7 +745,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_tcyl8")
 }],
-"loop": 1,
+"loop": true,
 "name": &"blank",
 "speed": 10.0
 }]
@@ -764,7 +764,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_vanrq")
 }],
-"loop": 1,
+"loop": true,
 "name": &"blank",
 "speed": 10.0
 }]
@@ -783,7 +783,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_svtp6")
 }],
-"loop": 1,
+"loop": true,
 "name": &"blank",
 "speed": 10.0
 }]
@@ -1012,7 +1012,7 @@ animations = [{
 "duration": 1.4,
 "texture": SubResource("AtlasTexture_3wgol")
 }],
-"loop": 0,
+"loop": false,
 "name": &"pull",
 "speed": 40.0
 }]
@@ -1071,7 +1071,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_owjxu")
 }],
-"loop": 1,
+"loop": true,
 "name": &"8-ball",
 "speed": 10.0
 }, {
@@ -1079,7 +1079,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_6skjv")
 }],
-"loop": 1,
+"loop": true,
 "name": &"arrow",
 "speed": 10.0
 }, {
@@ -1087,7 +1087,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_lu4g0")
 }],
-"loop": 1,
+"loop": true,
 "name": &"blank",
 "speed": 10.0
 }, {
@@ -1095,7 +1095,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_cnbnf")
 }],
-"loop": 1,
+"loop": true,
 "name": &"bullet",
 "speed": 10.0
 }, {
@@ -1103,7 +1103,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_dmmqw")
 }],
-"loop": 1,
+"loop": true,
 "name": &"clover",
 "speed": 10.0
 }, {
@@ -1111,7 +1111,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_jueod")
 }],
-"loop": 1,
+"loop": true,
 "name": &"dice",
 "speed": 10.0
 }, {
@@ -1119,7 +1119,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_3bt7l")
 }],
-"loop": 1,
+"loop": true,
 "name": &"heart",
 "speed": 10.0
 }, {
@@ -1127,7 +1127,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_euwuw")
 }],
-"loop": 1,
+"loop": true,
 "name": &"lightning",
 "speed": 10.0
 }, {
@@ -1135,7 +1135,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_sjylm")
 }],
-"loop": 1,
+"loop": true,
 "name": &"skull",
 "speed": 10.0
 }, {
@@ -1143,7 +1143,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_7lrqt")
 }],
-"loop": 1,
+"loop": true,
 "name": &"weight",
 "speed": 10.0
 }]
@@ -1198,7 +1198,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_pvas3")
 }],
-"loop": 1,
+"loop": true,
 "name": &"8-ball",
 "speed": 10.0
 }, {
@@ -1206,7 +1206,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_45ngp")
 }],
-"loop": 1,
+"loop": true,
 "name": &"arrow",
 "speed": 10.0
 }, {
@@ -1214,7 +1214,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_gveg0")
 }],
-"loop": 1,
+"loop": true,
 "name": &"blank",
 "speed": 10.0
 }, {
@@ -1222,7 +1222,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_47ay2")
 }],
-"loop": 1,
+"loop": true,
 "name": &"bullet",
 "speed": 10.0
 }, {
@@ -1230,7 +1230,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_mnxk2")
 }],
-"loop": 1,
+"loop": true,
 "name": &"clover",
 "speed": 10.0
 }, {
@@ -1238,7 +1238,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_et4go")
 }],
-"loop": 1,
+"loop": true,
 "name": &"dice",
 "speed": 10.0
 }, {
@@ -1246,7 +1246,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_elmm4")
 }],
-"loop": 1,
+"loop": true,
 "name": &"heart",
 "speed": 10.0
 }, {
@@ -1254,7 +1254,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_5use4")
 }],
-"loop": 1,
+"loop": true,
 "name": &"lightning",
 "speed": 10.0
 }, {
@@ -1262,7 +1262,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_dfvos")
 }],
-"loop": 1,
+"loop": true,
 "name": &"skull",
 "speed": 10.0
 }, {
@@ -1270,7 +1270,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_4jfy1")
 }],
-"loop": 1,
+"loop": true,
 "name": &"weight",
 "speed": 10.0
 }]
@@ -1325,7 +1325,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_vlkg2")
 }],
-"loop": 1,
+"loop": true,
 "name": &"8-ball",
 "speed": 10.0
 }, {
@@ -1333,7 +1333,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_w878i")
 }],
-"loop": 1,
+"loop": true,
 "name": &"arrow",
 "speed": 10.0
 }, {
@@ -1341,7 +1341,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_ddpda")
 }],
-"loop": 1,
+"loop": true,
 "name": &"blank",
 "speed": 10.0
 }, {
@@ -1349,7 +1349,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_hrw3o")
 }],
-"loop": 1,
+"loop": true,
 "name": &"bullet",
 "speed": 10.0
 }, {
@@ -1357,7 +1357,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_5w44i")
 }],
-"loop": 1,
+"loop": true,
 "name": &"clover",
 "speed": 10.0
 }, {
@@ -1365,7 +1365,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_holjs")
 }],
-"loop": 1,
+"loop": true,
 "name": &"dice",
 "speed": 10.0
 }, {
@@ -1373,7 +1373,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_w6w5p")
 }],
-"loop": 1,
+"loop": true,
 "name": &"heart",
 "speed": 10.0
 }, {
@@ -1381,7 +1381,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_ofga3")
 }],
-"loop": 1,
+"loop": true,
 "name": &"lightning",
 "speed": 10.0
 }, {
@@ -1389,7 +1389,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_07xnu")
 }],
-"loop": 1,
+"loop": true,
 "name": &"skull",
 "speed": 10.0
 }, {
@@ -1397,12 +1397,12 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_yor0q")
 }],
-"loop": 1,
+"loop": true,
 "name": &"weight",
 "speed": 10.0
 }]
 
-[node name="mainMenu" type="Control" unique_id=1609928965]
+[node name="mainMenu" type="Control"]
 process_mode = 3
 layout_mode = 3
 anchors_preset = 15
@@ -1412,20 +1412,20 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_fu7sn")
 
-[node name="bg" type="ColorRect" parent="." unique_id=1323374972]
+[node name="bg" type="ColorRect" parent="."]
 layout_mode = 0
 offset_right = 1152.0
 offset_bottom = 648.0
 mouse_filter = 2
 color = Color(0.3529412, 0.3372549, 0.8235294, 1)
 
-[node name="titleScreen" type="Control" parent="." unique_id=635566281]
+[node name="titleScreen" type="Control" parent="."]
 visible = false
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="title" type="Label" parent="titleScreen" unique_id=1435493973]
+[node name="title" type="Label" parent="titleScreen"]
 layout_mode = 1
 anchors_preset = 13
 anchor_left = 0.5
@@ -1443,7 +1443,7 @@ text = "Slot Runner"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="play" type="Button" parent="titleScreen" unique_id=1798338808]
+[node name="play" type="Button" parent="titleScreen"]
 layout_mode = 1
 anchors_preset = 13
 anchor_left = 0.5
@@ -1460,7 +1460,7 @@ theme_override_font_sizes/font_size = 35
 text = "Play"
 script = ExtResource("4_qywvv")
 
-[node name="options" type="Button" parent="titleScreen" unique_id=1057455110]
+[node name="options" type="Button" parent="titleScreen"]
 layout_mode = 1
 anchors_preset = 13
 anchor_left = 0.5
@@ -1478,7 +1478,7 @@ text = "Options
 "
 script = ExtResource("4_qywvv")
 
-[node name="quit" type="Button" parent="titleScreen" unique_id=180450714]
+[node name="quit" type="Button" parent="titleScreen"]
 layout_mode = 1
 anchors_preset = 13
 anchor_left = 0.5
@@ -1496,7 +1496,7 @@ text = "Quit
 "
 script = ExtResource("4_qywvv")
 
-[node name="howToPlay" type="Button" parent="titleScreen" unique_id=1556285866]
+[node name="howToPlay" type="Button" parent="titleScreen"]
 layout_mode = 1
 anchors_preset = 13
 anchor_left = 0.5
@@ -1513,12 +1513,12 @@ theme_override_font_sizes/font_size = 33
 text = "How To Play"
 script = ExtResource("4_qywvv")
 
-[node name="endScreen" type="Control" parent="." unique_id=588241483]
+[node name="endScreen" type="Control" parent="."]
 visible = false
 layout_mode = 1
 anchors_preset = 0
 
-[node name="Sprite2D" type="Sprite2D" parent="endScreen" unique_id=486548526]
+[node name="Sprite2D" type="Sprite2D" parent="endScreen"]
 texture_filter = 1
 position = Vector2(565.99994, 326.99997)
 scale = Vector2(5, 5)
@@ -1546,7 +1546,7 @@ metadata/_aseprite_wizard_config_ = {
 }
 metadata/_aseprite_wizard_source_file_hash_ = "2d7862578a13fceb8d16f5eee971b495"
 
-[node name="tryAgainButton" type="Button" parent="endScreen" unique_id=176611995]
+[node name="tryAgainButton" type="Button" parent="endScreen"]
 layout_mode = 0
 offset_left = 461.0
 offset_top = 449.0
@@ -1564,7 +1564,7 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_1ajci")
 text = "Play Again"
 script = ExtResource("4_qywvv")
 
-[node name="returnToMainScreenButton" type="Button" parent="endScreen" unique_id=1677050191]
+[node name="returnToMainScreenButton" type="Button" parent="endScreen"]
 layout_mode = 0
 offset_left = 408.0
 offset_top = 518.0
@@ -1582,7 +1582,7 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_1ajci")
 text = "Return To Title"
 script = ExtResource("4_qywvv")
 
-[node name="returnToSlotMachineButton" type="Button" parent="endScreen" unique_id=1820787586]
+[node name="returnToSlotMachineButton" type="Button" parent="endScreen"]
 layout_mode = 0
 offset_left = 350.0
 offset_top = 482.0
@@ -1600,7 +1600,7 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_1ajci")
 text = "Return To Slot Machine"
 script = ExtResource("4_qywvv")
 
-[node name="score" type="Label" parent="endScreen" unique_id=1928373982]
+[node name="score" type="Label" parent="endScreen"]
 layout_mode = 0
 offset_left = 469.0
 offset_top = 163.0
@@ -1612,7 +1612,7 @@ theme_override_font_sizes/font_size = 20
 text = "Score: 67"
 horizontal_alignment = 1
 
-[node name="time survived" type="Label" parent="endScreen" unique_id=2008363829]
+[node name="time survived" type="Label" parent="endScreen"]
 layout_mode = 0
 offset_left = 415.0
 offset_top = 191.0
@@ -1625,7 +1625,7 @@ text = "Time Survived: 67"
 horizontal_alignment = 1
 script = ExtResource("4_lgwnu")
 
-[node name="tokens earned" type="Label" parent="endScreen" unique_id=654243433]
+[node name="tokens earned" type="Label" parent="endScreen"]
 layout_mode = 0
 offset_left = 415.0
 offset_top = 220.0
@@ -1638,7 +1638,7 @@ text = "Tokens Earned: 67"
 horizontal_alignment = 1
 script = ExtResource("5_flqon")
 
-[node name="Round OVer" type="Label" parent="endScreen" unique_id=1761572335]
+[node name="Round OVer" type="Label" parent="endScreen"]
 layout_mode = 0
 offset_left = 390.0
 offset_top = 107.0
@@ -1650,12 +1650,12 @@ theme_override_font_sizes/font_size = 42
 text = "Round Over"
 horizontal_alignment = 1
 
-[node name="startScreen" type="Control" parent="." unique_id=1754099003]
+[node name="startScreen" type="Control" parent="."]
 visible = false
 layout_mode = 1
 anchors_preset = 0
 
-[node name="Sprite2D" type="Sprite2D" parent="startScreen" unique_id=943138514]
+[node name="Sprite2D" type="Sprite2D" parent="startScreen"]
 texture_filter = 1
 position = Vector2(565.99994, 326.99997)
 scale = Vector2(5, 5)
@@ -1683,7 +1683,7 @@ metadata/_aseprite_wizard_config_ = {
 }
 metadata/_aseprite_wizard_source_file_hash_ = "2d7862578a13fceb8d16f5eee971b495"
 
-[node name="tryAgainButton" type="Button" parent="startScreen" unique_id=241668946]
+[node name="tryAgainButton" type="Button" parent="startScreen"]
 layout_mode = 0
 offset_left = 465.0
 offset_top = 477.0
@@ -1701,7 +1701,7 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_1ajci")
 text = "Play Again"
 script = ExtResource("4_qywvv")
 
-[node name="returnToMainScreenButton" type="Button" parent="startScreen" unique_id=937046203]
+[node name="returnToMainScreenButton" type="Button" parent="startScreen"]
 layout_mode = 0
 offset_left = 414.0
 offset_top = 517.0
@@ -1719,7 +1719,7 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_1ajci")
 text = "Return To Title"
 script = ExtResource("4_qywvv")
 
-[node name="score" type="Label" parent="startScreen" unique_id=130881825]
+[node name="score" type="Label" parent="startScreen"]
 layout_mode = 0
 offset_left = 469.0
 offset_top = 163.0
@@ -1732,7 +1732,7 @@ text = "Score: 67"
 horizontal_alignment = 1
 script = SubResource("GDScript_saq78")
 
-[node name="score2" type="Label" parent="startScreen" unique_id=371808446]
+[node name="score2" type="Label" parent="startScreen"]
 layout_mode = 0
 offset_left = 415.0
 offset_top = 191.0
@@ -1745,7 +1745,7 @@ text = "Time Survived: 67"
 horizontal_alignment = 1
 script = SubResource("GDScript_saq78")
 
-[node name="score3" type="Label" parent="startScreen" unique_id=1173850602]
+[node name="score3" type="Label" parent="startScreen"]
 layout_mode = 0
 offset_left = 415.0
 offset_top = 220.0
@@ -1758,7 +1758,7 @@ text = "Tokens Earned: 67"
 horizontal_alignment = 1
 script = SubResource("GDScript_saq78")
 
-[node name="Round OVer" type="Label" parent="startScreen" unique_id=164616860]
+[node name="Round OVer" type="Label" parent="startScreen"]
 layout_mode = 0
 offset_left = 390.0
 offset_top = 107.0
@@ -1771,14 +1771,14 @@ text = "Round Over"
 horizontal_alignment = 1
 script = SubResource("GDScript_saq78")
 
-[node name="gamblingMenu" type="Control" parent="." unique_id=663916112]
+[node name="gamblingMenu" type="Control" parent="."]
 visible = false
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 script = ExtResource("9_1ajci")
 
-[node name="return4" type="Button" parent="gamblingMenu" unique_id=523078110]
+[node name="return4" type="Button" parent="gamblingMenu"]
 layout_mode = 1
 anchors_preset = 13
 anchor_left = 0.5
@@ -1795,7 +1795,7 @@ theme_override_font_sizes/font_size = 36
 text = "Return"
 script = ExtResource("4_qywvv")
 
-[node name="play2" type="Button" parent="gamblingMenu" unique_id=1702620319]
+[node name="play2" type="Button" parent="gamblingMenu"]
 layout_mode = 1
 anchors_preset = 13
 anchor_left = 0.5
@@ -1812,7 +1812,7 @@ theme_override_font_sizes/font_size = 35
 text = "Play"
 script = ExtResource("4_qywvv")
 
-[node name="slotMachineMain" type="AnimatedSprite2D" parent="gamblingMenu" unique_id=1709566625]
+[node name="slotMachineMain" type="AnimatedSprite2D" parent="gamblingMenu"]
 texture_filter = 1
 position = Vector2(349.99994, 433)
 scale = Vector2(5, 5)
@@ -1835,7 +1835,7 @@ metadata/_aseprite_wizard_config_ = {
 }
 metadata/_aseprite_wizard_source_file_hash_ = "fc1a09a8726d2671bf69f40276444d62"
 
-[node name="spinEffect1" type="AnimatedSprite2D" parent="gamblingMenu/slotMachineMain" unique_id=355070484]
+[node name="spinEffect1" type="AnimatedSprite2D" parent="gamblingMenu/slotMachineMain"]
 texture_filter = 1
 position = Vector2(-29.199982, -15.599998)
 scale = Vector2(0.99999976, 0.99999976)
@@ -1859,7 +1859,7 @@ metadata/_aseprite_wizard_config_ = {
 }
 metadata/_aseprite_wizard_source_file_hash_ = "6ca14bb9732d5bfb664f413fecc5e213"
 
-[node name="spinEffect2" type="AnimatedSprite2D" parent="gamblingMenu/slotMachineMain" unique_id=1112743326]
+[node name="spinEffect2" type="AnimatedSprite2D" parent="gamblingMenu/slotMachineMain"]
 texture_filter = 1
 position = Vector2(-0.20000458, -15.599998)
 scale = Vector2(0.99999976, 0.99999976)
@@ -1883,7 +1883,7 @@ metadata/_aseprite_wizard_config_ = {
 }
 metadata/_aseprite_wizard_source_file_hash_ = "6ca14bb9732d5bfb664f413fecc5e213"
 
-[node name="spinEffect3" type="AnimatedSprite2D" parent="gamblingMenu/slotMachineMain" unique_id=661251518]
+[node name="spinEffect3" type="AnimatedSprite2D" parent="gamblingMenu/slotMachineMain"]
 texture_filter = 1
 position = Vector2(28.600006, -15.599998)
 scale = Vector2(0.99999976, 0.99999976)
@@ -1907,20 +1907,20 @@ metadata/_aseprite_wizard_config_ = {
 }
 metadata/_aseprite_wizard_source_file_hash_ = "6ca14bb9732d5bfb664f413fecc5e213"
 
-[node name="slot1icon" type="SubViewportContainer" parent="gamblingMenu/slotMachineMain" unique_id=438044523]
+[node name="slot1icon" type="SubViewportContainer" parent="gamblingMenu/slotMachineMain"]
 offset_left = -38.699997
 offset_top = -29.999992
 offset_right = -19.699997
 offset_bottom = -0.9999924
 stretch = true
 
-[node name="SubViewport" type="SubViewport" parent="gamblingMenu/slotMachineMain/slot1icon" unique_id=802018575]
+[node name="SubViewport" type="SubViewport" parent="gamblingMenu/slotMachineMain/slot1icon"]
 transparent_bg = true
 handle_input_locally = false
 size = Vector2i(19, 29)
 render_target_update_mode = 0
 
-[node name="slotIcon1" type="AnimatedSprite2D" parent="gamblingMenu/slotMachineMain/slot1icon/SubViewport" unique_id=263017508]
+[node name="slotIcon1" type="AnimatedSprite2D" parent="gamblingMenu/slotMachineMain/slot1icon/SubViewport"]
 texture_filter = 1
 position = Vector2(9.5, 14.5)
 sprite_frames = SubResource("SpriteFrames_oh7mv")
@@ -1943,20 +1943,20 @@ metadata/_aseprite_wizard_config_ = {
 }
 metadata/_aseprite_wizard_source_file_hash_ = "b9f907e60ac5841c5cb3382072364ab2"
 
-[node name="slot2icon" type="SubViewportContainer" parent="gamblingMenu/slotMachineMain" unique_id=20584185]
+[node name="slot2icon" type="SubViewportContainer" parent="gamblingMenu/slotMachineMain"]
 offset_left = -9.700012
 offset_top = -29.999992
 offset_right = 9.299988
 offset_bottom = -0.9999924
 stretch = true
 
-[node name="SubViewport" type="SubViewport" parent="gamblingMenu/slotMachineMain/slot2icon" unique_id=270725616]
+[node name="SubViewport" type="SubViewport" parent="gamblingMenu/slotMachineMain/slot2icon"]
 transparent_bg = true
 handle_input_locally = false
 size = Vector2i(19, 29)
 render_target_update_mode = 0
 
-[node name="slotIcon2" type="AnimatedSprite2D" parent="gamblingMenu/slotMachineMain/slot2icon/SubViewport" unique_id=72645411]
+[node name="slotIcon2" type="AnimatedSprite2D" parent="gamblingMenu/slotMachineMain/slot2icon/SubViewport"]
 texture_filter = 1
 position = Vector2(9.5, 14.5)
 sprite_frames = SubResource("SpriteFrames_d6kpd")
@@ -1979,20 +1979,20 @@ metadata/_aseprite_wizard_config_ = {
 }
 metadata/_aseprite_wizard_source_file_hash_ = "b9f907e60ac5841c5cb3382072364ab2"
 
-[node name="slot3icon" type="SubViewportContainer" parent="gamblingMenu/slotMachineMain" unique_id=1386371386]
+[node name="slot3icon" type="SubViewportContainer" parent="gamblingMenu/slotMachineMain"]
 offset_left = 19.099998
 offset_top = -30.200005
 offset_right = 38.1
 offset_bottom = -1.2000046
 stretch = true
 
-[node name="SubViewport" type="SubViewport" parent="gamblingMenu/slotMachineMain/slot3icon" unique_id=1525013162]
+[node name="SubViewport" type="SubViewport" parent="gamblingMenu/slotMachineMain/slot3icon"]
 transparent_bg = true
 handle_input_locally = false
 size = Vector2i(19, 29)
 render_target_update_mode = 0
 
-[node name="slotIcon3" type="AnimatedSprite2D" parent="gamblingMenu/slotMachineMain/slot3icon/SubViewport" unique_id=1401930745]
+[node name="slotIcon3" type="AnimatedSprite2D" parent="gamblingMenu/slotMachineMain/slot3icon/SubViewport"]
 texture_filter = 1
 position = Vector2(9.5, 14.5)
 sprite_frames = SubResource("SpriteFrames_vlkg2")
@@ -2015,7 +2015,7 @@ metadata/_aseprite_wizard_config_ = {
 }
 metadata/_aseprite_wizard_source_file_hash_ = "b9f907e60ac5841c5cb3382072364ab2"
 
-[node name="slotPlate1" type="AnimatedSprite2D" parent="gamblingMenu/slotMachineMain" unique_id=409979254]
+[node name="slotPlate1" type="AnimatedSprite2D" parent="gamblingMenu/slotMachineMain"]
 texture_filter = 1
 position = Vector2(-29.199982, -15.599998)
 scale = Vector2(0.99999976, 0.99999976)
@@ -2039,7 +2039,7 @@ metadata/_aseprite_wizard_config_ = {
 }
 metadata/_aseprite_wizard_source_file_hash_ = "5d67ec4674ec7e87b2149187a3a3cd29"
 
-[node name="slotPlate2" type="AnimatedSprite2D" parent="gamblingMenu/slotMachineMain" unique_id=1983026565]
+[node name="slotPlate2" type="AnimatedSprite2D" parent="gamblingMenu/slotMachineMain"]
 texture_filter = 1
 position = Vector2(-0.20000458, -15.599998)
 scale = Vector2(0.99999976, 0.99999976)
@@ -2063,7 +2063,7 @@ metadata/_aseprite_wizard_config_ = {
 }
 metadata/_aseprite_wizard_source_file_hash_ = "5d67ec4674ec7e87b2149187a3a3cd29"
 
-[node name="slotPlate3" type="AnimatedSprite2D" parent="gamblingMenu/slotMachineMain" unique_id=517087304]
+[node name="slotPlate3" type="AnimatedSprite2D" parent="gamblingMenu/slotMachineMain"]
 texture_filter = 1
 position = Vector2(28.600006, -15.599998)
 scale = Vector2(0.99999976, 0.99999976)
@@ -2087,7 +2087,7 @@ metadata/_aseprite_wizard_config_ = {
 }
 metadata/_aseprite_wizard_source_file_hash_ = "5d67ec4674ec7e87b2149187a3a3cd29"
 
-[node name="lever" type="AnimatedSprite2D" parent="gamblingMenu/slotMachineMain" unique_id=934733971]
+[node name="lever" type="AnimatedSprite2D" parent="gamblingMenu/slotMachineMain"]
 texture_filter = 1
 position = Vector2(53.999992, -17)
 scale = Vector2(0.99999994, 0.99999994)
@@ -2115,7 +2115,7 @@ metadata/_aseprite_wizard_config_ = {
 }
 metadata/_aseprite_wizard_source_file_hash_ = "0203c57ecf7aee644ce5b4dd5e1c0df2"
 
-[node name="modifiers" type="Label" parent="gamblingMenu" unique_id=439992097]
+[node name="modifiers" type="Label" parent="gamblingMenu"]
 layout_mode = 0
 offset_left = 183.0
 offset_top = 178.00003
@@ -2128,14 +2128,14 @@ text = "Modifiers"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="leverButton" type="TextureButton" parent="gamblingMenu" unique_id=312063837]
+[node name="leverButton" type="TextureButton" parent="gamblingMenu"]
 layout_mode = 0
 offset_left = 568.0
 offset_top = 241.0
 offset_right = 671.0
 offset_bottom = 461.0
 
-[node name="modInfoBG" type="Sprite2D" parent="gamblingMenu" unique_id=1185702515]
+[node name="modInfoBG" type="Sprite2D" parent="gamblingMenu"]
 texture_filter = 1
 position = Vector2(910.99994, 314.99994)
 scale = Vector2(5.5, 5)
@@ -2163,7 +2163,7 @@ metadata/_aseprite_wizard_config_ = {
 }
 metadata/_aseprite_wizard_source_file_hash_ = "a8ccd956d1c2b4a28005fcbce9b8c558"
 
-[node name="modIcon1" type="AnimatedSprite2D" parent="gamblingMenu" unique_id=19624307]
+[node name="modIcon1" type="AnimatedSprite2D" parent="gamblingMenu"]
 texture_filter = 1
 position = Vector2(714.89954, 106.00001)
 scale = Vector2(3.5, 3.5)
@@ -2187,7 +2187,7 @@ metadata/_aseprite_wizard_config_ = {
 }
 metadata/_aseprite_wizard_source_file_hash_ = "5fb26df62722f08088cd65a054e85ad4"
 
-[node name="modIcon2" type="AnimatedSprite2D" parent="gamblingMenu" unique_id=216308137]
+[node name="modIcon2" type="AnimatedSprite2D" parent="gamblingMenu"]
 texture_filter = 1
 position = Vector2(713.69946, 276.99994)
 scale = Vector2(3.5, 3.5)
@@ -2211,7 +2211,7 @@ metadata/_aseprite_wizard_config_ = {
 }
 metadata/_aseprite_wizard_source_file_hash_ = "5fb26df62722f08088cd65a054e85ad4"
 
-[node name="modIcon3" type="AnimatedSprite2D" parent="gamblingMenu" unique_id=1018637304]
+[node name="modIcon3" type="AnimatedSprite2D" parent="gamblingMenu"]
 texture_filter = 1
 position = Vector2(715.9996, 435.00003)
 scale = Vector2(3.5, 3.5)
@@ -2235,7 +2235,7 @@ metadata/_aseprite_wizard_config_ = {
 }
 metadata/_aseprite_wizard_source_file_hash_ = "5fb26df62722f08088cd65a054e85ad4"
 
-[node name="modDescriptionTitle1" type="Label" parent="gamblingMenu" unique_id=1989205236]
+[node name="modDescriptionTitle1" type="Label" parent="gamblingMenu"]
 layout_mode = 0
 offset_left = 747.0
 offset_top = 91.0
@@ -2246,7 +2246,7 @@ theme_override_colors/font_color = Color(0.3529412, 0.3372549, 0.8235294, 1)
 theme_override_font_sizes/font_size = 25
 text = "Up The Ante"
 
-[node name="modDescriptionTitle2" type="Label" parent="gamblingMenu" unique_id=707701037]
+[node name="modDescriptionTitle2" type="Label" parent="gamblingMenu"]
 layout_mode = 0
 offset_left = 746.0
 offset_top = 265.0
@@ -2257,7 +2257,7 @@ theme_override_colors/font_color = Color(0.3529412, 0.3372549, 0.8235294, 1)
 theme_override_font_sizes/font_size = 26
 text = "Sunk Costs Fallacy"
 
-[node name="modDescriptionTitle3" type="Label" parent="gamblingMenu" unique_id=1504640808]
+[node name="modDescriptionTitle3" type="Label" parent="gamblingMenu"]
 layout_mode = 0
 offset_left = 751.0
 offset_top = 424.0
@@ -2268,7 +2268,7 @@ theme_override_colors/font_color = Color(0.3529412, 0.3372549, 0.8235294, 1)
 theme_override_font_sizes/font_size = 26
 text = "Up The Ante"
 
-[node name="modDescription1" type="Label" parent="gamblingMenu" unique_id=1117645212]
+[node name="modDescription1" type="Label" parent="gamblingMenu"]
 layout_mode = 0
 offset_left = 703.0
 offset_top = 134.0
@@ -2280,7 +2280,7 @@ theme_override_font_sizes/font_size = 15
 text = "Every round you play after getting this modifier without rerolling increases the amount of betting chips you earn and but slows your movement speed."
 autowrap_mode = 3
 
-[node name="modDescription2" type="Label" parent="gamblingMenu" unique_id=188171054]
+[node name="modDescription2" type="Label" parent="gamblingMenu"]
 layout_mode = 0
 offset_left = 705.0
 offset_top = 303.0
@@ -2292,7 +2292,7 @@ theme_override_font_sizes/font_size = 15
 text = "wefwsf hfwguiwUEGGBI wgiwigw ergaerg aerg erg aerg aewer aer aeaw"
 autowrap_mode = 3
 
-[node name="modDescription3" type="Label" parent="gamblingMenu" unique_id=1948475334]
+[node name="modDescription3" type="Label" parent="gamblingMenu"]
 layout_mode = 0
 offset_left = 704.0
 offset_top = 459.0
@@ -2304,7 +2304,7 @@ theme_override_font_sizes/font_size = 15
 text = "Every round you play after getting this modifier without rerolling increases the amount of betting chips you earn each round and decreases movement speed."
 autowrap_mode = 3
 
-[node name="tokenCount" type="Label" parent="gamblingMenu" unique_id=98224707]
+[node name="tokenCount" type="Label" parent="gamblingMenu"]
 layout_mode = 0
 offset_left = 8.0
 offset_top = 616.0
@@ -2316,19 +2316,19 @@ text = "Chips: 13"
 horizontal_alignment = 1
 script = ExtResource("7_flqon")
 
-[node name="pauseMenu" type="Control" parent="." unique_id=1170847839]
+[node name="pauseMenu" type="Control" parent="."]
 visible = false
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="pauseBG" type="ColorRect" parent="pauseMenu" unique_id=2023302525]
+[node name="pauseBG" type="ColorRect" parent="pauseMenu"]
 layout_mode = 0
 offset_right = 1152.0
 offset_bottom = 648.0
 color = Color(0.3529412, 0.3372549, 0.8235294, 1)
 
-[node name="gamePaused" type="Label" parent="pauseMenu" unique_id=1759321539]
+[node name="gamePaused" type="Label" parent="pauseMenu"]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 8.5875
@@ -2343,7 +2343,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 metadata/_edit_use_anchors_ = true
 
-[node name="unpause" type="Button" parent="pauseMenu" unique_id=2054566284]
+[node name="unpause" type="Button" parent="pauseMenu"]
 layout_mode = 1
 anchors_preset = 13
 anchor_left = 0.5
@@ -2360,7 +2360,7 @@ theme_override_font_sizes/font_size = 50
 text = "Unpause"
 script = ExtResource("4_qywvv")
 
-[node name="options" type="Button" parent="pauseMenu" unique_id=1475255137]
+[node name="options" type="Button" parent="pauseMenu"]
 layout_mode = 1
 anchors_preset = 13
 anchor_left = 0.5
@@ -2378,7 +2378,7 @@ text = "Options
 "
 script = ExtResource("4_qywvv")
 
-[node name="returnToMainMenu" type="Button" parent="pauseMenu" unique_id=1103100741]
+[node name="returnToMainMenu" type="Button" parent="pauseMenu"]
 layout_mode = 1
 anchors_preset = 13
 anchor_left = 0.5
@@ -2396,19 +2396,19 @@ text = "Return To Main Menu
 "
 script = ExtResource("4_qywvv")
 
-[node name="options" type="Control" parent="." unique_id=332620021]
+[node name="options" type="Control" parent="."]
 visible = false
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="optionsMenuBG" type="ColorRect" parent="options" unique_id=200794395]
+[node name="optionsMenuBG" type="ColorRect" parent="options"]
 layout_mode = 0
 offset_right = 1152.0
 offset_bottom = 648.0
 color = Color(0.3529412, 0.3372549, 0.8235294, 1)
 
-[node name="optionsLabel" type="Label" parent="options" unique_id=536966499]
+[node name="optionsLabel" type="Label" parent="options"]
 layout_mode = 0
 offset_left = 310.0
 offset_top = -85.0
@@ -2421,7 +2421,7 @@ Options"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="brightness" type="HSlider" parent="options" unique_id=1735453776]
+[node name="brightness" type="HSlider" parent="options"]
 modulate = Color(0.105882354, 0.09019608, 0.5254902, 1)
 layout_mode = 0
 offset_left = 437.0
@@ -2433,7 +2433,7 @@ min_value = 5.0
 value = 50.0
 rounded = true
 
-[node name="brightnessLabel" type="Label" parent="options" unique_id=212227245]
+[node name="brightnessLabel" type="Label" parent="options"]
 layout_mode = 0
 offset_left = 495.0
 offset_top = 118.0
@@ -2443,7 +2443,7 @@ theme = ExtResource("2_rcqid")
 text = "Brightness"
 horizontal_alignment = 1
 
-[node name="masterVolume" type="HSlider" parent="options" unique_id=1768045620]
+[node name="masterVolume" type="HSlider" parent="options"]
 modulate = Color(0.105882354, 0.09019608, 0.5254902, 1)
 layout_mode = 0
 offset_left = 437.0
@@ -2454,7 +2454,7 @@ theme = ExtResource("2_rcqid")
 value = 50.0
 rounded = true
 
-[node name="masterVolumeLabel" type="Label" parent="options" unique_id=1780820123]
+[node name="masterVolumeLabel" type="Label" parent="options"]
 layout_mode = 0
 offset_left = 480.0
 offset_top = 206.0
@@ -2464,7 +2464,7 @@ theme = ExtResource("2_rcqid")
 text = "Matser Volume"
 horizontal_alignment = 1
 
-[node name="musicVolume" type="HSlider" parent="options" unique_id=647263949]
+[node name="musicVolume" type="HSlider" parent="options"]
 modulate = Color(0.105882354, 0.09019608, 0.5254902, 1)
 layout_mode = 0
 offset_left = 437.0
@@ -2476,7 +2476,7 @@ max_value = 50.0
 value = 25.0
 rounded = true
 
-[node name="musicVolumeLabel" type="Label" parent="options" unique_id=1502228160]
+[node name="musicVolumeLabel" type="Label" parent="options"]
 layout_mode = 0
 offset_left = 474.0
 offset_top = 295.0
@@ -2486,7 +2486,7 @@ theme = ExtResource("2_rcqid")
 text = "Music Volume"
 horizontal_alignment = 1
 
-[node name="return3" type="Button" parent="options" unique_id=1865989368]
+[node name="return3" type="Button" parent="options"]
 layout_mode = 1
 anchors_preset = 13
 anchor_left = 0.5
@@ -2503,7 +2503,7 @@ theme_override_font_sizes/font_size = 36
 text = "Return"
 script = ExtResource("4_qywvv")
 
-[node name="CheckBox" type="CheckBox" parent="options" unique_id=1890076427]
+[node name="CheckBox" type="CheckBox" parent="options"]
 layout_mode = 0
 offset_left = 373.0
 offset_top = 452.0
@@ -2512,31 +2512,31 @@ offset_bottom = 479.0
 theme = ExtResource("2_rcqid")
 text = "Disable Death Screen Animation"
 
-[node name="sound" type="Control" parent="." unique_id=1429411355]
+[node name="sound" type="Control" parent="."]
 process_mode = 1
 visible = false
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="buttonClick1" type="AudioStreamPlayer" parent="sound" unique_id=1400706703]
+[node name="buttonClick1" type="AudioStreamPlayer" parent="sound"]
 process_mode = 1
 stream = ExtResource("20_8egab")
 
-[node name="buttonClick2" type="AudioStreamPlayer" parent="sound" unique_id=1655427465]
+[node name="buttonClick2" type="AudioStreamPlayer" parent="sound"]
 process_mode = 1
 stream = ExtResource("21_svtp6")
 
-[node name="deathScreenHum" type="AudioStreamPlayer" parent="sound" unique_id=312407251]
+[node name="deathScreenHum" type="AudioStreamPlayer" parent="sound"]
 process_mode = 1
 stream = ExtResource("22_1dfpl")
 volume_db = -7.325
 
-[node name="mainRoundMusic" type="AudioStreamPlayer" parent="sound" unique_id=713028263]
+[node name="mainRoundMusic" type="AudioStreamPlayer" parent="sound"]
 process_mode = 1
 stream = ExtResource("26_1acrt")
 
-[node name="endlessMusic" type="AudioStreamPlayer" parent="sound" unique_id=1701954745]
+[node name="endlessMusic" type="AudioStreamPlayer" parent="sound"]
 process_mode = 1
 stream = ExtResource("27_vr8o3")
 

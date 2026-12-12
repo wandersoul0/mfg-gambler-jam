@@ -73,6 +73,11 @@ func _physics_process(delta: float) -> void:
 			direction.y = direction.y * .7;
 			velocity += direction * gunPower;
 			
+			if(abs(velocity.x) < abs(direction.x) * gunPower):
+				velocity.x = direction.x * gunPower;
+			if(abs(velocity.y) < abs(direction.y) * gunPower):
+				velocity.y = direction.y * gunPower;
+			
 			#print(direction);
 			pass
 
