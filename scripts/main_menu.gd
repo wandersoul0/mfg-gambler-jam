@@ -13,6 +13,8 @@ extends Control
 @onready var masterVolumeSlider = $options/masterVolume
 @onready var menuMusic = $sound/menuMusic
 @onready var gamblingMusic = $sound/gamblingMusic
+@onready var roundTimer = $roundTimer
+@onready var roundTimeLabel = get_node_or_null("/root/main/UI/roundTime")
 signal any_input_pressed
 var show_toggle := true
 
@@ -40,6 +42,8 @@ func _ready() -> void:
 func _process(_delta: float) -> void:
 	if Input.is_action_just_pressed("esc"):
 		toggle_pause()
+	roundTimeLabel.text = str(int(roundTimer.time_left))
+	
 			
 func toggle_pause() -> void:
 	if global.game_active:
@@ -90,7 +94,7 @@ func _on_return_to_main_screen_button_pressed() -> void:
 	show()
 
 func _on_unpause_pressed() -> void:
-	pass
+	toggle_pause()
 
 func _on_return_3_pressed() -> void:
 	optionsMenu.hide()
@@ -121,6 +125,7 @@ func _on_play_2_pressed() -> void:
 	global.game_active = true
 	gamblingScreen.hide()
 	hide()
+	roundTimer.start()
 
 func _on_lever_button_pressed() -> void:
 	gamblingScreen.gamble()
@@ -132,8 +137,9 @@ func die():
 	var earned_tokens = clampi(int((global.score - 3500)/500), 0, 100000000)
 	$"endScreen/tokens earned".text = "Tokens Earned: " + str(earned_tokens)
 	$endScreen/score.text = "Score: " + str(int(global.score/100))
+	$"endScreen/time survived".text = "Time Survived: " + str(int(60-roundTimer.time_left))
+	roundTimer.stop()
 	global.tokens += earned_tokens
-	print(global.tokens)
 	global.player_active = false
 	global.game_active = false
 
@@ -149,3 +155,6 @@ func _on_return_to_slot_machine_button_pressed() -> void:
 	gamblingMusic.play()
 	gamblingScreen.show()
 	show()
+
+func _on_round_timer_timeout() -> void:
+	die()

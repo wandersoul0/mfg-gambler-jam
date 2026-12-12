@@ -1,7 +1,7 @@
 extends Node2D
 
 @export var room_scenes: Array[PackedScene] = []
-@export var rooms_to_spawn: int = 50
+@export var rooms_to_spawn: int = 75
 @export var room_offset: Vector2 = Vector2(648, 0)
 var active_rooms: Array[Node2D] = []
 

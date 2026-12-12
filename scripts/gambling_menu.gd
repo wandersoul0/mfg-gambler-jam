@@ -1,5 +1,6 @@
 extends Control
 @onready var lever = $slotMachineMain/lever
+@onready var spinSound = $"../sound/slotSpin"
 @onready var plate1 = $slotMachineMain/slotPlate1
 @onready var plate2 = $slotMachineMain/slotPlate2
 @onready var plate3 = $slotMachineMain/slotPlate3
@@ -65,7 +66,7 @@ func _process(delta: float) -> void:
 	pass
 	
 func gamble():
-	if spin_active == false and is_visible_in_tree() and global.tokens > 1:
+	if spin_active == false and is_visible_in_tree() and global.tokens > 0:
 		spin_active = true
 		global.tokens -= 1
 		#choose mods and set their respective anims beforehand whenever you spin
@@ -93,6 +94,7 @@ func gamble():
 		modDescriptionIcon3.play("blank")
 		
 		lever.play("pull")
+		spinSound.play()
 		await get_tree().create_timer(0.2).timeout
 		spinEffect1.play("spin")
 		spinEffect2.play("spin")

@@ -1,13 +1,14 @@
 [gd_scene format=4 uid="uid://brcxbkddmdl3m"]
 
 [ext_resource type="Script" uid="uid://u026gvttjkxg" path="res://scripts/RunnerCameraScript.gd" id="1_h2yge"]
-[ext_resource type="Script" uid="uid://coepus1f7eqed" path="res://scenes/main_room_gen.gd" id="1_tipki"]
+[ext_resource type="Script" uid="uid://coepus1f7eqed" path="res://scripts/main_room_gen.gd" id="1_tipki"]
 [ext_resource type="PackedScene" uid="uid://b1hm34gv28jhq" path="res://scenes/roomBit1.tscn" id="2_85g3d"]
 [ext_resource type="Script" uid="uid://d3py4ktyijv2s" path="res://scripts/playerMovement.gd" id="2_jyhfs"]
 [ext_resource type="PackedScene" uid="uid://vwjwi7s5yrbh" path="res://scenes/roomBit2.tscn" id="3_choun"]
 [ext_resource type="PackedScene" uid="uid://c13fas5rv00gt" path="res://scenes/main_menu.tscn" id="3_tbgi4"]
 [ext_resource type="PackedScene" uid="uid://bdlnq8sxo8f80" path="res://scenes/start_room.tscn" id="4_jyhfs"]
 [ext_resource type="PackedScene" uid="uid://goxumuxpk475" path="res://scenes/roomBit3.tscn" id="4_ya4ey"]
+[ext_resource type="Theme" uid="uid://dtf6ftse44j4l" path="res://graphics/fonts/mainPixelTheme.tres" id="9_85g3d"]
 
 [sub_resource type="PortableCompressedTexture2D" id="PortableCompressedTexture2D_7dm0k"]
 _data = PackedByteArray("AAADAAUAAAABAAAAQAAAAEAAAAAQAQAAUklGRggBAABXRUJQVlA4TPsAAAAvP8APECegkG0EODaEexgO6AiybXNjWKZzgStkGwFOHcJrcww3/wGw7X+qKoFBbStShgYgFHApoEwBDvQP5S4YIKL/jNy2caTcZrZwyytaziAdA3UOXPUYhkKHR0Qvd4SUOsRCKN/xo+Vx81IHWizTNA3QCh3dI6TS0bXW0XBV9XKHKj87CL53x2CykEfHDsmLAR9iaGiJERGcjmt3jtN5Gf1lkI6BdMfjd1SGQodHRC93hJQ6xEIo3/Gj5XHz29CWzVNDi2WapgFaoaN7hFQ6up67+68+98KhXu5QZYJSB1uEwB2DTo7EGNBuY2homRERnI67Y5zOy+j7NAA=")
@@ -59,6 +60,9 @@ size = Vector2(18, 30)
 
 [sub_resource type="Environment" id="Environment_e2srm"]
 adjustment_enabled = true
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_e2srm"]
+bg_color = Color(0.3529412, 0.3372549, 0.8235294, 1)
 
 [node name="main" type="Node2D" unique_id=511151992]
 script = ExtResource("1_tipki")
@@ -115,6 +119,27 @@ shape = SubResource("RectangleShape2D_7mycd")
 environment = SubResource("Environment_e2srm")
 
 [node name="UI" type="CanvasLayer" parent="." unique_id=664184862]
+
+[node name="roundTime" type="Label" parent="UI" unique_id=554569121]
+offset_left = 505.0
+offset_top = 12.0
+offset_right = 587.0
+offset_bottom = 50.0
+theme = ExtResource("9_85g3d")
+theme_override_colors/font_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
+theme_override_font_sizes/font_size = 31
+theme_override_styles/normal = SubResource("StyleBoxFlat_e2srm")
+text = "60"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ReferenceRect" type="ReferenceRect" parent="UI/roundTime" unique_id=117993822]
+layout_mode = 0
+offset_right = 82.0
+offset_bottom = 38.0
+border_color = Color(0.105882354, 0.09019608, 0.5254902, 1)
+border_width = 3.0
+editor_only = false
 
 [node name="mainMenu" parent="UI" unique_id=1209351683 instance=ExtResource("3_tbgi4")]
 visible = false
