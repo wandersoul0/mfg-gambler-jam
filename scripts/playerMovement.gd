@@ -70,7 +70,7 @@ func _physics_process(delta: float) -> void:
 		elif !is_dashing:
 			if player.animation != "jump":
 				player.animation = "jump"
-				player.stop()
+				player.pause()
 			player.frame = 0 if velocity.y < 0.0 else 1
 		
 		if Input.is_action_just_pressed("Jump") and (is_on_floor() or is_ground_pounding):
@@ -100,8 +100,7 @@ func _physics_process(delta: float) -> void:
 			player.flip_h = facing_dir < 0
 		
 		if Input.is_action_just_pressed("Shoot"):
-			if player.animation != "dash":
-				player.play("dash")
+			player.play("dash")
 			is_dashing =true
 			var direction = Vector2();
 			direction.x = Input.get_axis("left", "right");
@@ -116,7 +115,10 @@ func _physics_process(delta: float) -> void:
 				velocity.y = direction.y * gunPower;
 			
 			#print(direction);
-			pass
+			await player.animation_finished
+			await get_tree().create_timer(0.1).timeout
+			is_dashing = false
+			
 
 		move_and_slide()
 		

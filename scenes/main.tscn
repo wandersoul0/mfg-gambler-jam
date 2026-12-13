@@ -45,21 +45,25 @@ region = Rect2(42, 62, 21, 31)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_dp3eg"]
 atlas = SubResource("PortableCompressedTexture2D_choun")
-region = Rect2(21, 0, 21, 31)
+region = Rect2(63, 62, 21, 31)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_0ld40"]
 atlas = SubResource("PortableCompressedTexture2D_choun")
-region = Rect2(42, 0, 21, 31)
+region = Rect2(21, 0, 21, 31)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_gqmmt"]
 atlas = SubResource("PortableCompressedTexture2D_choun")
-region = Rect2(63, 0, 21, 31)
+region = Rect2(42, 0, 21, 31)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_yc10j"]
 atlas = SubResource("PortableCompressedTexture2D_choun")
+region = Rect2(63, 0, 21, 31)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jscy8"]
+atlas = SubResource("PortableCompressedTexture2D_choun")
 region = Rect2(0, 31, 21, 31)
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_jscy8"]
+[sub_resource type="SpriteFrames" id="SpriteFrames_pm3ni"]
 animations = [{
 "frames": [{
 "duration": 1.0,
@@ -92,15 +96,15 @@ animations = [{
 "frames": [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_muem4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dp3eg")
 }],
 "loop": 0,
 "name": &"jump",
 "speed": 10.0
 }, {
 "frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_dp3eg")
-}, {
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_0ld40")
 }, {
@@ -109,6 +113,9 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_yc10j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jscy8")
 }],
 "loop": 1,
 "name": &"run",
@@ -116,7 +123,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_7mycd"]
-size = Vector2(13.333328, 24.333328)
+size = Vector2(13.333328, 23)
 
 [sub_resource type="Environment" id="Environment_e2srm"]
 adjustment_enabled = true
@@ -151,7 +158,7 @@ gunPower = 1000.0
 
 [node name="playerSprite" type="AnimatedSprite2D" parent="player" unique_id=1592901884]
 texture_filter = 1
-sprite_frames = SubResource("SpriteFrames_jscy8")
+sprite_frames = SubResource("SpriteFrames_pm3ni")
 animation = &"dash"
 metadata/_aseprite_wizard_interface_config_ = {
 "pending_changes": {}
@@ -167,13 +174,12 @@ metadata/_aseprite_wizard_config_ = {
 "should_round_fps": true,
 "slice": "",
 "source": "res://graphics/player.aseprite",
-"source_uid": 6955218792957487816
+"source_uid": 956801288837432496
 }
-metadata/_aseprite_wizard_source_file_hash_ = "d769521b50bcbdef9644655ca4b79cda"
+metadata/_aseprite_wizard_source_file_hash_ = "711e505f1f2ab580bc336dda385ece3a"
 
 [node name="playerHitbox" type="CollisionShape2D" parent="player" unique_id=1687273262]
-visible = false
-position = Vector2(1, -0.8333359)
+position = Vector2(0, -0.16667175)
 shape = SubResource("RectangleShape2D_7mycd")
 
 [node name="WorldEnv" type="WorldEnvironment" parent="." unique_id=1224949026]
