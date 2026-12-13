@@ -19,17 +19,16 @@ extends Control
 @onready var spinEffect1 = $slotMachineMain/spinEffect1
 @onready var spinEffect2 = $slotMachineMain/spinEffect2
 @onready var spinEffect3 = $slotMachineMain/spinEffect3
-var mods: Array[String] = ["blank", "Up The Ante", "Supercharged", "Sunk Costs Fallacy", "Loaded Dice","All In", "8-Ball", "Death Multiplier","Drill Boost"]
-var mod_anims: Array[String] = ["blank", "weight", "lightning", "clover","dice","heart","8-ball","skull","arrow"]
+var mods: Array[String] = ["blank", "Up The Ante", "Supercharged", "Sunk Costs Fallacy", "Loaded Dice","All In", "8-Ball", "Death Multiplier"]
+var mod_anims: Array[String] = ["blank", "weight", "lightning", "clover","dice","heart","8-ball","skull"]
 var mod_descriptions: Array[String] = ["",
 "You have an increased top speed, but slowing down or changing direction is more difficult.",
 "Gunshots are less powerful, but you get 3 of them",
 "Every round you play after getting this modifier without rerolling increases the amount of betting chips you earn each round, but decreases movement speed.",
 "Jumping gives a random vertical boost and ground-pounding slams down at a random speed.",
 "Dash speed and distance are increased, but you lose all air control until you touch the ground.",
-"Dash distance is increased while its' vertical boost is severly decreased.",
-"Every round you play after getting this modifier without rerolling increases your movement speed.",
-"Ground Pounding from high up gives you a horizontal speed boost when you hit the ground."]
+"Dash distance is slightly increased while its' vertical boost is severly decreased.",
+"Every round you play after getting this modifier without rerolling increases your movement speed."]
 var mod1
 var mod2
 var mod3
@@ -150,3 +149,15 @@ func gamble():
 		spinEffect3.stop()
 		spinEffect3.play("blank")
 		spin_active = false
+		
+		global.active_mods.append(mod1)
+		global.active_mods.append(mod2)
+		global.active_mods.append(mod3)
+		
+		var lines: Array[String] = []
+	
+		for mod in global.active_mods:
+			var count: int = global.active_mods.count(mod)
+			if count > 0:
+				lines.append("x%d     %s" % [count, mod])
+		$"../allActiveModsScreen/modDescriptionTitle1".text = "\n".join(lines)

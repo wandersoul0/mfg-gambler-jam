@@ -12,6 +12,9 @@ var masterVolume = 50
 var musicVolume = 50
 var score = 0
 var tokens = 1
+var active_mods = []
+var chip_boost = 0
+var speed_boost = 0
 
 func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS

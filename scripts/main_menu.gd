@@ -15,11 +15,15 @@ extends Control
 @onready var gamblingMusic = $sound/gamblingMusic
 @onready var roundTimer = $roundTimer
 @onready var roundTimeLabel = get_node_or_null("/root/main/UI/roundTime")
+@onready var allActiveMods = $allActiveModsScreen
+@onready var howToPlayScreen = $tutorialScreen
 signal any_input_pressed
 var show_toggle := true
+var first_play := true
 
 func _ready() -> void:
 	show()
+	howToPlayScreen.hide()
 	titleScreen.show()
 	pauseMenu.hide()
 	optionsMenu.hide()
@@ -90,6 +94,7 @@ func _on_return_to_main_screen_button_pressed() -> void:
 	endScreen.hide()
 	titleScreen.show()
 	gamblingScreen.hide()
+	howToPlayScreen.hide()
 	show()
 
 func _on_unpause_pressed() -> void:
@@ -102,10 +107,14 @@ func _on_check_box_pressed() -> void:
 	pass
 
 func _on_home_screen_play_pressed():
-	menuMusic.stop()
-	gamblingMusic.play()
-	gamblingScreen.show()
 	titleScreen.hide()
+	if first_play:
+		first_play = false
+		_on_play_2_pressed()
+	else:
+		menuMusic.stop()
+		gamblingMusic.play()
+		gamblingScreen.show()
 	
 func _on_play_2_pressed() -> void:
 	menuMusic.stop()
@@ -118,6 +127,7 @@ func _on_play_2_pressed() -> void:
 	global.player_active = true
 	global.game_active = true
 	gamblingScreen.hide()
+	player.updateMods()
 	hide()
 	roundTimer.start()
 
@@ -128,7 +138,7 @@ func die():
 	show()
 	endScreen.show()
 	global.score = int(player.position.x - 576)
-	var earned_tokens = clampi(int((global.score - 3500)/500), 0, 100000000)
+	var earned_tokens = clampi((int((global.score - 3500)/500)+ global.chip_boost), 0, 100000000)
 	$"endScreen/tokens earned".text = "Tokens Earned: " + str(earned_tokens)
 	$endScreen/score.text = "Score: " + str(int(global.score/100))
 	$"endScreen/time survived".text = "Time Survived: " + str(int(60-roundTimer.time_left))
@@ -136,6 +146,9 @@ func die():
 	global.tokens += earned_tokens
 	global.player_active = false
 	global.game_active = false
+	if "Sunk Costs Fallacy" in global.active_mods:
+		global.chip_boost +=1
+
 
 
 func _on_return_to_slot_machine_button_pressed() -> void:
@@ -152,3 +165,24 @@ func _on_return_to_slot_machine_button_pressed() -> void:
 
 func _on_round_timer_timeout() -> void:
 	die()
+
+
+func _show_alol_active_mods() -> void:
+	gamblingScreen.hide()
+	allActiveMods.show()
+
+
+func _on_return_5_pressed() -> void:
+	gamblingScreen.show()
+	allActiveMods.hide()
+
+
+func _on_clear_all_mods_pressed() -> void:
+	if global.tokens >= 5:
+		global.tokens -= 5
+		global.active_mods.clear()
+		$allActiveModsScreen/modDescriptionTitle1.text = ""
+
+func _on_how_to_play_pressed() -> void:
+	titleScreen.hide()
+	howToPlayScreen.show()

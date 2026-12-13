@@ -9,7 +9,11 @@
 [ext_resource type="PackedScene" uid="uid://bdlnq8sxo8f80" path="res://scenes/start_room.tscn" id="4_jyhfs"]
 [ext_resource type="PackedScene" uid="uid://goxumuxpk475" path="res://scenes/roomBit3.tscn" id="4_ya4ey"]
 [ext_resource type="PackedScene" uid="uid://dordhdxk4c0jy" path="res://scenes/roomBit4.tscn" id="5_choun"]
+[ext_resource type="PackedScene" uid="uid://cimrr0ldhtra0" path="res://scenes/roomBit5.tscn" id="6_a8y0u"]
+[ext_resource type="PackedScene" uid="uid://cbnygpppfkrv5" path="res://scenes/roomBit6.tscn" id="7_jkv2x"]
+[ext_resource type="PackedScene" uid="uid://ca4ksamhddrmw" path="res://scenes/roomBit7.tscn" id="8_jbj1t"]
 [ext_resource type="Theme" uid="uid://dtf6ftse44j4l" path="res://graphics/fonts/mainPixelTheme.tres" id="9_85g3d"]
+[ext_resource type="PackedScene" uid="uid://0wr188l38fx0" path="res://scenes/roomBit8.tscn" id="9_muem4"]
 
 [sub_resource type="PortableCompressedTexture2D" id="PortableCompressedTexture2D_choun"]
 _data = PackedByteArray("AAADAAUAAAABAAAAVAAAAF0AAABkAgAAUklGRlwCAABXRUJQVlA4TE8CAAAvUwAXEBcwVqM10vMfcAhKzva3baeXAUQgXk1N4XqqT8G5QToGWk014t8pcgQFUAKEqymU4N93TUr/XrYR/Z8APsxZJ28mvYlhPn9z1YBBAbIiDEqAK0BVhEEbyIrNS7NryjFcqH8ToyyA61uoarSBf6VAnuw7GBQgK4J7CYw6+RlqH2CwDuTlCJf9DPs5Qn2JYOqPsmZtwf0c6rxgRw82lQRTv4VR3UryviOXk5/hrz5A39wpwmDffgPTLfAkC/lxYY6AnwODGdSF0kwna1OTLcLFvJa9RBgtwVBsTXOC2vzTW4BsxoOeDA6ludNC4sEem+cEF8FX8rfZA/ePCaAGPmOnE2A6Aca+8QTZe8iegMmArC3ksoNcdsC+BMj2w5uTQZbBF65GW7hQahL85gbgCf5qLmTwz6QAF97BwQ1unhT4504Rqk7gVxkcpMggJfA5QX2F7Epk8wSHZ8HNrW/gZtqSTedwmARkbQDf8mDq4Ka+Ri4lAEu+dtuzdqEV9rbwNzDOEbLSmu8h+4IthJVBHmAoCb7xANkMshlNBJYS5KcEXCzUwGes92s339ZuKbsBL7qEavUYxh6y7YD9bobDrqkWVqy5303HML0EsgyQN2p8oV/YwcH2cQlv3PdwKNYocCGFxmBUCTAqMEgRXAmybgF/DtTZItSFPjUWX0MGSBuq22YFb3ptOLiOX2EOoCmujAu1NHeBe1cHw0oH6gPfLFkzlAjuAVwBhrJgzV0ky19pA1Ud2QwYX+VCHcNCfZV2sNQ8N9m6pVxOml+aDzEA")
@@ -133,7 +137,7 @@ bg_color = Color(0.3529412, 0.3372549, 0.8235294, 1)
 
 [node name="main" type="Node2D" unique_id=511151992]
 script = ExtResource("1_tipki")
-room_scenes = Array[PackedScene]([ExtResource("2_85g3d"), ExtResource("3_choun"), ExtResource("4_ya4ey"), ExtResource("5_choun")])
+room_scenes = Array[PackedScene]([ExtResource("2_85g3d"), ExtResource("3_choun"), ExtResource("4_ya4ey"), ExtResource("5_choun"), ExtResource("6_a8y0u"), ExtResource("7_jkv2x"), ExtResource("8_jbj1t"), ExtResource("9_muem4")])
 
 [node name="bg" type="ColorRect" parent="." unique_id=1481095783]
 offset_left = -807.0
@@ -154,7 +158,6 @@ position = Vector2(-127, -157)
 position = Vector2(576, 320)
 scale = Vector2(3, 3)
 script = ExtResource("2_jyhfs")
-gunPower = 1000.0
 
 [node name="playerSprite" type="AnimatedSprite2D" parent="player" unique_id=1592901884]
 texture_filter = 1

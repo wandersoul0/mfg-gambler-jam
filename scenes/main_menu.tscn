@@ -1411,6 +1411,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_fu7sn")
+metadata/_edit_vertical_guides_ = [-418.0]
 
 [node name="bg" type="ColorRect" parent="." unique_id=1146643733]
 layout_mode = 0
@@ -1512,6 +1513,43 @@ theme = ExtResource("2_rcqid")
 theme_override_font_sizes/font_size = 33
 text = "How To Play"
 script = ExtResource("4_qywvv")
+
+[node name="tutorialScreen" type="Control" parent="." unique_id=362154383]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="returnToMainScreenButton2" type="Button" parent="tutorialScreen" unique_id=87952639]
+layout_mode = 0
+offset_left = 7.0
+offset_top = 7.0
+offset_right = 128.0
+offset_bottom = 39.0
+theme = ExtResource("2_rcqid")
+theme_override_font_sizes/font_size = 21
+text = "Return"
+script = ExtResource("4_qywvv")
+
+[node name="Label" type="Label" parent="tutorialScreen" unique_id=701591004]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 52.0
+offset_right = 1148.0
+offset_bottom = 89.0
+theme = ExtResource("2_rcqid")
+theme_override_font_sizes/font_size = 24
+text = "Welcome to Slot Runner! After clicking Play, get as far as you can in one minute while avoiding hazards.
+
+Controls:
+• Move: WASD or Arrow keys
+• Jump: Space or Z
+• Dash: Left-click or X (aimed with your movement keys; recharges on the ground)
+• Stop all Momentum: Hold Down / S to stop all momentum
+• Pause: Esc
+
+After the round ends, click Return to Slot Machine. Use the tokens you earned from your distance to pull the lever and roll gameplay modifiers. All rolled modifiers stack across rounds—even when you re-roll—though you can spend 5 tokens to clear them. Click All Active Modifiers on the slot machine screen anytime to view your current stack. Happy gambling!"
+autowrap_mode = 3
 
 [node name="endScreen" type="Control" parent="." unique_id=1338632210]
 visible = false
@@ -1771,6 +1809,7 @@ horizontal_alignment = 1
 script = SubResource("GDScript_saq78")
 
 [node name="gamblingMenu" type="Control" parent="." unique_id=380586472]
+visible = false
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
@@ -1799,15 +1838,49 @@ anchors_preset = 13
 anchor_left = 0.5
 anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = 982.0
-offset_top = 560.0
-offset_right = 1124.0
+offset_left = 997.0
+offset_top = 594.0
+offset_right = 1111.0
 offset_bottom = 600.0
 grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("2_rcqid")
-theme_override_font_sizes/font_size = 35
+theme_override_font_sizes/font_size = 27
 text = "Play"
+script = ExtResource("4_qywvv")
+
+[node name="play3" type="Button" parent="gamblingMenu" unique_id=613442884]
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 310.0
+offset_top = 592.0
+offset_right = 880.0
+offset_bottom = 596.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_rcqid")
+theme_override_font_sizes/font_size = 27
+text = "Spin Slot Machine: 1 Token"
+script = ExtResource("4_qywvv")
+
+[node name="play4" type="Button" parent="gamblingMenu" unique_id=1430732358]
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 693.0
+offset_top = 12.0
+offset_right = 1123.0
+offset_bottom = 16.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_rcqid")
+theme_override_font_sizes/font_size = 21
+text = "View All Active Modifiers"
 script = ExtResource("4_qywvv")
 
 [node name="slotMachineMain" type="AnimatedSprite2D" parent="gamblingMenu" unique_id=277068971]
@@ -1916,7 +1989,7 @@ stretch = true
 transparent_bg = true
 handle_input_locally = false
 size = Vector2i(19, 29)
-render_target_update_mode = 4
+render_target_update_mode = 0
 
 [node name="slotIcon1" type="AnimatedSprite2D" parent="gamblingMenu/slotMachineMain/slot1icon/SubViewport" unique_id=1104338308]
 texture_filter = 1
@@ -1952,7 +2025,7 @@ stretch = true
 transparent_bg = true
 handle_input_locally = false
 size = Vector2i(19, 29)
-render_target_update_mode = 4
+render_target_update_mode = 0
 
 [node name="slotIcon2" type="AnimatedSprite2D" parent="gamblingMenu/slotMachineMain/slot2icon/SubViewport" unique_id=783495655]
 texture_filter = 1
@@ -1988,7 +2061,7 @@ stretch = true
 transparent_bg = true
 handle_input_locally = false
 size = Vector2i(19, 29)
-render_target_update_mode = 4
+render_target_update_mode = 0
 
 [node name="slotIcon3" type="AnimatedSprite2D" parent="gamblingMenu/slotMachineMain/slot3icon/SubViewport" unique_id=864305266]
 texture_filter = 1
@@ -2304,15 +2377,237 @@ autowrap_mode = 3
 
 [node name="tokenCount" type="Label" parent="gamblingMenu" unique_id=292491951]
 layout_mode = 0
-offset_left = 8.0
-offset_top = 616.0
-offset_right = 189.0
-offset_bottom = 644.0
+offset_left = 18.0
+offset_top = 602.0
+offset_right = 199.0
+offset_bottom = 630.0
 theme = ExtResource("2_rcqid")
 theme_override_font_sizes/font_size = 27
 text = "Chips: 13"
 horizontal_alignment = 1
 script = ExtResource("7_flqon")
+
+[node name="allActiveModsScreen" type="Control" parent="." unique_id=1652337881]
+visible = false
+layout_mode = 1
+anchors_preset = 0
+
+[node name="bg" type="Sprite2D" parent="allActiveModsScreen" unique_id=1383591780]
+texture_filter = 1
+position = Vector2(237.00003, 317)
+scale = Vector2(5, 5)
+texture = SubResource("PortableCompressedTexture2D_lgwnu")
+metadata/_aseprite_wizard_interface_config_ = {
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "1.0",
+"slice": "",
+"source": "res://graphics/deathScreenBG.aseprite",
+"source_uid": 4849493912872181103
+}
+metadata/_aseprite_wizard_source_file_hash_ = "2d7862578a13fceb8d16f5eee971b495"
+
+[node name="Sprite2D2" type="Sprite2D" parent="allActiveModsScreen/bg" unique_id=1826271462]
+texture_filter = 1
+position = Vector2(65.99997, -7.6293945e-06)
+scale = Vector2(0.99999994, 0.99999994)
+texture = SubResource("PortableCompressedTexture2D_lgwnu")
+metadata/_aseprite_wizard_interface_config_ = {
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "1.0",
+"slice": "",
+"source": "res://graphics/deathScreenBG.aseprite",
+"source_uid": 4849493912872181103
+}
+metadata/_aseprite_wizard_source_file_hash_ = "2d7862578a13fceb8d16f5eee971b495"
+
+[node name="Sprite2D3" type="Sprite2D" parent="allActiveModsScreen/bg" unique_id=449017239]
+texture_filter = 1
+position = Vector2(135.19995, -1.5258789e-05)
+scale = Vector2(0.99999994, 0.99999994)
+texture = SubResource("PortableCompressedTexture2D_lgwnu")
+metadata/_aseprite_wizard_interface_config_ = {
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "1.0",
+"slice": "",
+"source": "res://graphics/deathScreenBG.aseprite",
+"source_uid": 4849493912872181103
+}
+metadata/_aseprite_wizard_source_file_hash_ = "2d7862578a13fceb8d16f5eee971b495"
+
+[node name="Sprite2D4" type="Sprite2D" parent="allActiveModsScreen/bg" unique_id=1101226469]
+texture_filter = 1
+position = Vector2(0, 4.4000015)
+scale = Vector2(0.99999994, 0.99999994)
+texture = SubResource("PortableCompressedTexture2D_lgwnu")
+metadata/_aseprite_wizard_interface_config_ = {
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "1.0",
+"slice": "",
+"source": "res://graphics/deathScreenBG.aseprite",
+"source_uid": 4849493912872181103
+}
+metadata/_aseprite_wizard_source_file_hash_ = "2d7862578a13fceb8d16f5eee971b495"
+
+[node name="Sprite2D5" type="Sprite2D" parent="allActiveModsScreen/bg" unique_id=754957556]
+texture_filter = 1
+position = Vector2(65.99997, 4.3999863)
+scale = Vector2(0.99999994, 0.99999994)
+texture = SubResource("PortableCompressedTexture2D_lgwnu")
+metadata/_aseprite_wizard_interface_config_ = {
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "1.0",
+"slice": "",
+"source": "res://graphics/deathScreenBG.aseprite",
+"source_uid": 4849493912872181103
+}
+metadata/_aseprite_wizard_source_file_hash_ = "2d7862578a13fceb8d16f5eee971b495"
+
+[node name="Sprite2D6" type="Sprite2D" parent="allActiveModsScreen/bg" unique_id=789889522]
+texture_filter = 1
+position = Vector2(135.19995, 4.3999863)
+scale = Vector2(0.99999994, 0.99999994)
+texture = SubResource("PortableCompressedTexture2D_lgwnu")
+metadata/_aseprite_wizard_interface_config_ = {
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "1.0",
+"slice": "",
+"source": "res://graphics/deathScreenBG.aseprite",
+"source_uid": 4849493912872181103
+}
+metadata/_aseprite_wizard_source_file_hash_ = "2d7862578a13fceb8d16f5eee971b495"
+
+[node name="Label" type="Label" parent="allActiveModsScreen" unique_id=1522944339]
+layout_mode = 0
+offset_left = 247.0
+offset_top = 18.0
+offset_right = 875.0
+offset_bottom = 59.0
+theme = ExtResource("2_rcqid")
+theme_override_font_sizes/font_size = 40
+text = "All Active Modifiers"
+
+[node name="return5" type="Button" parent="allActiveModsScreen/Label" unique_id=68142711]
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -553.0
+offset_top = -11.0
+offset_right = -351.0
+offset_bottom = 29.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_rcqid")
+theme_override_font_sizes/font_size = 36
+text = "Return"
+script = ExtResource("4_qywvv")
+
+[node name="Button" type="Button" parent="allActiveModsScreen" unique_id=1621347614]
+layout_mode = 0
+offset_left = 172.0
+offset_top = 597.0
+offset_right = 1006.0
+offset_bottom = 627.0
+theme = ExtResource("2_rcqid")
+theme_override_font_sizes/font_size = 29
+text = "Clear All Active Modifiers: 5 Tokens"
+script = ExtResource("4_qywvv")
+
+[node name="modDescriptionTitle1" type="Label" parent="allActiveModsScreen" unique_id=52168346]
+layout_mode = 0
+offset_left = 128.0
+offset_top = 97.0
+offset_right = 410.0
+offset_bottom = 128.0
+theme = ExtResource("2_rcqid")
+theme_override_colors/font_color = Color(0.3529412, 0.3372549, 0.8235294, 1)
+theme_override_font_sizes/font_size = 25
+text = "Loaded Dice"
 
 [node name="pauseMenu" type="Control" parent="." unique_id=2137765057]
 visible = false
@@ -2395,6 +2690,7 @@ text = "Return To Main Menu
 script = ExtResource("4_qywvv")
 
 [node name="options" type="Control" parent="." unique_id=1779333259]
+visible = false
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
@@ -2572,6 +2868,7 @@ one_shot = true
 [connection signal="pressed" from="titleScreen/options" to="." method="_on_options_pressed"]
 [connection signal="pressed" from="titleScreen/quit" to="." method="_on_quit_pressed"]
 [connection signal="pressed" from="titleScreen/howToPlay" to="." method="_on_how_to_play_pressed"]
+[connection signal="pressed" from="tutorialScreen/returnToMainScreenButton2" to="." method="_on_return_to_main_screen_button_pressed"]
 [connection signal="pressed" from="endScreen/tryAgainButton" to="." method="_on_play_2_pressed"]
 [connection signal="pressed" from="endScreen/returnToMainScreenButton" to="." method="_on_return_to_main_screen_button_pressed"]
 [connection signal="pressed" from="endScreen/returnToSlotMachineButton" to="." method="_on_return_to_slot_machine_button_pressed"]
@@ -2580,7 +2877,11 @@ one_shot = true
 [connection signal="pressed" from="startScreen/returnToMainScreenButton" to="." method="_on_return_to_main_screen_button_pressed"]
 [connection signal="pressed" from="gamblingMenu/return4" to="." method="_on_return_to_main_screen_button_pressed"]
 [connection signal="pressed" from="gamblingMenu/play2" to="." method="_on_play_2_pressed"]
+[connection signal="pressed" from="gamblingMenu/play3" to="." method="_on_lever_button_pressed"]
+[connection signal="pressed" from="gamblingMenu/play4" to="." method="_show_alol_active_mods"]
 [connection signal="pressed" from="gamblingMenu/leverButton" to="." method="_on_lever_button_pressed"]
+[connection signal="pressed" from="allActiveModsScreen/Label/return5" to="." method="_on_return_5_pressed"]
+[connection signal="pressed" from="allActiveModsScreen/Button" to="." method="_on_clear_all_mods_pressed"]
 [connection signal="pressed" from="pauseMenu/unpause" to="." method="_on_unpause_pressed"]
 [connection signal="pressed" from="pauseMenu/options" to="." method="_on_options_pressed"]
 [connection signal="pressed" from="pauseMenu/returnToMainMenu" to="." method="_on_return_to_main_screen_button_pressed"]
