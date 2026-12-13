@@ -1,26 +1,47 @@
 extends CharacterBody2D
+class_name playerScript;
 @onready var main_menu = $"../UI/mainMenu"
 @onready var player = $playerSprite
-var playerGravity = 980
+static var playerGravity = 980
+static var basePlayerGravity = 980
 var was_on_hazard = false
 var dir = 0.0
 var facing_dir = 1.0
-var base_run_speed = 400.0
-var accel = 6000
-var decel = 9000
-var jump_height = 82
-var jump_vel = -sqrt(2*jump_height*playerGravity)
+static var runSpeed = 400.0
+static var baseRunSpeed = 400.0
+static var accel = 6000
+static var baseAccel = 6000
+static var decel = 9000
+static var baseDecel = 9000
+static var jump_height = 82
+static var jump_vel = -sqrt(2*jump_height*playerGravity)
+static var baseJumpVel = -sqrt(2*jump_height*playerGravity)
 var ground_pound_vel = 750
 var is_ground_pounding = false
 var is_dashing = false
-var max_dashes = 1
+static var max_dashes = 2
 var dash_count = 1
+static var baseGunBullets = 2
 var dash_speed = 650.0
+var baseDashSpeed = 650.0
 var dash_duration = 0.3
 var dash_y_boost = -400.0
 var sliding = false
 var slide_accel = 2200
+static var baseGunPower: float;
 @export var gunPower: float;
+
+
+static func resetStats():
+	max_dashes = baseGunBullets;
+	#gunPower = baseGunPower;
+	runSpeed = baseRunSpeed;
+	accel = baseAccel;
+	decel = baseDecel;
+	jump_vel = baseJumpVel;
+	runSpeed = baseRunSpeed;
+	playerGravity = basePlayerGravity;;
+	pass
 
 func groundPound():
 	is_ground_pounding = true
@@ -65,7 +86,7 @@ func _physics_process(delta: float) -> void:
 		if Input.get_axis("left", "right") != 0:
 			dir = Input.get_axis("left", "right")
 		if Input.get_axis("left", "right"):
-			velocity.x = move_toward(velocity.x, dir * base_run_speed, accel * delta)
+			velocity.x = move_toward(velocity.x, dir * runSpeed, accel * delta)
 		else:
 			velocity.x = move_toward(velocity.x, 0, decel * delta)
 		
