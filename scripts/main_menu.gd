@@ -112,6 +112,9 @@ func _on_play_2_pressed() -> void:
 	gamblingMusic.stop()
 	room_gen.generate_level()
 	player.position = Vector2(576,324)
+	player.is_dashing = false
+	player.velocity.x = 0
+	player.velocity.y = 0
 	global.player_active = true
 	global.game_active = true
 	gamblingScreen.hide()

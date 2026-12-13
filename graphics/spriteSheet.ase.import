@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.noop"
+type="PackedDataContainer"
+uid="uid://dgprj3d1mcmi1"
+path="res://.godot/imported/spriteSheet.ase-3827e889408759b3a595f7835a15b6e3.res"
+
+[deps]
+
+source_file="res://graphics/spriteSheet.ase"
+dest_files=["res://.godot/imported/spriteSheet.ase-3827e889408759b3a595f7835a15b6e3.res"]
+
+[params]
+

@@ -1,5 +1,6 @@
 extends CharacterBody2D
 @onready var main_menu = $"../UI/mainMenu"
+@onready var player = $playerSprite
 var playerGravity = 980
 var was_on_hazard = false
 var dir = 0.0
@@ -28,16 +29,6 @@ func groundPound():
 	await get_tree().create_timer(0.05).timeout
 	velocity.y = ground_pound_vel
 	
-func dash():
-	is_ground_pounding = false
-	if dash_count > 0:
-		is_dashing = true
-		facing_dir = dir
-		velocity.x = dash_speed * facing_dir
-		velocity.y = dash_y_boost
-		await get_tree().create_timer(dash_duration).timeout
-		is_dashing = false
-	
 func slide(speed):
 	sliding = true
 	velocity.x += speed * sign(dir)
@@ -46,34 +37,51 @@ func _physics_process(delta: float) -> void:
 	if global.player_active == true:
 		if not is_on_floor() and is_ground_pounding == false:
 			velocity += get_gravity() * delta #Gravity stuffs
+
+		if is_on_floor():
+			is_dashing = false
+			if Input.get_axis("left", "right"):
+				if player.animation != "run":
+					player.play("run")
+			else:
+				if player.animation != "idle":
+					player.play("idle")
+		elif !is_dashing:
+			if player.animation != "jump":
+				player.animation = "jump"
+				player.stop()
+			player.frame = 0 if velocity.y < 0.0 else 1
 		
 		if Input.is_action_just_pressed("Jump") and (is_on_floor() or is_ground_pounding):
 			if not is_ground_pounding:
 				velocity.y = jump_vel
 			is_ground_pounding = false	
-			
-		
-			
+
 		if Input.is_action_pressed("down") and is_on_floor() and is_ground_pounding == false:
 			slide(slide_accel * delta)
 		else:
 			sliding = false
 
-		if is_ground_pounding == false and is_dashing == false:
-			if Input.get_axis("left", "right") != 0:
-				dir = Input.get_axis("left", "right")
-			if Input.get_axis("left", "right"):
-				velocity.x = move_toward(velocity.x, dir * base_run_speed, accel * delta)
-			else:
-				velocity.x = move_toward(velocity.x, 0, decel * delta)
+		if Input.get_axis("left", "right") != 0:
+			dir = Input.get_axis("left", "right")
+		if Input.get_axis("left", "right"):
+			velocity.x = move_toward(velocity.x, dir * base_run_speed, accel * delta)
+		else:
+			velocity.x = move_toward(velocity.x, 0, decel * delta)
 		
 		if(Input.is_action_just_pressed("down")):
 			velocity.x = 0;
 			if(velocity.y < 0):
 				velocity.y = 0;
-			pass
+		
+		if dir != 0 and not is_dashing:
+			facing_dir = sign(dir)
+			player.flip_h = facing_dir < 0
 		
 		if Input.is_action_just_pressed("Shoot"):
+			if player.animation != "dash":
+				player.play("dash")
+			is_dashing =true
 			var direction = Vector2();
 			direction.x = Input.get_axis("left", "right");
 			direction.y = Input.get_axis("up", "down");
