@@ -68,7 +68,9 @@ func _physics_process(delta: float) -> void:
 				velocity.x = move_toward(velocity.x, 0, decel * delta)
 		
 		if(Input.is_action_just_pressed("down")):
-			velocity = Vector2();
+			velocity.x = 0;
+			if(velocity.y < 0):
+				velocity.y = 0;
 			pass
 		
 		if Input.is_action_just_pressed("Shoot"):
