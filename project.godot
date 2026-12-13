@@ -25,6 +25,7 @@ buses/default_bus_layout="uid://iyyweobde5wu"
 [autoload]
 
 global="*uid://gknhb1ooveb3"
+BetterTerrain="*uid://d1an1lo8x1vjp"
 
 [clean_copy_examples]
 
@@ -37,7 +38,7 @@ window/stretch/mode="canvas_items"
 
 [editor_plugins]
 
-enabled=PackedStringArray("res://addons/AsepriteWizard/plugin.cfg", "res://addons/godot_super-wakatime/plugin.cfg", "res://addons/maaacks_input_remapping/plugin.cfg")
+enabled=PackedStringArray("res://addons/better-terrain/plugin.cfg")
 
 [input]
 
