@@ -1,4 +1,4 @@
-[gd_scene format=4 uid="uid://dordhdxk4c0jy"]
+[gd_scene load_steps=0 format=4 uid="uid://dordhdxk4c0jy"]
 
 [ext_resource type="PackedScene" uid="uid://c0mcpgf183ym5" path="res://scenes/base_room.tscn" id="1_oxl2w"]
 

@@ -67,6 +67,10 @@ func _physics_process(delta: float) -> void:
 			else:
 				velocity.x = move_toward(velocity.x, 0, decel * delta)
 		
+		if(Input.is_action_just_pressed("down")):
+			velocity = Vector2();
+			pass
+		
 		if Input.is_action_just_pressed("Shoot"):
 			var direction = Vector2();
 			direction.x = Input.get_axis("left", "right");
